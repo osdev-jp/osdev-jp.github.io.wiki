@@ -19,7 +19,8 @@ sudo dd if=/dev/DEVICE_NAME of=./ipl.bin bs=512 count=1
 ## 書き込もうか
 * ipl.binの内容が書き込まれる。
 ```bash
-sudo dd if=/dev/DEVICE_NAME of=./mbr.bin bs=512 count=1
+sudo dd of=/dev/DEVICE_NAME if=./mbr.bin bs=512 count=1
 ```
+* ifとofを逆にしただけだね！
 
 ## これでもう自由自在にできますね！

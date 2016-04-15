@@ -9,3 +9,20 @@ brew install binutils
 ```
 
 * なおこの場合、objdumpは`gobjdump`という名前でインストールされる。
+
+## intel記法を使いたい！
+ソースの先頭に下記の記述を追加すればok
+```
+.intel_syntax noprefix
+```
+
+## 生のコードを手に入れよう！
+### 例: 16bit
+* 入力ソースファイルは`hello.s`
+* 中間ファイルは`hello.o`
+* 16ビットモードでアセンブル
+* `hello.bin`にバイナリが出力される
+```
+gcc -m16 -c -Wall -o hello.o hello.s
+gobjcopy --only-section=.text --output-target binary hello.o hello.bin
+```

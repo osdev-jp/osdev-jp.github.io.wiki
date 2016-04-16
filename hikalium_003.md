@@ -22,7 +22,8 @@ brew install binutils
 * 中間ファイルは`hello.o`
 * 16ビットモードでアセンブル
 * `hello.bin`にバイナリが出力される
+ * `hello.bin`の先頭には`.code16`と書きましょう！（こうしないと16bitモードの機械語が出力されない）
 ```
-gcc -m16 -c -Wall -o hello.o hello.s
+gcc -c -Wall -o hello.o hello.s
 gobjcopy --only-section=.text --output-target binary hello.o hello.bin
 ```

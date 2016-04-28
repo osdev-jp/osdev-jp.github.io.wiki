@@ -10,9 +10,11 @@ gobjdump -D hello.bin -b binary -m i386 -M data16,addr16
 ```
 qemu-img create testhdd.img 128M
 ```
-* Macでマウント
+## 仮想ディスクイメージをMacでマウント
 ```
-hdid -nomount testhdd.img
+hdiutil attach testhdd.img -mountpoint ./dev/
 ```
-*これでフォーマットとか全部できる
+```
+hdiutil detach ./dev/
+```
 

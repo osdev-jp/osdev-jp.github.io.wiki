@@ -3,7 +3,7 @@
 - [資料集](https://osdevjp.wordpress.com/refs/)
 
 
-## 目次
+## GitHub Wikiの目次
 
 - hikaliumのメモ
  - [16bitリアルモードから32bit保護モードへの移行](./hikalium_001)

@@ -1,8 +1,7 @@
-## osdev-jpへようこそ！
-
+## WordPressのもくじ
+- [ガイドライン](https://osdevjp.wordpress.com/guidelines/)
+- [資料集](https://osdevjp.wordpress.com/refs/)
 ## 目次
-- [資料集](./資料集)
-- [PCIメモ](./pci-memo)
 
 - hikaliumのメモ
  - [16bitリアルモードから32bit保護モードへの移行](./hikalium_001)

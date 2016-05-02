@@ -5,6 +5,8 @@
 
 ## GitHub Wikiの目次
 
+- [PCIメモ](./PCI-Memo)
+
 - hikaliumのメモ
  - [16bitリアルモードから32bit保護モードへの移行](./hikalium_001)
  - [ddコマンドの使い方](./hikalium_002)

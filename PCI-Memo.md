@@ -22,4 +22,4 @@ PCI ホストブリッジは CPU 側のバスと PCI バスを仲介する部品
 
 PCI デバイスは、制御のためのレジスタを I/O 空間やメモリ空間にマップして使う。したがって、メモリアドレス空間の中の特定のアドレス範囲を PCI バスへ転送するために、PCI ホストブリッジにはアドレス範囲を設定できる必要がある。さもないと、CPU がメインメモリを読み書きしようとしてホストブリッジが反応してしまい、大変なことになる。
 
-Intel のチップセット（Mobile Intel GS45 Express）のホストブリッジでは TOLUD レジスタがその機能を提供する。大雑把に区分すると 0 から TOLUD が DRAM、TOLUD から 4GB が PCI や APIC などのメモリマップトレジスタとなっている。TOLUD は起動時に初期化プログラム（BIOS）が適切な値を設定することになっている（すなわち、BIOS はメモリの大きさを計測し、被らない位置に TOLUD を設定する）。
+Intel のチップセット（Mobile Intel GS45 Express [→データシート](http://www.intel.co.jp/content/www/jp/ja/intelligent-systems/montevina/mobile-4-chipset-datasheet.html)）のホストブリッジでは TOLUD レジスタがその機能を提供する。大雑把に区分すると 0 から TOLUD が DRAM、TOLUD から 4GB が PCI や APIC などのメモリマップトレジスタとなっている。TOLUD は起動時に初期化プログラム（BIOS）が適切な値を設定することになっている（すなわち、BIOS はメモリの大きさを計測し、被らない位置に TOLUD を設定する）。

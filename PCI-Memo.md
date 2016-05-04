@@ -125,7 +125,9 @@ ICH8 に搭載の SATA コントローラについて。
 
 Devide ID, Revision ID については [Intel® I/O Controller Hub 8 (ICH8) Family Specification Update](http://www.intel.co.jp/content/www/jp/ja/io/io-controller-hub-8-family-specification-update.html) に値が載っている。
 
-MAP レジスタの SMS (SATA Mode Select) の値により、サブクラスコードが決まる。ソフトウェアは、デバイス動作中に SMS の値を変えてはいけない。すなわち OS は値をいじらない。BIOS や UEFI が、POST の段階で SMS の値を設定する。
+MAP レジスタの SMS (SATA Mode Select) の値により、サブクラスコードが決まる。
+
+ソフトウェアは、デバイス動作中に SMS の値を変えてはいけない。すなわち OS は値をいじらない。BIOS や UEFI が、POST の段階で SMS の値を設定する。AHCI コントローラ用のドライバを書きたいのに検出された PCI デバイスのサブクラスが 06h 以外になっていたら、BIOS や UEFI の設定を変えて AHCI モードにすればいいかもしれない。
 
 | SMS の値 | 動作モード  | 対応するサブクラスコード |
 |----------|------------|-----------|

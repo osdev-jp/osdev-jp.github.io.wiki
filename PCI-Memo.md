@@ -109,3 +109,27 @@ I/O 用 BAR のビット配置を示す。
 | 0      | RO      | 1      | I/O 用 BAR であることを示す |
 
 必要な領域の計算方法はメモリ用 BAR の場合と同じだが、I/O 用 BAR には 64 ビット幅のものは存在しない。
+
+## ベンダ ID など
+
+ICH8 に搭載の SATA コントローラについて。
+
+| レジスタ名 | 値 |
+|------------|----|
+| Vendor ID  | 01h |
+| Device ID  | ICH のバージョンと、SATA コントローラの動作モードによって異なる |
+| Revision ID | ICH のリビジョンにより異なることがある |
+| ベースクラス | 01h = mass storage device |
+| サブクラス   | MAP.SMS の設定により異なる |
+| PI          | サブクラスの値により異なる |
+
+Devide ID, Revision ID については [Intel® I/O Controller Hub 8 (ICH8) Family Specification Update](http://www.intel.co.jp/content/www/jp/ja/io/io-controller-hub-8-family-specification-update.html) に値が載っている。
+
+MAP レジスタの SMS (SATA Mode Select) の値により、サブクラスコードが決まる。ソフトウェアは、デバイス動作中に SMS の値を変えてはいけない。すなわち OS は値をいじらない。BIOS や UEFI が、POST の段階で SMS の値を設定する。
+
+| SMS の値 | 動作モード  | 対応するサブクラスコード |
+|----------|------------|-----------|
+| 00b      | IDE モード  | 01h |
+| 01b      | AHCI モード | 06h |
+| 10b      | RAID モード | 04h |
+| 11b      | 予約        |     |

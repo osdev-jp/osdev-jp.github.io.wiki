@@ -116,7 +116,7 @@ ICH8 に搭載の SATA コントローラについて。
 
 | レジスタ名 | 値 |
 |------------|----|
-| Vendor ID  | 01h |
+| Vendor ID  | 8086h |
 | Device ID  | ICH のバージョンと、SATA コントローラの動作モードによって異なる |
 | Revision ID | ICH のリビジョンにより異なることがある |
 | ベースクラス | 01h = mass storage device |

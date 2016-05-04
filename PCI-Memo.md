@@ -51,3 +51,11 @@ DROWD 幅でのみ読み書き可能。
 こちらは特に DROWD 幅のアクセスでなくても良い。CONFIG_ADDRESS[31] が 1 のとき、CONFIG_ADDRESS で指定された PCI デバイスのコンフィグレーションレジスタの内容を CONFIG_DATA レジスタを経由して読み書きできる。
 
 [gs45_datasheet]: http://www.intel.co.jp/content/www/jp/ja/intelligent-systems/montevina/mobile-4-chipset-datasheet.html
+
+## PCI デバイスの発見
+
+PCI デバイスを使おうと思ったら、そのバス番号とデバイス番号を特定する必要がある。チップセットに内蔵されているデバイスなら仕様書にそれぞれの番号が書いてあるが、OS をチップセットの種類に依存させたくないなら（大抵の場合はそうだろう）汎用的に番号を探す仕組みが必要だ。
+
+BIOS や UEFI は PCI デバイスを発見する能力を持つため、それらの情報を取得して利用することができるらしい。ただ、uchan はそのやり方を知らない。
+
+OSDev.org には PCI バスを自力でスキャンして PCI デバイスを列挙する方法が説明されている。[Enumerating PCI Buses](http://wiki.osdev.org/PCI#Enumerating_PCI_Buses)

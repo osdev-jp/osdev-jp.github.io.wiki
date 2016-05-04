@@ -30,7 +30,7 @@ Intel のチップセット仕様書に記載がある（Mobile Intel GS45 Expre
 
 I/O 空間にある DWORD 幅のレジスタ CONFIG_ADDRESS (0CF8h), CONFIG_DATA (0CFCh) を用いてコンフィグレーションレジスタを読み書きする。CONFIG_ADDRESS にアクセスしたいバス番号、デバイス番号、ファンクション番号、レジスタアドレスを書き込むと CONFIG_DATA がそのレジスタを読み書きする窓になる仕組み。
 
-**CONFIG_ADDRES**
+**CONFIG_ADDRES** (0CF8h, DWORD)
 
 DROWD 幅でのみ読み書き可能。
 
@@ -46,7 +46,7 @@ DROWD 幅でのみ読み書き可能。
 
 1:0 が 0 固定であることからも分かる通り、コンフィグレーションレジスタへのアクセスは DROWD 境界でのみ可能。
 
-**CONFIG_DATA**
+**CONFIG_DATA** (0CFCh, DWORD)
 
 こちらは特に DROWD 幅のアクセスでなくても良い。CONFIG_ADDRESS[31] が 1 のとき、CONFIG_ADDRESS で指定された PCI デバイスのコンフィグレーションレジスタの内容を CONFIG_DATA レジスタを経由して読み書きできる。
 

@@ -6,7 +6,7 @@
 ## GitHub Wikiの目次
 
 - [PCI メモ](./PCI-Memo)
-- [SATA メモ](./SATA-Memo)
+- [AHCI メモ](./AHCI-Memo)
 
 - hikaliumのメモ
  - [16bitリアルモードから32bit保護モードへの移行](./hikalium_001)

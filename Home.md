@@ -5,8 +5,14 @@
 
 ## GitHub Wikiの目次
 
+新しくページを作ったら目次に付け足してください。
+
+### 各種技術
+
 - [PCI メモ](./PCI-Memo)
 - [AHCI メモ](./AHCI-Memo)
+
+### 個人メモ
 
 - hikaliumのメモ
  - [16bitリアルモードから32bit保護モードへの移行](./hikalium_001)

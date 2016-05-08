@@ -1,0 +1,1 @@
+[Minimum Steps Necessary to Boot an Intel® Architecture Platform](Minimum Steps Necessary to Boot an Intel® Architecture Platform)

@@ -34,4 +34,4 @@ AHCI の機能は PCI デバイスとして実装される。そのため、も�
 
 ABAR で指される領域に AHCI コントローラ（HBA: Host Bus Adapter）を制御するレジスタ群がある。さらにその中にもアドレスを格納するレジスタがあり、いろいろなメモリ領域が数珠つなぎになっている。その様子を図示する。
 
-![AHCI Memory Map](AHCI_Memory_Map.png)
+![AHCI Memory Map](AHCI_Memory_Map.png)[Full Size](AHCI_Memory_Map.png)

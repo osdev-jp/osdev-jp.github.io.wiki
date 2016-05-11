@@ -40,4 +40,4 @@ ABAR で指される領域に AHCI コントローラ（HBA: Host Bus Adapter）
 
 AHCI コントローラを制御するためのレジスタ群である。PCI コンフィギュレーション空間にある ABAR によってメモリにマップしてアクセスする。
 
-HBA Memory Registers は大きく Generic Host Control レジスタと Port Control レジスタに分かれる。
+HBA Memory Registers は大きく Generic Host Control レジスタと Port Control レジスタに分かれる。前者は名前の通り AHCI コントローラ全体に影響するレジスタだ。後者は同じ構造のレジスタが SATA ポートごとに一組用意されている。規格上は最大 32 ポートまで扱えるが、実際に使える数は AHCI コントローラに依存する。

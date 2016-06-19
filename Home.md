@@ -1,11 +1,12 @@
-## WordPressの目次
-- [ガイドライン](https://osdevjp.wordpress.com/guidelines/)
-- [資料集](https://osdevjp.wordpress.com/refs/)
-
+## Core Wiki の目次
+- [Core Wiki トップページ])(http://osdev-jp.readthedocs.io/ja/latest/)
+- [資料集](http://osdev-jp.readthedocs.io/ja/latest/general/references.html)
 
 ## GitHub Wikiの目次
 
 新しくページを作ったら目次に付け足してください。
+
+- [ガイドライン](https://github.com/osdev-jp/osdev-jp.github.io/wiki/Guidlines)
 
 ### 各種技術
 

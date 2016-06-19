@@ -1,5 +1,5 @@
 ## Core Wiki の目次
-- [Core Wiki トップページ])(http://osdev-jp.readthedocs.io/ja/latest/)
+- [Core Wiki トップページ](http://osdev-jp.readthedocs.io/ja/latest/)
 - [資料集](http://osdev-jp.readthedocs.io/ja/latest/general/references.html)
 
 ## GitHub Wikiの目次

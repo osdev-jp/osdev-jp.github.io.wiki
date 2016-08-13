@@ -93,6 +93,8 @@ Received FIS という構造体が置かれているメモリ領域を指すレ�
 
 次に主なビットについて示す。カッコ内はビット番号。
 
+**TFES(30)** はタスクファイルのステータスレジスタが更新されると同時に書き換わり、ステータスレジスタのエラービットが 1 のとき 1 となる。
+
 **OFS(24)** はオーバーフローを示す。HBA がデバイスから PRD テーブルで指定されたサイズより大きいバイト列を受け取った時に 1 になる。
 
 **DPS(5)** は I ビットがセットされた PRD エントリのデータ転送が完了したことを示す。
@@ -106,6 +108,24 @@ Received FIS という構造体が置かれているメモリ領域を指すレ�
 **PSS(1)** は I ビットがセットされた PIO Setup FIS を受信し、FIS 構造と付随するデータのシステムメモリへのコピーが完了したことを示す。 データ転送がエラーになってもセットされる。
 
 **DHRS(0)** は I ビットがセットされた D2H Register FIS を受信し、システムメモリへのコピーが完了したことを示す。（D2H は Device to Host、すなわち「デバイスからホスト」方向という意味）
+
+### Offset 20h: PxTFD - Port x Task File Data
+
+HBA が FIS を受信したときに、FIS の対応するフィールドをここにコピーする。このフィールドを持つのは次の 3 つ。
+
+- H2H Register FIS
+- PIO Setup FIS
+- Set Device Bits FIS (BSY と DRQ はこの FIS では更新されない)
+
+**ERR(15:08)** はタスクファイルの error レジスタのコピーを持つ。
+
+**STS(07:00)** はタスクファイルの status レジスタのコピーを持つ。STS はビットごとに意味がある。
+
+- BSY(7) は Port x インターフェースがビジーであることを示す
+- 6:4 はコマンドによって意味が違う
+- DRQ(3) はデータ転送が要求されていることを示す
+- 2:1 はコマンドによって意味が違う
+- ERR(0) は転送中にエラーがあったことを示す
 
 ### Offset 34h: PxSACT - Port x Serial ATA Active (SCR3: SActive)
 
@@ -139,7 +159,29 @@ SATA コマンドをデバイスに送る手順は次。
 
 ## Command Header
 
-デバイスへ送る 1 つの SATA コマンドと、ホストとデバイス間で送受信するデータを置く場所を指定する PRDT からなる。SATA コマンドの戻り値は Command Header ではなく、PxFB で指示された Received FIS に書かれる。
+Command Header は Command List の各要素の名前である。
+
+1 つの Command Header は 1 つの Command Table を指す。Command List を Command Table の配列としなかったのは、Command Table 構造はサイズが可変で、配列の要素にはできないという事情があると思う。
+
+次に Command Header が含むレジスタ群の説明をする。
+
+## Offset 00h: PRDTL など
+
+この 4 バイトはビットごとに名前がついており、4 バイト全体を表すレジスタ名はない。
+
+**PRDTL(31:16) - Physical Region Discriptor Table Length** は PRDT の要素数を設定するレジスタである。HBA はこのレジスタを見て PRD のフェッチをいつ止めるか判断する。0 はコマンドによるデータ転送が全くないことを意味する。
+
+**C(10) - Clear Busy upon R_OK** を 1 に設定すると、FIS の送信が終わり、R_OK を受信した後に HBA が PxTFD.STS.BSY ビットと、そのコマンドスロットに対応する PxCI のビットクリアする。
+
+**W(6) - Write** はデータ送受信の方向を設定する。1 はデバイスへ書き込む方向（システムメモリからデバイスへのデータ転送）を意味する。0 はその逆。
+
+**CFL(4:0) - Command FIS Length** はコマンド FIS の大きさを DW 単位で設定するレジスタである。0 または 1 を設定してはいけない。最大値は 16 である。HBA はこのレジスタを見て送信する FIS の大きさを知る。
+
+## Command Table
+
+デバイスへ送る 1 つの SATA コマンドと、ホストとデバイス間で送受信するデータを置く場所を指定する PRDT からなる。SATA コマンドの戻り値は Command Table ではなく、PxFB で指示された Received FIS に書かれる。
+
+次に Command Table が含む、2 つのよく使う領域 CFIS と PRDT を説明する。
 
 ## CFIS: Command FIS
 
@@ -199,117 +241,26 @@ FIS には何種類かある。先頭の数値は FIS の種類を表す 1 バ�
 | 5Fh        | PIO Setup FIS | デバイスからホスト |
 | A1h        | Set Device Bits FIS | デバイスからホスト |
 
-## ディスクのセクタを読み込む例
+## Register - Host to Device
 
-下のコード例は "count" 分のセクタを "starth:startl" が指すオフセットから読み取り、"buf" へ書き込むプログラムである。LBA48 モードで "port" が示すポートから読み取る。すべての PRDT エントリは 8KB の大きさまでのデータを保持できるとする。
+ホストからデバイス方向の Register FIS の各フィールドを説明する。
 
-なお、上記の説明と下記のコード例は [Read hard disk sectors - OSDev.org](http://wiki.osdev.org/AHCI#Example_-_Read_hard_disk_sectors) からの引用である。
-コード例はインデントを調整してある。
+TODO: SATA Revision 3.0 の図 10.3.4 を貼り付ける
 
-```c
-#define ATA_DEV_BUSY 0x80
-#define ATA_DEV_DRQ 0x08
+### LBA
 
-BOOL read(HBA_PORT *port, DWORD startl, DWORD starth, DWORD count, WORD *buf)
-{
-    port->is = (DWORD)-1;    // Clear pending interrupt bits
-    int spin = 0;    // Spin lock timeout counter
-    int slot = find_cmdslot(port);
-    if (slot == -1)
-        return FALSE;
+LBA (Logical Block Address) を表すレジスタ。
 
-    HBA_CMD_HEADER *cmdheader = (HBA_CMD_HEADER*)port->clb;
-    cmdheader += slot;
-    cmdheader->cfl = sizeof(FIS_REG_H2D)/sizeof(DWORD);    // Command FIS size
-    cmdheader->w = 0;    // Read from device
-    cmdheader->prdtl = (WORD)((count-1)>>4) + 1;    // PRDT entries count
+### Device
 
-    HBA_CMD_TBL *cmdtbl = (HBA_CMD_TBL*)(cmdheader->ctba);
-    memset(cmdtbl, 0, sizeof(HBA_CMD_TBL) +
-         (cmdheader->prdtl-1)*sizeof(HBA_PRDT_ENTRY));
+ATA 規格における Device/Head レジスタのこと。ビットごとに次のような意味がある。ビット 4 以外はコマンドによって意味が変わるが、ここでは代表的な意味を記した。詳しくは [AT Attachment with Packet Interface - 7 Volume 1](http://www.t13.org/documents/uploadeddocuments/docs2007/d1532v1r4b-at_attachment_with_packet_interface_-_7_volume_1.pdf) を参照（リンクは無料のドラフト版）。
 
-    // 8K bytes (16 sectors) per PRDT
-    for (int i=0; i<cmdheader->prdtl-1; i++)
-    {
-        cmdtbl->prdt_entry[i].dba = (DWORD)buf;
-        cmdtbl->prdt_entry[i].dbc = 8*1024;    // 8K bytes
-        cmdtbl->prdt_entry[i].i = 1;
-        buf += 4*1024;    // 4K words
-        count -= 16;    // 16 sectors
-    }
-    // Last entry
-    cmdtbl->prdt_entry[i].dba = (DWORD)buf;
-    cmdtbl->prdt_entry[i].dbc = count<<9;    // 512 bytes per sector
-    cmdtbl->prdt_entry[i].i = 1;
+**LBA(6)** を 1 にすると LBA 方式でのアドレッシングを使うことを示す。0 にすると CHS 方式でのアドレッシングとなる。現代において CHS を使うことはほぼないはずだ。
 
-    // Setup command
-    FIS_REG_H2D *cmdfis = (FIS_REG_H2D*)(&cmdtbl->cfis);
+**DEV(4)** はマスター/スレーブの選択ビットであるが、SATA では使われないはず。0 にしておく。
 
-    cmdfis->fis_type = FIS_TYPE_REG_H2D;
-    cmdfis->c = 1;    // Command
-    cmdfis->command = ATA_CMD_READ_DMA_EX;
+**HEAD(3:0)** は CHS アドレッシングにおける Head アドレスを指定する。LBA モードでは使わない。
 
-    cmdfis->lba0 = (BYTE)startl;
-    cmdfis->lba1 = (BYTE)(startl>>8);
-    cmdfis->lba2 = (BYTE)(startl>>16);
-    cmdfis->device = 1<<6;    // LBA mode
+## コードサンプル
 
-    cmdfis->lba3 = (BYTE)(startl>>24);
-    cmdfis->lba4 = (BYTE)starth;
-    cmdfis->lba5 = (BYTE)(starth>>8);
-
-    cmdfis->countl = LOBYTE(count);
-    cmdfis->counth = HIBYTE(count);
-
-    // The below loop waits until the port is no longer busy before issuing a new command
-    while ((port->tfd & (ATA_DEV_BUSY | ATA_DEV_DRQ)) && spin < 1000000)
-    {
-        spin++;
-    }
-    if (spin == 1000000)
-    {
-        trace_ahci("Port is hung\n");
-        return FALSE;
-    }
-
-    port->ci = 1<<slot;    // Issue command
-
-    // Wait for completion
-    while (1)
-    {
-        // In some longer duration reads, it may be helpful to spin on the DPS bit
-        // in the PxIS port field as well (1 << 5)
-        if ((port->ci & (1<<slot)) == 0)
-            break;
-        if (port->is & HBA_PxIS_TFES)    // Task file error
-        {
-            trace_ahci("Read disk error\n");
-            return FALSE;
-        }
-    }
-
-    // Check again
-    if (port->is & HBA_PxIS_TFES)
-    {
-        trace_ahci("Read disk error\n");
-        return FALSE;
-    }
-
-    return TRUE;
-}
-
-// Find a free command list slot
-int find_cmdslot(HBA_PORT *port)
-{
-    // If not set in SACT and CI, the slot is free
-    DWORD slots = (m_port->sact | m_port->ci);
-    for (int i=0; i<cmdslots; i++)
-    {
-        if ((slots&1) == 0)
-            return i;
-        slots >>= 1;
-    }
-    trace_ahci("Cannot find free command list entry\n");
-    return -1;
-}
-```
+[AHCI コード例](./AHCI_code_example) でいくつかのコード例を紹介する。

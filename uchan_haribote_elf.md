@@ -1,5 +1,8 @@
 # はりぼて OS で ELF バイナリのアプリを起動したい！
 
+ソースコード
+https://github.com/osdev-jp/elf_haribote
+
 変更したところメモ
 
 - haribote/ipl09.nas

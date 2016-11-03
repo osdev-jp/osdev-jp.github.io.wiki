@@ -9,6 +9,7 @@
 - [ガイドライン](https://github.com/osdev-jp/osdev-jp.github.io/wiki/Guidlines)
 - [OS 開発を始める人たちへ](https://github.com/osdev-jp/osdev-jp.github.io/wiki/for-begginers)
 - [イベントカレンダー](./event-calendar)
+- [自作 OS ニュース](./homemade-os-news)
 
 ### 技術メモ
 

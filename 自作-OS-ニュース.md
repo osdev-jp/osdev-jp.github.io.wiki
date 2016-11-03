@@ -1,6 +1,6 @@
 日付が先のものほど上にあります。
 
-- neriring さんがはりぼて OS を UEFI で起動する改造記事を公開
+- 2016/11/04 : neriring さんがはりぼて OS を UEFI で起動する改造記事を公開
   - [はりぼてOSをUEFIで起動する](http://neriring.hatenablog.jp/entry/2016/11/04/030439)
 
 ## 自作 OS ニュースとは

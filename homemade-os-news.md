@@ -1,5 +1,6 @@
 日付が先のものほど上にあります。
 
+- 2016/11/04 : uchan_nos さんが [自作OSアドベントカレンダー](http://www.adventar.org/calendars/1666) を作成、公開
 - 2016/11/04 : neriring さんがはりぼて OS を UEFI で起動する改造記事を公開
   - [はりぼてOSをUEFIで起動する](http://neriring.hatenablog.jp/entry/2016/11/04/030439)
 

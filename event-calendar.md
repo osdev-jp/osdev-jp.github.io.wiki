@@ -7,13 +7,15 @@ osdev-jpの公式的なイベントを記録していきます。
 
 日付が先のものほど上にあります。
 
-- 2016年12月01日：
-[自作OS Advent Calendar 2016](http://www.adventar.org/calendars/1666) が開始
+- 2017年01月22日：
+5回目の「自作OSもくもく会」を開催。 https://atnd.org/events/84607
 
 ## 活動実績
 
 日付が新しいほど上にあります。
 
+- 2016年12月01日：
+[自作OS Advent Calendar 2016](http://www.adventar.org/calendars/1666) を実施。
 - 2016年11月26日：
 4回目の「自作OSもくもく会」を開催。
 - 2016年11月06日：

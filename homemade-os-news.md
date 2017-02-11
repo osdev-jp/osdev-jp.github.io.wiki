@@ -2,6 +2,9 @@
 
 日付が先のものほど上にあります。
 
+
+
+- 2017/02/12 : uzusayuu が [「30日でできる！OS自作入門」のHaribote OSをラズベリーパイに移植してみた](http://uzusayuu.hatenadiary.jp/entry/2017/02/12/064131) という記事を公開。
 - 2017/01/27 : tenpoku1000 が [x64 UEFI 対応 OS 自作入門](https://twitter.com/tenpoku1000/status/762552874588971012) を書き始める。
 - 2016/11/04 : uchan_nos が [自作OSアドベントカレンダー](http://www.adventar.org/calendars/1666) を作成、公開
 - 2016/11/04 : neriring がはりぼて OS を UEFI で起動する改造記事を公開

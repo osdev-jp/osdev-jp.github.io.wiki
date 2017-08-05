@@ -16,9 +16,9 @@ USB 規格と物理層をつなぐのがホストコントローラで、これ�
 
 ## 資料リンク
 
-- USB 規格
-    - http://wiki.osdev.org/USB
-- xHCI 仕様書
-    - xHCI for Universal Serial Bus: Specification (PDF)
-- PCI メモ
-    [PCI-Memo]
+- USB
+    - USB 規格の解説 http://wiki.osdev.org/USB
+- xHCI
+    - インテルの xHCI 規格書 xHCI for Universal Serial Bus: Specification (PDF)
+- PCI
+    - [PCI メモ](./PCI-Memo)

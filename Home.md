@@ -28,6 +28,7 @@
 #### デバイスドライバ
 - [PCI メモ](./PCI-Memo)
 - [AHCI メモ](./AHCI-Memo)
+- [USB メモ](./USB-Memo)
 
 #### ファイルシステム
 - ext4

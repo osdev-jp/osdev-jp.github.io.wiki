@@ -80,5 +80,5 @@ TRB にはいくつも種類があるが、Command Ring で処理できる TRB �
 
 Command Ring にコマンドを発行するやり方：
 
-1. 1 つ以上の Command Descriptor（TRB を 1 包んだ構造体）を Command Ring に配置する。
+1. 1 つ以上の Command Descriptor（Command TRB の別名）を Command Ring に配置する。
 2. Host Controller Doorbell を鳴らす。

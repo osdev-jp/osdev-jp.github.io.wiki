@@ -67,3 +67,13 @@ xHCI 規格書の 4.2 "Host Controller Initialization" にいろいろ書いて�
 QEMU に `-device usb-kbd` を指定すると PS/2 キーボードの代わりに USB キーボードが接続される。
 OS に処理が渡った時点でこの USB キーボードは状態 "Configured" になっており、USB デバイスアドレスやいくつかのエンドポイントなどが設定済みだ。
 ただ、USB キーボードから PC 方向のエンドポイントが Disabled になっているようなので、Configure Endpoint コマンドを発行する必要がある。
+
+## Command Ring
+
+xHC に対するコマンドの発行は Command Ring というキューにより行う。
+Command Ring にコマンドを積み、xHC にコマンド発行の合図を送ると xHC がコマンドを読み取って動作する。
+OS が「プロデューサ」、xHC が「コンシューマ」の役目である。
+
+Command Ring は 1 つの xHC インスタンスにつき 1 つだけ存在する。
+Command Ring は TRB（Transfer Request Block）というデータ構造をやり取りするためのキューだ。
+TRB にはいくつも種類があるが、Command Ring で処理できる TRB の種類は限られている。

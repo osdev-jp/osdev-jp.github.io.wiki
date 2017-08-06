@@ -77,3 +77,8 @@ OS が「プロデューサ」、xHC が「コンシューマ」の役目であ�
 Command Ring は 1 つの xHC インスタンスにつき 1 つだけ存在する。
 Command Ring は TRB（Transfer Request Block）というデータ構造をやり取りするためのキューだ。
 TRB にはいくつも種類があるが、Command Ring で処理できる TRB の種類は限られている。
+
+Command Ring にコマンドを発行するやり方：
+
+1. 1 つ以上の Command Descriptor（TRB を 1 包んだ構造体）を Command Ring に配置する。
+2. Host Controller Doorbell を鳴らす。

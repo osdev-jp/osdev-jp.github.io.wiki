@@ -57,12 +57,9 @@ xHCI 規格書の 1.6 "Terms and Abbreviations" 参照。
 
 ## xHC の初期化
 
-xHCI 規格書の 4.2 "Host Controller Initialization" 参照。
+xHCI 規格書の 4.2 "Host Controller Initialization" にいろいろ書いてあるが、UEFI が良い感じに初期化してくれているはず。
+したがって、USBCMD レジスタの Run/Stop ビットを 1 にするだけでコントローラの初期化は完了する。
 
-- 電源 ON 後 USBSTS.CNR （Controller Not Ready）ビットが 0 になるまで待つ。
+この後、接続されているデバイスの列挙とそれぞれのデバイスの初期化を行う。
+やはり、電源投入時から接続されている USB デバイスについては UEFI が初期化してくれているので、やるべき作業はとても少ない。
 
-特に順番は規定しないが、以下の処理を USBCMD.Run/Stop ビットを 1 にする前に完了させる必要がある。
-
-- CONFIG.MaxSlotsEn を使いたい Device Slot の最大数に設定する。
-- MaxSlotsEn + 1 の数の要素を持つ DCBAA 領域を用意して、先頭アドレス（仮想ではなく、物理アドレス）を DCBAAP に設定する。
-- Command Ring Control レジスタ

@@ -100,3 +100,11 @@ Interrupter 0 のための Interrupter Register Set 0 は、Runtime Registers �
 ERST がどこにあるかは、Event Ring Segment Table Base Address（ERSTBA、上述）レジスタに設定されている。
 
 TRB のためのキューは 3 種類ある。Transfer Ring、Command Ring、Event Ring。
+Event Ring だけ、xHC がプロデューサ、OS がコンシューマとなる。他の 2 つは逆。
+
+xHC は Producer Cycle State ビット（=PCS、初期値 1）を持っていて、書き込みポインタが Event Ring を 1 週するたびにビットを反転させる。
+xHC が Event TRB をキューに突っ込むときに PCS ビットを TRB の Cycle ビットに設定する。
+
+OS も Consumer Cycle State ビット（=CCS、初期値 1）を保持し、読み込みポインタが Event Ring を 1 週するたびにビットを反転させる。
+読み込んだ TRB の Cycle ビットが CCS と一致すれば有効な要素、一致しなければ無効な要素と判断できる。
+ビットが一致しない TRB を読み込んだら、その TRB の先頭アドレスを Event Ring Dequeue Pointer（xHC 側が保持する読み込みポインタ）に設定すると、xHC はそこまでのデータが全部 OS 側で処理されたと認識する。

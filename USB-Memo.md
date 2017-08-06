@@ -63,3 +63,6 @@ xHCI 規格書の 4.2 "Host Controller Initialization" にいろいろ書いて�
 この後、接続されているデバイスの列挙とそれぞれのデバイスの初期化を行う。
 やはり、電源投入時から接続されている USB デバイスについては UEFI が初期化してくれているので、やるべき作業はとても少ない。
 
+これは UEFI の実装に依るかもしれないが、UEFI の OSS 実装である OVMF（を載せた QEMU）では、xHCI 規格書の 4.3.4 "Address Assignment" からやれば良さそうだ。
+具体的には Address Device Command を Command Ring に突っ込むことでこれを行う。
+

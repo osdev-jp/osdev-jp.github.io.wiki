@@ -98,3 +98,5 @@ Interrupter 0 のための Interrupter Register Set 0 は、Runtime Registers �
 各 Event Ring は実際にはいくつものセグメント（Event Ring Segment）からなる。
 各セグメントのベースアドレスとサイズ（Event Ring Segment に格納できる TRB の数）は、Event Ring Segment Table（ERST）に設定されている。
 ERST がどこにあるかは、Event Ring Segment Table Base Address（ERSTBA、上述）レジスタに設定されている。
+
+TRB のためのキューは 3 種類ある。Transfer Ring、Command Ring、Event Ring。

@@ -62,7 +62,8 @@ xHCI 規格書の 4.2 "Host Controller Initialization" にいろいろ書いて�
 
 この後、接続されているデバイスの列挙とそれぞれのデバイスの初期化を行う。
 やはり、電源投入時から接続されている USB デバイスについては UEFI が初期化してくれているので、やるべき作業はとても少ない。
+これは UEFI の実装に依るかもしれないが、UEFI の OSS 実装である OVMF（を載せた QEMU）では、USB デバイスの一般的な初期化は完了した状態で OS に処理が渡ってくる。
 
-これは UEFI の実装に依るかもしれないが、UEFI の OSS 実装である OVMF（を載せた QEMU）では、xHCI 規格書の 4.3.4 "Address Assignment" からやれば良さそうだ。
-具体的には Address Device Command を Command Ring に突っ込むことでこれを行う。
-
+QEMU に `-device usb-kbd` を指定すると PS/2 キーボードの代わりに USB キーボードが接続される。
+OS に処理が渡った時点でこの USB キーボードは状態 "Configured" になっており、USB デバイスアドレスやいくつかのエンドポイントなどが設定済みだ。
+ただ、USB キーボードから PC 方向のエンドポイントが Disabled になっているようなので、Configure Endpoint コマンドを発行する必要がある。

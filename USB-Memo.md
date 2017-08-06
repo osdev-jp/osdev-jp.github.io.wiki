@@ -82,3 +82,11 @@ Command Ring にコマンドを発行するやり方：
 
 1. 1 つ以上の Command Descriptor（Command TRB の別名）を Command Ring に配置する。
 2. Host Controller Doorbell を鳴らす。
+
+## Event Ring
+
+コマンドに対する結果などが通知されるキュー。
+
+Interrupter 毎に Event Ring が用意されている。
+0 番の Interrupter に対する Event Ring を "Primary Event Ring"、その他の Interrupter に対するものを "Secondary Event Ring" と呼ぶ。
+0 番の Interrupter のためのレジスタ IR0 は Runtime Registers（Capability Registers の RTSOFF でオフセットを取得できる）の 0x0020h にある。

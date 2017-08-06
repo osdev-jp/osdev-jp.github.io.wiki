@@ -86,9 +86,15 @@ Command Ring にコマンドを発行するやり方：
 ## Event Ring
 
 コマンドに対する結果などが通知されるキュー。
+xHCI 規格書 4.9.4 Figure 19: Segmented Event Ring Example
 
 Interrupter 毎に Event Ring が用意されている。
-0 番の Interrupter に対する Event Ring を "Primary Event Ring"、その他の Interrupter に対するものを "Secondary Event Ring" と呼ぶ。
-0 番の Interrupter のためのレジスタ Interrupter Register Set 0 は Runtime Registers（Capability Registers の RTSOFF でオフセットを取得できる）の 0x0020h にある。
+0 番目の Interrupter（Interrupter 0）に対する Event Ring を "Primary Event Ring"、その他の Interrupter に対するものを "Secondary Event Ring" と呼ぶ。
 
-Interrupter Register Set の ERSTBA、ERDP がそれぞれ Event Ring のベースアドレス、Event Ring の読み出しポインタを示す。
+各 Interrupter は Interrupter Register Set というレジスタセットを持っていて、その中の ERSTBA、ERDP がそれぞれ Event Ring のベースアドレス、Event Ring の読み出しポインタを示す。
+Interrupter Register Set は Runtime Registers（Capability Registers の RTSOFF でオフセットを取得できる）に存在する。
+Interrupter 0 のための Interrupter Register Set 0 は、Runtime Registers の 0x0020h にある。
+
+各 Event Ring は実際にはいくつものセグメント（Event Ring Segment）からなる。
+各セグメントのベースアドレスとサイズ（Event Ring Segment に格納できる TRB の数）は、Event Ring Segment Table（ERST）に設定されている。
+ERST がどこにあるかは、Event Ring Segment Table Base Address（ERSTBA、上述）レジスタに設定されている。

@@ -89,4 +89,6 @@ Command Ring にコマンドを発行するやり方：
 
 Interrupter 毎に Event Ring が用意されている。
 0 番の Interrupter に対する Event Ring を "Primary Event Ring"、その他の Interrupter に対するものを "Secondary Event Ring" と呼ぶ。
-0 番の Interrupter のためのレジスタ IR0 は Runtime Registers（Capability Registers の RTSOFF でオフセットを取得できる）の 0x0020h にある。
+0 番の Interrupter のためのレジスタ Interrupter Register Set 0 は Runtime Registers（Capability Registers の RTSOFF でオフセットを取得できる）の 0x0020h にある。
+
+Interrupter Register Set の ERSTBA、ERDP がそれぞれ Event Ring のベースアドレス、Event Ring の読み出しポインタを示す。

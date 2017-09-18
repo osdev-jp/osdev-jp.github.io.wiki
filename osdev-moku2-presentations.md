@@ -4,8 +4,8 @@
 | 2017/09/18 | @yohgami | UEFIで始めるLinux From Scratch | https://www.slideshare.net/secret/j4Iq3F06JMEVgK |
 | 2017/09/18 | @yitabashi | リアルタイムOSのスケジューラとAPIの設計と実装(仮) | |
 | 2017/07/02 | @uchan_nos | WalB: Real-time and Incremental Backup System for Block Devices | https://ossjapan2017.sched.com/event/AOn5 |
-| 2017/07/02 | @Mopp_jp | 自作OSからみたメモリ管理概論 | |
+| 2017/07/02 | @Mopp_jp | 自作OSからみたメモリ管理概論 | https://docs.google.com/presentation/d/1pNo5bdUNetkEuOdfMwJGPQvFHYQe6aM9vPwaF0RuPqo/edit?usp=sharing |
 | 2017/07/02 | @tnishinaga | KOZOSをRaspberry Piに移植してみた | https://speakerdeck.com/tnishinaga/raspiyi-zhi-sitemita |
-| 2017/04/23 | @Mopp_jp | 自作OSのメモリ管理アルゴリズム詳解（仮） | |
+| 2017/04/23 | @Mopp_jp | 自作OSのメモリ管理アルゴリズム詳解（仮） | https://docs.google.com/presentation/d/1hxOPD1N0PVe0LKs8UTGYgfxAgfvyGgtFnY-phD_E2jc/edit#slide=id.p |
 | 2017/04/23 | @uchan_nos | はりぼてOSにカーネルモジュール機能を付けよう（仮） | |
 | 2017/04/23 | etokiwa | スマホ向けOS市場の新たな可能性 | |

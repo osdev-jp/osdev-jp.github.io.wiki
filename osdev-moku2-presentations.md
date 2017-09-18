@@ -9,3 +9,4 @@
 | 2017/04/23 | @Mopp_jp | [自作OSのメモリ管理アルゴリズム詳解（仮）](https://docs.google.com/presentation/d/1hxOPD1N0PVe0LKs8UTGYgfxAgfvyGgtFnY-phD_E2jc/edit#slide=id.p) |
 | 2017/04/23 | @uchan_nos | はりぼてOSにカーネルモジュール機能を付けよう（仮） |
 | 2017/04/23 | etokiwa | スマホ向けOS市場の新たな可能性 |
+| 2016/11/26 | @uchan_nos | [はりぼて OS で ELF なアプリを起動してみた](https://www.slideshare.net/uchan_nos/os-elf) |

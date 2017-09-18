@@ -6,3 +6,6 @@
 | 2017/07/02 | @uchan_nos | WalB: Real-time and Incremental Backup System for Block Devices | |
 | 2017/07/02 | @Mopp_jp | 自作OSからみたメモリ管理概論 | |
 | 2017/07/02 | @tnishinaga | KOZOSをRaspberry Piに移植してみた | https://speakerdeck.com/tnishinaga/raspiyi-zhi-sitemita |
+| 2017/04/23 | @Mopp_jp | 自作OSのメモリ管理アルゴリズム詳解（仮） | |
+| 2017/04/23 | @uchan_nos | はりぼてOSにカーネルモジュール機能を付けよう（仮） | |
+| 2017/04/23 | etokiwa | スマホ向けOS市場の新たな可能性 | |

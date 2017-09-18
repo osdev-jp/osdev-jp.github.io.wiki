@@ -10,6 +10,7 @@
 - [OS 開発を始める人たちへ](https://github.com/osdev-jp/osdev-jp.github.io/wiki/for-begginers)
 - [イベントカレンダー](./event-calendar)
 - [自作 OS ニュース](./homemade-os-news)
+- [自作 OS もくもく会 資料](./osdev-moku2-presentations)
 
 ### 技術メモ
 

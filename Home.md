@@ -38,13 +38,13 @@
 ### 個人メモ
 
 - hikaliumのメモ
- - [16bitリアルモードから32bit保護モードへの移行](./hikalium_001)
- - [ddコマンドの使い方](./hikalium_002)
- - [Macでアセンブラ開発環境を整える](./hikalium_003)
- - [雑多なコマンドメモ](./hikalium_004)
+    - [16bitリアルモードから32bit保護モードへの移行](./hikalium_001)
+    - [ddコマンドの使い方](./hikalium_002)
+    - [Macでアセンブラ開発環境を整える](./hikalium_003)
+    - [雑多なコマンドメモ](./hikalium_004)
 
 - uchan のメモ
- - [はりぼて OS で ELF](./uchan_haribote_elf)
+    - [はりぼて OS で ELF](./uchan_haribote_elf)
 
 - sksatのメモ
- - [wikiのテスト](./sksat_test)
+    - [wikiのテスト](./sksat_test)

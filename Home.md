@@ -45,3 +45,6 @@
 
 - uchan のメモ
  - [はりぼて OS で ELF](./uchan_haribote_elf)
+
+- sksatのメモ
+ - [wikiのテスト](./sksat_test)

@@ -1,3 +1,10 @@
+## この Wiki のルール（重要！）
+
+- みんなが楽しく過ごせるように、マナーを守ってね。
+- マナーを守れば、どのページも自由に編集して OK です。
+- **利用が初めての人** は、まず自己紹介のページを作って、そこで練習してくださいね。
+    - 画面右上の「New Page」ボタンから作れます。
+
 ## Core Wiki の目次
 - [Core Wiki トップページ](http://osdev-jp.readthedocs.io/ja/latest/)
 - [資料集](http://osdev-jp.readthedocs.io/ja/latest/general/references.html)

@@ -1,6 +1,7 @@
 USB のホスト側の制御（特に xHCI）についてのメモ書き
 
 2017/08/05 by uchan
+2017/10/27 updated by uchan
 
 ## USB 制御の概要
 
@@ -82,6 +83,8 @@ Command Ring にコマンドを発行するやり方：
 
 1. 1 つ以上の Command Descriptor（Command TRB の別名）を Command Ring に配置する．
 2. Host Controller Doorbell を鳴らす．
+
+コマンドを発行するためには，発行先の Slot をまず有効化する必要がある．Enable Slot コマンドにより有効化できる（xHCI 規格書 4.5.3）．
 
 ## Event Ring
 

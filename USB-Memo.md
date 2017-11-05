@@ -58,8 +58,15 @@ xHCI 規格書の 1.6 "Terms and Abbreviations" 参照．
 
 ## xHC の初期化
 
-xHCI 規格書の 4.2 "Host Controller Initialization" にいろいろ書いてあるが，UEFI が良い感じに初期化してくれているはず．
-したがって，USBCMD レジスタの Run/Stop ビットを 1 にするだけでコントローラの初期化は完了する．
+xHCI 規格書の 4.2 "Host Controller Initialization" にいろいろ書いてある．
+レジスタやメモリ上のデータ構造を初期化し，最終的に USBCMD レジスタの Run/Stop ビットを 1 にするとコントローラが動き出す．
+
+1. Host Controller Reset（USBCMD.HCRST に 1 を書き込む）
+    - PCI コンフィグレーションレジスタを除くレジスタ群が初期化される
+2. Primary Interrupter（Interrupter Register Set 0）の初期化
+    - R/S ビットを 1 にする前に Primary Interrupter レジスタ群を初期化する必要がある
+    - 最低限 Event Ring Segment Table Address と Event Ring Dequeue Pointer を書き込む
+3. 
 
 この後，接続されているデバイスの列挙とそれぞれのデバイスの初期化を行う．
 やはり，電源投入時から接続されている USB デバイスについては UEFI が初期化してくれているので，やるべき作業はとても少ない．

@@ -65,7 +65,7 @@ xHCI 規格書の 4.2 "Host Controller Initialization" にいろいろ書いて�
     - PCI コンフィグレーションレジスタを除くレジスタ群が初期化される
 2. Primary Interrupter（Interrupter Register Set 0）の初期化
     - R/S ビットを 1 にする前に Primary Interrupter レジスタ群を初期化する必要がある
-    - 最低限 Event Ring Segment Table Address と Event Ring Dequeue Pointer を書き込む
+    - 最低限 Event Ring 関係のレジスタに設定を行う
 3. 
 
 この後，接続されているデバイスの列挙とそれぞれのデバイスの初期化を行う．

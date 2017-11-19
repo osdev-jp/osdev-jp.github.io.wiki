@@ -62,3 +62,6 @@
 
 - zuvizudarのメモ
     - [自己紹介](./zuvizudar)
+
+- Vanellopeのメモ
+    - [自己紹介](./Vanellope)

@@ -60,5 +60,5 @@
     - [自己紹介](./sksat)
     - [wikiのテスト](./sksat_test)
 
-- zuvizudar
-    - [test](./test)
+- zuvizudarのメモ
+    - [test](./zuvizudar)

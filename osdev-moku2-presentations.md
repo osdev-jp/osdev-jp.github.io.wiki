@@ -1,5 +1,7 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2017/11/19 | @akachochin | [ビギナーのためのACPI](https://www.slideshare.net/akachochin/acpi-82304408) |
+| 2017/11/19 | @rui314 | [スタティックリンカlldの話](http://goo.gl/fVCgLk) |
 | 2017/09/18 | @uchan_nos | [UEFI による ELF バイナリの起動](https://www.slideshare.net/uchan_nos/uefielf) |
 | 2017/09/18 | @yohgami | [UEFIで始めるLinux From Scratch](https://www.slideshare.net/secret/j4Iq3F06JMEVgK) |
 | 2017/09/18 | @yitabashi | リアルタイムOSのスケジューラとAPIの設計と実装(仮) |

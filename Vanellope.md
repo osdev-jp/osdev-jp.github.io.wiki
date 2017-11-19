@@ -1,5 +1,6 @@
 下記リンク、自分の全容です。これ以上でもこれ以下でもないです。
-(https://twitter.com/Vane11ope)
+
+https://twitter.com/Vane11ope
 
 * 元カノ: 30日自作OS本
 * 今カノ: 大熱血アセンブラ入門

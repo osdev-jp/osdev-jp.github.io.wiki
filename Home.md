@@ -53,6 +53,7 @@
     - [雑多なコマンドメモ](./hikalium_004)
 
 - uchan のメモ
+    - [自己紹介](./uchan_nos)
     - [はりぼて OS で ELF](./uchan_haribote_elf)
 
 - sksatのメモ

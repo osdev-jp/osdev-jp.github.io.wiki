@@ -57,4 +57,5 @@
     - [はりぼて OS で ELF](./uchan_haribote_elf)
 
 - sksatのメモ
+    - [自己紹介](./sksat)
     - [wikiのテスト](./sksat_test)

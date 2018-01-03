@@ -68,6 +68,9 @@ xHCI Spec 5.4 Host Controller Operational Registers によれば，特別に記�
 必要なら Dword で読んだ後でビットマスクをかける．
 Dword 中の特定の場所だけ変更したければ，read/modify/write を行うべし．
 
+書き込みだけでなく読み込み幅の制約があるのは，Operational Registers は xHC によって変更されることがあるためだろう．
+一回の mov で 32 ビットを読まないと，一貫性のある結果にならないことがあり得る．
+
 ### Runtime Registers の読み書き制約
 
 xHCI Spec 5.5 Host Controller Runtime Registers にある．基本的に Operational Registers の読み書き制約に準ずる．

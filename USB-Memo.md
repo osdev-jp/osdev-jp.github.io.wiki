@@ -85,6 +85,7 @@ xHCI Spec 5.6 Doorbell Registers によれば，Doorbell Registers は全部 32 
 
 Extended Capabilities の各レジスタに関する読み書き制約は xHCI Spec に記載がない．
 そのため，実装が許せばバイトアクセスが可能であるし，バイトアクセスができない実装があってもおかしくない．
+どのパソコンでも動かせるようなドライバを作るなら，バイトアクセスできない前提でプログラムを書くのが良いだろう．
 
 ただし xHCI Spec 5.1 Register Conventions 節に次の注釈がある．
 
@@ -92,8 +93,7 @@ Extended Capabilities の各レジスタに関する読み書き制約は xHCI S
 
 USBLEGSUP レジスタは 32 ビット幅ではあるが，とある事情によりバイト幅の読み書きができる必要があるという意味だ．
 特に，バイト幅の書き込みができることが重要である．
-すなわち，USBLEGSUP 以外のレジスタは実装によってはバイトアクセスができたりできなかったりしてもおかしくない．
-どのパソコンでも動かせるようなドライバを書くのであれば USBLEGSUP 以外の Extended Capabilities レジスタはバイトアクセスすべきでない．
+USBLEGSUP はどの xHC 実装であってもバイトアクセス可能なはずである．
 
 ### 制約まとめ
 

@@ -56,14 +56,9 @@ Dword 幅で書き込めばよい．
 
 書き込みに関するビット幅の制約は 5 章で紹介されているレジスタ群だけでなく，7 章の Extended Capabilities の各レジスタにも当然適用される．
 
-### USB Legacy Support (USBLEGSUP) の例外
-
-USBLEGSUP レジスタは 32 ビット幅ではあるが，バイト幅の読み書きが可能である．
-
 ### Operational Registers の読み書き制約
 
-xHCI Spec 5.4 Host Controller Operational Registers によれば，特別に記載がない限りすべてのレジスタは Dword で読む必要がある．
-（規格書には読み込み時のビット幅制約しか記載がないが，恐らく書き込み時も Dword で行う必要があるだろう）
+xHCI Spec 5.4 Host Controller Operational Registers によれば，特別に記載がない限りすべてのレジスタは Dword で読み書きする必要がある（規格書には読み込み時のビット幅制約しか記載がないが，恐らく書き込み時も Dword で行う必要があるだろう）．
 必要なら Dword で読んだ後でビットマスクをかける．
 Dword 中の特定の場所だけ変更したければ，read/modify/write を行うべし．
 
@@ -76,6 +71,19 @@ xHCI Spec 5.5 Host Controller Runtime Registers にある．基本的に Operati
 ### Doorbell Registers の読み書き制約
 
 xHCI Spec 5.6 Doorbell Registers によれば，Doorbell Registers は全部 32 ビット幅であり，Dword 幅で読み書きをする必要がある．
+
+### Extended Capabilities の読み書き制約
+
+xHCI Spec の記載が不完全であり，Extended Capabilities の各レジスタに関する読み書き制約を把握できなかった．
+制約を把握するためのヒントとして，xHCI Spec 5.1 Register Conventions 節にある次の注釈が役立つだろう．
+
+> The USB Legacy Support (USBLEGSUP) Extended Capability requires support for Byte accesses for Semaphore address, refer to section 7.1.
+
+USBLEGSUP レジスタは 32 ビット幅ではあるが，とある事情によりバイト幅の読み書きができる必要があるという意味だ．
+特に，バイト幅の書き込みができることが重要である．
+上記の注釈は xHCI の実装者に向けたものだと考えられる．
+
+この注釈があるということは，その他の Extended Capabilities レジスタはバイトアクセスが不可能であることを前提とすべきだろう．
 
 ## Device Slot 関連の用語
 

@@ -41,6 +41,28 @@ PCI コンフィギュレーション空間の BAR で MMIO 空間のアドレ�
 
 MMIO 空間の先頭（Base offset 00h）には xHCI Capability Registers が配置されている．
 Capability Registers の直後から Operational Registers が続く．
+xHCI Extended Capabilities の各レジスタはリンクリスト状に連なって存在する．
+
+### 64 ビットレジスタの書き込み制約
+
+MMIO 空間のレジスタに書き込みを行う際は，特別に記載がない限りバイト単位で書き込めない（xHCI Spec 5.1 Register Conventions 節）．
+xHC が 64 ビットアドレッシングをサポートする場合（AC64 = 1），64 ビット幅のレジスタに書き込む際は Qword 幅で書き込む必要がある．
+すなわち一度の mov 命令で 8 バイトを書き込む．
+（規格書には 64 ビット mov ができないシステムで 64 ビットアドレッシングを行うための方法が記載されているが，ここでは割愛する）
+
+64 ビット幅のレジスタはアドレスを記録するためのレジスタである．
+そのため xHC が 32 ビットアドレッシングをサポートする場合（AC64 = 0），64 ビット幅のレジスタの上位 32 ビットは使用されない．
+Dword 幅で書き込めばよい．
+
+書き込みに関するビット幅の制約は 5 章で紹介されているレジスタ群だけでなく，7 章の Extended Capabilities の各レジスタにも当然適用される．
+
+### USB Legacy Support (USBLEGSUP) の例外
+
+USBLEGSUP レジスタは 32 ビット幅ではあるが，バイト幅の読み書きが可能である．
+
+### Doorbell レジスタの読み書き制約
+
+xHCI Spec 5.6 Doorbell Registers によれば，Doorbell レジスタは全部 32 ビット幅であり，Dword 幅で読み書きをする必要がある．
 
 ## Device Slot 関連の用語
 

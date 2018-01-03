@@ -60,9 +60,22 @@ Dword 幅で書き込めばよい．
 
 USBLEGSUP レジスタは 32 ビット幅ではあるが，バイト幅の読み書きが可能である．
 
-### Doorbell レジスタの読み書き制約
+### Operational Registers の読み書き制約
 
-xHCI Spec 5.6 Doorbell Registers によれば，Doorbell レジスタは全部 32 ビット幅であり，Dword 幅で読み書きをする必要がある．
+xHCI Spec 5.4 Host Controller Operational Registers によれば，特別に記載がない限りすべてのレジスタは Dword で読む必要がある．
+（規格書には読み込み時のビット幅制約しか記載がないが，恐らく書き込み時も Dword で行う必要があるだろう）
+必要なら Dword で読んだ後でビットマスクをかける．
+Dword 中の特定の場所だけ変更したければ，read/modify/write を行うべし．
+
+### Runtime Registers の読み書き制約
+
+xHCI Spec 5.5 Host Controller Runtime Registers にある．基本的に Operational Registers の読み書き制約に準ずる．
+
+ただし Runtime Registers に存在する Qword のアドレスフィールドには Qword 幅で書き込む必要がある．
+
+### Doorbell Registers の読み書き制約
+
+xHCI Spec 5.6 Doorbell Registers によれば，Doorbell Registers は全部 32 ビット幅であり，Dword 幅で読み書きをする必要がある．
 
 ## Device Slot 関連の用語
 

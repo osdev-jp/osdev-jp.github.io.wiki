@@ -141,6 +141,10 @@ QEMU に `-device usb-kbd` を指定すると PS/2 キーボードの代わり�
 OS に処理が渡った時点でこの USB キーボードは状態 "Configured" になっており，USB デバイスアドレスやいくつかのエンドポイントなどが設定済みだ．
 ただ，USB キーボードから PC 方向のエンドポイントが Disabled になっているようなので，Configure Endpoint コマンドを発行する必要がある．
 
+### Address Device Command TRB
+
+Input Context を 16 バイト境界に配置する必要がある，と規格に書いてあるが，私が使っているボードの xHC 実装は 32 バイト境界でないとエラーになるようだ．
+
 ## Command Ring
 
 xHC に対するコマンドの発行は Command Ring というキューにより行う．

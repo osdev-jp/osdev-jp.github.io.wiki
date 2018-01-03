@@ -56,6 +56,12 @@ Dword 幅で書き込めばよい．
 
 書き込みに関するビット幅の制約は 5 章で紹介されているレジスタ群だけでなく，7 章の Extended Capabilities の各レジスタにも当然適用される．
 
+### Capability Registers の読み込み制約
+
+Capability Registers はすべて read-only なので書き込み制約はない．
+
+読み込みについても特に記載がなく，また 1 バイトのレジスタが存在することから，バイト幅での読み込みができると考えて良さそうだ．
+
 ### Operational Registers の読み書き制約
 
 xHCI Spec 5.4 Host Controller Operational Registers によれば，特別に記載がない限りすべてのレジスタは Dword で読み書きする必要がある（規格書には読み込み時のビット幅制約しか記載がないが，恐らく書き込み時も Dword で行う必要があるだろう）．

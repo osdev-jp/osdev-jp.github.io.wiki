@@ -83,16 +83,29 @@ xHCI Spec 5.6 Doorbell Registers によれば，Doorbell Registers は全部 32 
 
 ### Extended Capabilities の読み書き制約
 
-xHCI Spec の記載が不完全であり，Extended Capabilities の各レジスタに関する読み書き制約を把握できなかった．
-制約を把握するためのヒントとして，xHCI Spec 5.1 Register Conventions 節にある次の注釈が役立つだろう．
+Extended Capabilities の各レジスタに関する読み書き制約は xHCI Spec に記載がない．
+そのため，実装が許せばバイトアクセスが可能であるし，バイトアクセスができない実装があってもおかしくない．
+
+ただし xHCI Spec 5.1 Register Conventions 節に次の注釈がある．
 
 > The USB Legacy Support (USBLEGSUP) Extended Capability requires support for Byte accesses for Semaphore address, refer to section 7.1.
 
 USBLEGSUP レジスタは 32 ビット幅ではあるが，とある事情によりバイト幅の読み書きができる必要があるという意味だ．
 特に，バイト幅の書き込みができることが重要である．
-上記の注釈は xHCI の実装者に向けたものだと考えられる．
+すなわち，USBLEGSUP 以外のレジスタは実装によってはバイトアクセスができたりできなかったりしてもおかしくない．
+どのパソコンでも動かせるようなドライバを書くのであれば USBLEGSUP 以外の Extended Capabilities レジスタはバイトアクセスすべきでない．
 
-この注釈があるということは，その他の Extended Capabilities レジスタはバイトアクセスが不可能であることを前提とすべきだろう．
+### 制約まとめ
+
+レジスタのアクセス制約をまとめる．
+
+| レジスタ種別 | 読み | 書き |
+|-------------|------|------|
+| Capability Registers | 特に制約はない | 書き込みは不可 |
+| Operational Registers | Dword | Dword |
+| Runtime Registers | Dword | Dword（64 ビットアドレスフィールドは Qword） |
+| Doorbell Registers | Dword | Dword |
+| 
 
 ## Device Slot 関連の用語
 

@@ -105,7 +105,8 @@ USBLEGSUP はどの xHC 実装であってもバイトアクセス可能なは�
 | Operational Registers | Dword | Dword |
 | Runtime Registers | Dword | Dword（64 ビットアドレスフィールドは Qword） |
 | Doorbell Registers | Dword | Dword |
-| 
+| Extended Capabilities | 特に制約はない | 特に制約はない |
+| USBLEGSUP | Byte でも可 | Byte でも可 |
 
 ## Device Slot 関連の用語
 
@@ -141,9 +142,10 @@ QEMU に `-device usb-kbd` を指定すると PS/2 キーボードの代わり�
 OS に処理が渡った時点でこの USB キーボードは状態 "Configured" になっており，USB デバイスアドレスやいくつかのエンドポイントなどが設定済みだ．
 ただ，USB キーボードから PC 方向のエンドポイントが Disabled になっているようなので，Configure Endpoint コマンドを発行する必要がある．
 
-### Address Device Command TRB
+## データ構造のメモリ制約
 
-Input Context を 16 バイト境界に配置する必要がある，と規格に書いてあるが，私が使っているボードの xHC 実装は 32 バイト境界でないとエラーになるようだ．
+Table 54: Data Structure Max Size, Boundary, and Alignment Requirement Summary という表に，各データ構造のメモリ制約が記載されている．
+アライメント制約は忘れがちなので注意すべし．
 
 ## Command Ring
 

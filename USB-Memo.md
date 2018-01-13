@@ -205,3 +205,30 @@ DEVICE descriptor にはベンダ ID や USB クラスコードなどが記載�
 
 - クラスコードの一覧 : http://www.usb.org/developers/defined_class
 - ベンダ ID の一覧 : http://www.linux-usb.org/usb.ids
+
+Universal Serial Bus 3.1 Specification には Descriptor の構造が載っている．
+
+| Descriptor Types | Value |
+|------------------|-------|
+| DEVICE           | 1     |
+| CONFIGURATION    | 2     |
+| STRING           | 3     |
+| INTERFACE        | 4     |
+| ENDPOINT         | 5     |
+| Reserved         | 6     |
+| Reserved         | 7     |
+| INTERFACE_POWER1 | 8     |
+| OTG              | 9     |
+| DEBUG            | 10    |
+| INTERFACE_ASSOCIATION | 11 |
+| BOS              | 15    |
+| DEVICE CAPABILITY | 16   |
+| SUPERSPEED_USB_ENDPOINT_COMPANION | 48 |
+| SUPERSPEEDPLUS_ISOCHRONOUS_ENDPOINT_C OMPANION | 49 |
+
+- Table 9-11. Standard Device Descriptor
+- Table 9-21. Standard Configuration Descriptor
+- Table 9-22. Standard Interface Association Descriptor
+- Table 9-23. Standard Interface Descriptor
+- Table 9-24. Standard Endpoint Descriptor
+- Table 9-28. String Descriptor Zero, Specifying Languages Supported by the Device

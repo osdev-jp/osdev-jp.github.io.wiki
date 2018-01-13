@@ -196,3 +196,11 @@ OS も Consumer Cycle State ビット（=CCS，初期値 1）を保持し，読�
 xHCI ではそれぞれ Setup Stage TRB, Data Stage TRB, Status Stage TRB というのが用意されている．
 
 これらステージの実行例が Figure 7 にのっている．
+
+## Get Descriptor
+
+USB デバイスに関する各種の情報を扱う Descriptor を読み込む操作が Get Descriptor．
+
+DEVICE descriptor にはベンダ ID や USB クラスコードなどが記載されている．
+
+- クラスコードの一覧 : http://www.usb.org/developers/defined_class

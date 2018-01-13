@@ -204,3 +204,4 @@ USB デバイスに関する各種の情報を扱う Descriptor を読み込む�
 DEVICE descriptor にはベンダ ID や USB クラスコードなどが記載されている．
 
 - クラスコードの一覧 : http://www.usb.org/developers/defined_class
+- ベンダ ID の一覧 : http://www.linux-usb.org/usb.ids

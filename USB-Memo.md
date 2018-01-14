@@ -21,10 +21,13 @@ USB 規格と物理層をつなぐのがホストコントローラで，これ�
 
 - USB
     - USB 規格の解説 http://wiki.osdev.org/USB
+    - USB.org の資料置き場 http://www.usb.org/developers/docs/
+    - Universal Serial Bus Revision 3.2 Specification http://www.usb.org/developers/docs/usb_32_112017.zip
+    - 各デバイスクラスの仕様書 http://www.usb.org/developers/docs/devclass_docs/
+    - Device Class Definition for HID 1.11 http://www.usb.org/developers/hidpage/HID1_11.pdf
 - xHCI
     - インテルの xHCI 規格書 [xHCI for Universal Serial Bus: Specification](https://www.intel.co.jp/content/www/jp/ja/io/universal-serial-bus/extensible-host-controler-interface-usb-xhci.html)
 - PCI
-    - [PCI メモ](./PCI-Memo)
 
 ## xHCI のレジスタ
 

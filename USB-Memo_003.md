@@ -104,7 +104,11 @@ Address Device Command の実行が成功すると，そのデバイスの Defau
 `get_descriptor` は指定したディスクリプタを配列に読み込む関数で，何度か使うので関数とした．定義は後述．
 この関数の実行が終わると，バッファ `buf` に Device ディスクリプタが書き込まれた状態になっている．
 
+Device ディスクリプタの構造は USB Spec ...
 
+Offset 17 に Configuration ディスクリプタの数が記載されているので，それを参考に Configuration ディスクリプタを読み込む．
+
+    uint8_t num_configs = buf[17];
 
 ## Configure endpoints
 

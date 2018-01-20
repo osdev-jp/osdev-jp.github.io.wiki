@@ -105,9 +105,33 @@ Address Device Command の実行が成功すると，そのデバイスの Defau
 
     void get_descriptor(
         uint8_t slot_id, uint8_t desc_type, uint8_t desc_index,
-        uint8_t* buf, size_t buf_size)
+        uint8_t* buf, size_t buf_len)
     {
+        struct SetupStageTRB setup;
+        setup.request_type = 0b10000000;
+        setup.request = 6; // GET_DESCRIPTOR
+        setup.index = 0;
+        setup.length = (uint16_t)buf_len;
+        setup.transfer_type = 3; // IN Data Stage
+        setup.immediate_data = 1;
+        setup.trb_transfer_length = 8;
+
+        struct DataStageTRB data;
+        data.data_buffer_pointer = (uint64_t)buf;
+        data.trb_transfer_length = (uint16_t)buf_len;
+        data.td_size = 0;
+        data.direction = 1; // IN
+        data.interrupt_on_completion = 1;
+
+        struct StatusStageTRB status;
+
+        ring_push(&tr_ep0, &start)
+        ring_push(&tr_ep0, &data);
+        ring_push(&tr_ep0, &status);
+        DOORBELL[assigned_slot_id] = 1; // DCI of the EP
     }
+
+ちょっと長いが，やっていることは 3 つの TRB を準備し，順番に Default Control Pipe に送信しているだけだ．
 
 ## Configure endpoints
 

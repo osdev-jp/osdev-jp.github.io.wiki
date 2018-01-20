@@ -86,7 +86,7 @@ Slot Context と Endpoint Context 0 を設定したら Address Device Command �
     while (er_front(0)->cycle_bit != er_cycle_bit);
     while (er_front(0)->cycle_bit == er_cycle_bit) er_pop(0);
 
-## Get device descriptor
+## Get a Device descriptor
 
 Address Device Command の実行が成功すると，そのデバイスの Default Control Pipe が使えるようになる．
 するとデバイスの情報を取得してデバイス種別（HID とか）を判別したり，必要な Endpoint に関する情報を得られる．
@@ -104,11 +104,45 @@ Address Device Command の実行が成功すると，そのデバイスの Defau
 `get_descriptor` は指定したディスクリプタを配列に読み込む関数で，何度か使うので関数とした．定義は後述．
 この関数の実行が終わると，バッファ `buf` に Device ディスクリプタが書き込まれた状態になっている．
 
-Device ディスクリプタの構造は USB Spec ...
+Device ディスクリプタの構造は USB Spec Table 9-11 にある．
 
-Offset 17 に Configuration ディスクリプタの数が記載されているので，それを参考に Configuration ディスクリプタを読み込む．
+Device ディスクリプタのオフセット 4，5 はそれぞれクラスコード，サブクラスコードである．
+クラスコードの一覧は USB.org の [Defined 1.0 Class Codes](http://www.usb.org/developers/defined_class) にある．
+それによればキーボードやマウスなどのデバイスを表す HID クラスのコードは 03h である．
+
+    uint8_t dev_class_code = buf[4];
+    uint8_t dev_subclass_code = buf[5];
+
+`dev_class_code` は 0 となることがある．
+クラスコード 0 は Interface ディスクリプタ上のクラスコードを参照せよ，という意味だ．
+同じデバイスが複数の機能を持つ場合，複数の Interface ディスクリプタが存在し，それぞれでクラスコードが設定される．
+（1 つの機能しかなくても，Device ディスクリプタではなく Interface ディスクリプタを使う場合もあるだろうが．）
+
+HID Spec の 5.1 節によれば，HID デバイスの場合はクラスコードは必ず 0 となる．
+Device ディスクリプタではなく Interface ディスクリプタで定義されることになっている．
+
+HID デバイスの Device ディスクリプタの中で最も重要な値は Configuration ディスクリプタの数だ．
+この値は Configuration ディスクリプタを読み込むのに必要なので変数で覚えておく．
 
     uint8_t num_configs = buf[17];
+
+## Get Configuration descriptors
+
+Device ディスクリプタの次は Configuration ディスクリプタを読む．
+Configuration ディスクリプタの構造は USB Spec Table 9-22 にある．
+
+    for (uint8_t desc_index = 0; desc_index < num_configs; ++desc_index)
+    {
+        get_descriptor(assigned_slot_id, DESC_CONFIGURATION, desc_index, buf, sizeof(buf));
+        // 処理
+    }
+
+Configuration ディスクリプタを読み込むと，その Configuration に属する Interface や Endpoint ディスクリプタも一緒に読み込まれる．
+各ディスクリプタは `buf` に詰めて配置されるので，`buf` の先頭からディスクリプタのサイズを足しながら走査する．
+次のコード片は，上の「処理」の部分に相当する．
+
+    uint8_t* p = buf;
+
 
 ## Configure endpoints
 

@@ -101,7 +101,14 @@ Address Device Command の実行が成功すると，そのデバイスの Defau
     uint8_t buf[128];
     get_descriptor(assigned_slot_id, DESC_DEVICE, 0, buf, sizeof(buf));
 
-`get_descriptor` は指定したディスクリプタを配列に読み込む関数で，何度か使うので関数とした．定義は次のようになっている．
+`get_descriptor` は指定したディスクリプタを配列に読み込む関数で，何度か使うので関数とした．定義は後述．
+この関数の実行が終わると，バッファ `buf` に Device ディスクリプタが書き込まれた状態になっている．
+
+
+
+## Configure endpoints
+
+## `get_descriptor` 関数の定義
 
     void get_descriptor(
         uint8_t slot_id, uint8_t desc_type, uint8_t desc_index,
@@ -129,10 +136,13 @@ Address Device Command の実行が成功すると，そのデバイスの Defau
         ring_push(&tr_ep0, &data);
         ring_push(&tr_ep0, &status);
         DOORBELL[assigned_slot_id] = 1; // DCI of the EP
+
+        while (er_front(0)->cycle_bit != er_cycle_bit);
+        while (er_front(0)->cycle_bit == er_cycle_bit) er_pop(0);
     }
 
 ちょっと長いが，やっていることは 3 つの TRB を準備し，順番に Default Control Pipe に送信しているだけだ．
 
-## Configure endpoints
+Transfer Ring に送信する TRB は一般に，Interrupt On Completion を 1 に設定しない限り成功時にイベント通知がなされないので注意．
 
 

@@ -29,6 +29,17 @@ USB 規格と物理層をつなぐのがホストコントローラで，これ�
     - インテルの xHCI 規格書 [xHCI for Universal Serial Bus: Specification](https://www.intel.co.jp/content/www/jp/ja/io/universal-serial-bus/extensible-host-controler-interface-usb-xhci.html)
 - PCI
 
+## USB キーボード入力までの道のり
+
+ホストコントローラ（xHCI）の初期化から USB キーボードからデータを入力するまでの道のりを最短でまとめる．
+
+- [ホストコントローラの初期化](USB-Memo_001)
+- [デバイスの検出](USB-Memo_002)
+- [デバイスの設定](USB-Memo_003)
+- データ入力
+
+以下，雑多なまとめ記事．
+
 ## xHCI のレジスタ
 
 xHCI のレジスタは大きく 2 箇所に存在する．

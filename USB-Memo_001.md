@@ -12,6 +12,7 @@
 - xHCI Spec : eXtensible Host Controller Interface for Universal Serial Bus (xHCI), Revision 1.1
 - USB Spec : Universal Serial Bus 3.2 Specification, Revision 1.0
 - HID Spec : USB Device Class Definition for Human Interface Devices (HID), Version 1.11
+- HID Usage Tables : HID Usage Tables, Version 1.12
 
 ## Reset a host controller
 

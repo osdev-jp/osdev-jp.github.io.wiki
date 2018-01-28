@@ -68,3 +68,8 @@ Message Data の Vector の下位数ビットが変更されて Message Address 
 | 110, 111 | Reserved             | Vector            |
 
 ※MME = Multiple Message Enable
+
+例えば Vector = 0x40，MME = 010 のとき，割り込み送出時の Vector フィールドは次のようになる．
+
+    bit     7      0
+    Vector  010000xx

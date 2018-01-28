@@ -73,3 +73,5 @@ Message Data の Vector の下位数ビットが変更されて Message Address 
 
     bit     7      0
     Vector  010000xx
+
+割り込み要因に応じて，割り込みベクタ 0x40，0x41，0x42，0x43 のいずれかに割り込みがかかる．

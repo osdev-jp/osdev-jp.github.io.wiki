@@ -65,7 +65,7 @@ Message Data の Vector の下位数ビットが変更されて Message Address 
 | 011      | 8                    | Vector - Vector+7 |
 | 100      | 16                   | Vector - Vector+15|
 | 101      | 32                   | Vector - Vector+31|
-| 110, 111 | Reserved             | Vector            |
+| 110, 111 | Reserved             | -                 |
 
 ※MME = Multiple Message Enable
 

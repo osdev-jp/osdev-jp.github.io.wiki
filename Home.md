@@ -35,7 +35,7 @@
 
 #### デバイスドライバ
 - [PCI メモ](./PCI-Memo)
-    - [PCI MSI](./PCI-MSI)
+    - [PCI の MSI 割り込み](./PCI-MSI)
 - [AHCI メモ](./AHCI-Memo)
 - [USB メモ](./USB-Memo)
 

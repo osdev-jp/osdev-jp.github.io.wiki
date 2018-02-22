@@ -22,9 +22,11 @@
 
     if ((USBSTS & 1u) == 0) error();
 
-USBCMD レジスタの Host Controller Reset ビットに 1 を書き，USBSTS レジスタの Controller Not Ready ビットが 0 になるまで待つ．
+USBCMD レジスタの Host Controller Reset ビットに 1 を書き，0 になるまで待つ．
+続けて USBSTS レジスタの Controller Not Ready ビットが 0 になるまで待つ．
 
     USBCMD |= 1u << 1;
+    while (USBCMD & (1u << 1));
     while (USBSTS & (1u << 11));
 
 ## Prepare data structures

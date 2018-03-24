@@ -1,6 +1,8 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
 | 2018/03/24 | @satoru_takeuchi | [Linux カーネルソースの減量](https://speakerdeck.com/sat/linuxkanerusosufalsejian-liang) |
+| 2018/03/24 | @liva_jy | 創りたいOSを、創りたい時に、最小コストで作れる世界 |
+| 2018/03/24 | @retrage01 | UEFIをつくる |
 | 2017/11/19 | @akachochin | [ビギナーのためのACPI](https://www.slideshare.net/akachochin/acpi-82304408) |
 | 2017/11/19 | @rui314 | [スタティックリンカlldの話](http://goo.gl/fVCgLk) |
 | 2017/09/18 | @uchan_nos | [UEFI による ELF バイナリの起動](https://www.slideshare.net/uchan_nos/uefielf) |

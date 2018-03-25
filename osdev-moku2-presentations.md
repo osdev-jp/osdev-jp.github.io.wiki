@@ -2,7 +2,7 @@
 |-------|-------|---------|
 | 2018/03/24 | @satoru_takeuchi | [Linux カーネルソースの減量](https://speakerdeck.com/sat/linuxkanerusosufalsejian-liang) |
 | 2018/03/24 | @liva_jy | [創りたいOSを、創りたい時に、最小コストで作れる世界](https://drive.google.com/file/d/1T5xmFOeM2h3G2G4ELMj3hk5l7jRv2eqa/view) |
-| 2018/03/24 | @retrage01 | UEFIをつくる |
+| 2018/03/24 | @retrage01 | [UEFIをつくる](https://speakerdeck.com/retrage/uefiwotukuru) |
 | 2017/11/19 | @akachochin | [ビギナーのためのACPI](https://www.slideshare.net/akachochin/acpi-82304408) |
 | 2017/11/19 | @rui314 | [スタティックリンカlldの話](http://goo.gl/fVCgLk) |
 | 2017/09/18 | @uchan_nos | [UEFI による ELF バイナリの起動](https://www.slideshare.net/uchan_nos/uefielf) |

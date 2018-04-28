@@ -56,6 +56,7 @@
 - uchan のメモ
     - [自己紹介](./uchan_nos)
     - [はりぼて OS で ELF](./uchan_haribote_elf)
+    - [HPET メモ](./uchan_HPET)
 
 - sksatのメモ
     - [自己紹介](./sksat)

@@ -249,7 +249,7 @@ Endpoint Type を 7 (Interrupt In) にするのが大切だ．
     inp_ctx.ep_contexts[ep_key_in_dci-1].max_packet_size = 8;
     inp_ctx.ep_contexts[ep_key_in_dci-1].max_burst_size = 0;
     inp_ctx.ep_contexts[ep_key_in_dci-1].mult = 0;
-    inp_ctx.ep_contexts[ep_key_in_dci-1].interval = 0;
+    inp_ctx.ep_contexts[ep_key_in_dci-1].interval = 0; // コラム参照
     inp_ctx.ep_contexts[ep_key_in_dci-1].max_primary_streams = 0;
     inp_ctx.ep_contexts[ep_key_in_dci-1].error_count = 3;
     inp_ctx.ep_contexts[ep_key_in_dci-1].average_trb_length = 1;
@@ -267,6 +267,29 @@ Endpoint Type を 7 (Interrupt In) にするのが大切だ．
     while (er_front(0)->cycle_bit == er_cycle_bit) er_pop(0);
 
 処理が完了すると晴れて USB デバイスとデータのやり取りができるようになる．
+
+### コラム：Interval の設定値
+
+その後の調査で Interval に設定する値の決め方が分かったのでここに記す．
+
+まず，Endpoint ディスクリプタに記載されている bInterval の値と xHCI の Endpoint Context に設定する Interval の値の関係を整理すると次の通り．（参考資料 https://docs.microsoft.com/en-us/windows-hardware/drivers/ddi/content/usbspec/ns-usbspec-_usb_endpoint_descriptor）
+
+- bInterval：USB デバイスが希望するポーリング周期の表明
+- Interval：xHC がポーリングする周期の設定
+
+bInterval は，USB のデバイスが「自分は X 秒の周期でポーリングして欲しい（されるべき）」とホスト側に伝えるための項目であり，ホスト側はなるべくその希望に近い周期でポーリングするようにすべきである．
+
+Interval は実際に xHC がポーリングを行う周期を設定する．xHCI 規格書 6.2.3.6 によると，2^Interval * 125(us) の周期でポーリングするらしい．
+
+さて，ここで bInterval の値の意味が通信速度（Low, Full, High, Super）やエンドポイント種別（Interrupt/Isochronous）で異なる．詳しくは xHCI 規格書の表 65 "Endpoint Type vs. Interval Calculation" に従う．ただ，この表を見ただけだと具体的な計算は分かりにくいので計算式を次に示す．実際の計算コードは [EDK II の xHCI 実装](https://github.com/tianocore/edk2/blob/0b9c0c65400262ee41eb8f4f4d9079fab4777437/MdeModulePkg/Bus/Pci/XhciDxe/XhciSched.c#L2754) が参考になる．
+
+- Full-Speed または Low-Speed の Interrupt エンドポイント
+    - Interval = floor(log2(bInterval)) + 3 = (bInterval の最上位ビットの位置) + 3
+    - 例えば bInterval = 20 (msec) の場合，bInterval の最上位ビットの位置 = 4 なので，Interval = 4 + 3．したがってポーリング周期は 2^(4+3) * 125 (usec) = 16 (msec)
+- Full-Speed の Isochronous エンドポイント
+    - Interval = bInterval - 1 + 3
+- SuperSpeed または High-Speed の Interrupt または Isochronous エンドポイント
+    - Interval = bInterval - 1
 
 ## `get_descriptor` 関数の定義
 

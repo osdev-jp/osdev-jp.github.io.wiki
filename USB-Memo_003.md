@@ -285,7 +285,7 @@ Interval は実際に xHC がポーリングを行う周期を設定する．xHC
 
 - Full-Speed または Low-Speed の Interrupt エンドポイント
     - Interval = floor(log2(bInterval)) + 3 = (bInterval の最上位ビットの位置) + 3
-    - 例えば bInterval = 20 (msec) の場合，bInterval の最上位ビットの位置 = 4 なので，Interval = 4 + 3．したがってポーリング周期は 2^(4+3) * 125 (usec) = 16 (msec)
+    - 例えば bInterval = 20 (msec) の場合，bInterval の最上位ビットの位置 = 4 なので，Interval = 4 + 3．したがってポーリング周期は 2^(4+3) * 125 (usec) = 16 (msec) となる．20 (msec) とはズレるが，それは仕方がないのである．
 - Full-Speed の Isochronous エンドポイント
     - Interval = bInterval - 1 + 3
 - SuperSpeed または High-Speed の Interrupt または Isochronous エンドポイント

@@ -249,7 +249,7 @@ Endpoint Type を 7 (Interrupt In) にするのが大切だ．
     inp_ctx.ep_contexts[ep_key_in_dci-1].max_packet_size = 8;
     inp_ctx.ep_contexts[ep_key_in_dci-1].max_burst_size = 0;
     inp_ctx.ep_contexts[ep_key_in_dci-1].mult = 0;
-    inp_ctx.ep_contexts[ep_key_in_dci-1].interval = 0; // コラム参照
+    inp_ctx.ep_contexts[ep_key_in_dci-1].interval = xxxx; // コラム参照
     inp_ctx.ep_contexts[ep_key_in_dci-1].max_primary_streams = 0;
     inp_ctx.ep_contexts[ep_key_in_dci-1].error_count = 3;
     inp_ctx.ep_contexts[ep_key_in_dci-1].average_trb_length = 1;

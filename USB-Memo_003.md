@@ -272,7 +272,7 @@ Endpoint Type を 7 (Interrupt In) にするのが大切だ．
 
 その後の調査で Interval に設定する値の決め方が分かったのでここに記す．
 
-まず，Endpoint ディスクリプタに記載されている bInterval の値と xHCI の Endpoint Context に設定する Interval の値の関係を整理すると次の通り．（参考資料 https://docs.microsoft.com/en-us/windows-hardware/drivers/ddi/content/usbspec/ns-usbspec-_usb_endpoint_descriptor）
+まず，Endpoint ディスクリプタに記載されている bInterval の値と xHCI の Endpoint Context に設定する Interval の値の関係を整理すると次の通り．（参考資料 [_USB_ENDPOINT_DESCRIPTOR structure | Microsoft Docs](https://docs.microsoft.com/en-us/windows-hardware/drivers/ddi/content/usbspec/ns-usbspec-_usb_endpoint_descriptor)）
 
 - bInterval：USB デバイスが希望するポーリング周期の表明
 - Interval：xHC がポーリングする周期の設定

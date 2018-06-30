@@ -67,3 +67,6 @@
 
 - Vanellopeのメモ
     - [自己紹介](./Vanellope)
+
+- tenpoku1000のメモ
+    - [自己紹介](./tenpoku1000)

@@ -1,6 +1,7 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
 | 2018/08/05 | @yuyabu2 | [hariboteOSの例に見る小さなOSのブートの流れ](https://speakerdeck.com/yuyabu/gong-kai-yong) |
+| 2018/08/05 | @takekato | [教育用組み込みOSの開発](https://github.com/osdev-jp/osdev-jp.github.io/blob/master/slides/osdev_moku2_13th/develop-educational-embeded-os_sample-task-sw-1.pptx) |
 | 2018/03/24 | @satoru_takeuchi | [Linux カーネルソースの減量](https://speakerdeck.com/sat/linuxkanerusosufalsejian-liang) |
 | 2018/03/24 | @liva_jy | [創りたいOSを、創りたい時に、最小コストで作れる世界](https://drive.google.com/file/d/1T5xmFOeM2h3G2G4ELMj3hk5l7jRv2eqa/view) |
 | 2018/03/24 | @retrage01 | [UEFIをつくる](https://speakerdeck.com/retrage/uefiwotukuru) |

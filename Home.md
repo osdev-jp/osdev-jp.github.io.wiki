@@ -26,7 +26,7 @@
 - UEFI
 
 #### CPU アーキテクチャ
-- x86_64 by tenpoku1000 [x64_エンコーディングの概略.txt](https://gist.github.com/tenpoku1000/24c249e32c512611c079ce87a59a6a52)
+- [x64_エンコーディングの概略.txt by tenpoku1000](https://gist.github.com/tenpoku1000/24c249e32c512611c079ce87a59a6a52)
 
 #### メモリ管理
 - セグメンテーション

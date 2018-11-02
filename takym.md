@@ -1,5 +1,6 @@
 # Takym
-* [FC2 ブログ](https://takymsystems.blog.fc2.com/blog-entry-84.html)
+* [FC2 ブログ](http://takymsystems.blog.fc2.com)
+* [FC2 ブログ - 目次](https://takymsystems.blog.fc2.com/blog-entry-84.html)
 * [@takym0818 on Twitter](https://twitter.com/takym0818)
 * [@Takym on GitHub](https://github.com/Takym)
 

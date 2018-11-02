@@ -1,10 +1,13 @@
 # Takym
+自作OSの知識はまだまだ浅いです。今はOS開発用のIDEを開発しています。
 * [FC2 ブログ](http://takymsystems.blog.fc2.com)
 * [FC2 ブログ - 目次](https://takymsystems.blog.fc2.com/blog-entry-84.html)
 * [@takym0818 on Twitter](https://twitter.com/takym0818)
 * [@Takym on GitHub](https://github.com/Takym)
 
-## <a href="#UDK18onWin10" id="UDK18onWin10">UEFI(vUDK2018) on Windows 10</a>
+## UEFI(vUDK2018) on Windows 10
+Windows10上ではvUDK2018を以下の様にインストールします。
+0. (CygwinかMinGWをインストールする必要がある？)
 1. NASMをインストールする。インストール先のディレクトリ名に空白を含めてはいけない。
     * 例：`C:\nasm\`
 2. NASM_PREFIXとPATHにNASMのインストールディレクトリを指定する。

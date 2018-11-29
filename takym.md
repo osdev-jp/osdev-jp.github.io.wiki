@@ -7,12 +7,15 @@
 
 ## UEFI(vUDK2018) on Windows 10
 Windows10上ではvUDK2018を以下の様にインストールします。
+※これは自分用のメモ書きです。間違いがあるかもしれません。
 
 0. (CygwinかMinGWをインストールする必要がある？)(僕の環境ではインストールされています。)
 1. NASMをインストールする。インストール先のディレクトリ名に空白を含めてはいけない。
     * 例：`C:\nasm\`
 2. NASM_PREFIXとPATHにNASMのインストールディレクトリを指定する。
 3. Microsoft Visual Studio 2017をインストールする。(していなければ)
+    * ワークロードから「C++ によるデスクトップ開発」を選択しておく。
+    * 「C++ による Linux 開発」は選択しなくても問題ありません。
 4. EDK II(vUDK2018)を適当なディレクトリに配置する。そのディレクトリをWORKSPACEと呼ぶ。
 5. `%WORKSPACE%\BaseTools\Bin\Win32`内に[https://github.com/tianocore/edk2-BaseTools-win32](https://github.com/tianocore/edk2-BaseTools-win32)からダウンロードしてきたツールを入れる。
 6. `edksetup.bat`を実行。

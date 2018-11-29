@@ -20,4 +20,5 @@ Windows10上ではvUDK2018を以下の様にインストールします。
 5. `%WORKSPACE%\BaseTools\Bin\Win32`内に[https://github.com/tianocore/edk2-BaseTools-win32](https://github.com/tianocore/edk2-BaseTools-win32)からダウンロードしてきたツールを入れる。
 6. `edksetup.bat`を実行。
 7. `%WORKSPACE%\Conf\tools_def.txt`から`/WX`を全て削除。
-8. `build`してテストする。
+8. `%WORKSPACE%\Conf\target.txt`の設定を確認する。
+9. `build`してテストする。

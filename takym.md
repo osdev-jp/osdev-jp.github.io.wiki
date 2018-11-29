@@ -1,5 +1,5 @@
 # Takym
-自作OSの知識はまだまだ浅いです。今はOS開発用のIDEを開発しています。
+自作OSの知識はまだまだ浅いです。今は[OS開発用のIDE](https://github.com/Takym/OSDeveloper)を開発しています。
 * [FC2 ブログ](http://takymsystems.blog.fc2.com)
 * [FC2 ブログ - 目次](https://takymsystems.blog.fc2.com/blog-entry-84.html)
 * [@takym0818 on Twitter](https://twitter.com/takym0818)

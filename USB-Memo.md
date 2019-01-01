@@ -246,3 +246,17 @@ Universal Serial Bus 3.1 Specification には Descriptor の構造が載って�
 - Table 9-23. Standard Interface Descriptor
 - Table 9-24. Standard Endpoint Descriptor
 - Table 9-28. String Descriptor Zero, Specifying Languages Supported by the Device
+
+## xHCI のエラッタ
+
+チップセットによってはホストコントローラが規格通りに動かないことがある．
+メーカーにより公式に認定されたハードウェアの問題はエラッタとして公開されている．
+
+例えば "N-series Intel Pentium Processors and Intel Celeron Processors Specification Update (Revision 016, Dec. 2018)" にはこんなエラッタがある．
+
+"xHCI Host Controller Reset May Lead to System Hang"
+
+解決策としては HCRST ビットを立ててから他のレジスタを触る前に 1ms 以上のウェイトを入れましょう，ということのようだ．
+
+その他にも USB 関連のエラッタがあるので，USB ドライバを書く際には参考にするとよいだろう．
+また，きっと N シリーズ以外のチップセットにもエラッタがあると思うので，対象とするチップセットの仕様書は要チェック．

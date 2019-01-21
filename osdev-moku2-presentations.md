@@ -1,5 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2019/01/20 | @takekato | [OS開発最初の1歩](https://github.com/osdev-jp/osdev-jp.github.io/blob/master/slides/osdev_moku2_14th/develop-educational-embeded-os_sample-task-sw-2.pptx) |
 | 2019/01/20 | @uchan_nos | [タイマー](https://www.slideshare.net/uchan_nos/timers-128542256) |
 | 2018/08/05 | @yuyabu2 | [hariboteOSの例に見る小さなOSのブートの流れ](https://speakerdeck.com/yuyabu/gong-kai-yong) |
 | 2018/08/05 | @takekato | [教育用組み込みOSの開発](https://github.com/osdev-jp/osdev-jp.github.io/blob/master/slides/osdev_moku2_13th/develop-educational-embeded-os_sample-task-sw-1.pptx) |

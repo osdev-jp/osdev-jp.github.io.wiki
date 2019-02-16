@@ -5,6 +5,11 @@
 * [@takym0818 on Twitter](https://twitter.com/takym0818)
 * [@Takym on GitHub](https://github.com/Takym)
 
+## 僕のOSに関係のあるプロジェクト
+|名前|プロジェクトURL|説明|備考/状態|
+|:--|:--|:--|:--|
+|OSDeveloper|https://github.com/Takym/OSDeveloper|OSの開発ができるIDEになる予定です。|開発中(作り直し中)|
+
 ## UEFI(vUDK2018) on Windows 10
 Windows10上ではvUDK2018を以下の様にインストールします。
 ※これは自分用のメモ書きです。間違いがあるかもしれません。

@@ -80,3 +80,9 @@
 
 - Takymのメモ
     - [自己紹介](./takym)
+
+### 勉強用リソース
+
+OS のお勉強に使えるリソース（osdev-jp メンバーではない人が作った資料へのリンク）
+- [Evolution of the x86 context switch in Linux](https://www.maizure.org/projects/evolution_x86_context_switch_linux/)
+  x86 版 Linux におけるコンテキストスイッチの実装の変遷．

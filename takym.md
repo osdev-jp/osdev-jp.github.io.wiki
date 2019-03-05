@@ -6,19 +6,19 @@
 * [OSに関係のあるプロジェクト](#projects)
 * [UEFI(vUDK2018) on Windows 10](#udk18_on_win10)
 
-## <a href="#links" id="links">リンク</a>
+## <a id="links"></a>リンク
 * [FC2 ブログ](http://takymsystems.blog.fc2.com)
 * [FC2 ブログ - 目次](https://takymsystems.blog.fc2.com/blog-entry-84.html)
 * [@takym0818 on Twitter](https://twitter.com/takym0818)
 * [@Takym on GitHub](https://github.com/Takym)
 
-## <a href="#projects" id="projects">OSに関係のあるプロジェクト</a>
+## <a id="projects"></a>OSに関係のあるプロジェクト
 |名前|プロジェクト ページ|説明|備考/状態|
 |:--|:--|:--|:--|
 |OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定です。|開発中(作り直し中)|
 |Takym/osdev-jp.github.io|[GitHub](https://github.com/Takym/osdev-jp.github.io)|osdev.jpのウェブサイトを個人的に改造しています。リポジトリは[osdev-jp/osdev-jp.github.io](https://github.com/osdev-jp/osdev-jp.github.io)をforkして作りました。|開発継続中|
 
-## <a href="#udk18_on_win10" id="udk18_on_win10">UEFI(vUDK2018) on Windows 10</a>
+## <a id="udk18_on_win10"></a>UEFI(vUDK2018) on Windows 10
 Windows10上ではvUDK2018を以下の様にインストールします。
 ※これは自分用のメモ書きです。間違いがあるかもしれません。
 

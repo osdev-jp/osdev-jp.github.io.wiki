@@ -64,6 +64,7 @@
     - [はりぼて OS で ELF](./uchan_haribote_elf)
     - [HPET メモ](./uchan_HPET)
     - [xHCI デバッグ奮闘記](./uchan_debugging_xhci)
+    - [C++17 によるプログラミング入門](./uchan_intro_programming_by_cpp17)
 
 - sksatのメモ
     - [自己紹介](./sksat)

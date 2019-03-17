@@ -1,5 +1,6 @@
-# Takym (たかやま、と読みます)
+# Takym
 自作OSの知識はまだまだ浅いです。今は[OS開発用のIDE](https://github.com/Takym/OSDeveloper)を開発しています。
+Takymは ~~「タキム」~~ では無く **「たかやま」** と読みます。
 
 ## 目次
 - [リンク](#links)

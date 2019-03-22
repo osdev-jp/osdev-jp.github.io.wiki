@@ -49,4 +49,4 @@ https://www.amazon.co.jp/dp/B00NXMT86Y/
 Intel® Core™ Processors Technical Resources 
 https://www.intel.com/content/www/us/en/processors/core/core-technical-resources.html
 Intel® Xeon® Processors Technical Resources 
-https://www.intel.com/content/www/us/en/processors/xeon/xeon-technical-resources.html (edited) 
+https://www.intel.com/content/www/us/en/processors/xeon/xeon-technical-resources.html  

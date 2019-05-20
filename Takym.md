@@ -5,8 +5,8 @@ Takymは ~~「タキム」~~ では無く **「たかやま」** と読みます
 ## 目次
 - [リンク](#links)
 - [OSに関係のあるプロジェクト](#projects)
-- [UEFI(vUDK2018) on Windows 10](#udk18_on_win10)
 - [自分用のメモ](#memo)
+    - [UEFI(vUDK2018) on Windows 10](#udk18_on_win10)
     - [巨大なコードの読み方](#memo_0000)
     - [GDTのGビット](#memo_0001)
     - [VGAのカラーパレット](#memo_0002)
@@ -31,7 +31,11 @@ Takymは ~~「タキム」~~ では無く **「たかやま」** と読みます
 |Takym/osdev-jp.github.io|[GitHub](https://github.com/Takym/osdev-jp.github.io)|osdev.jpのウェブサイトを個人的に改造しています。リポジトリは[osdev-jp/osdev-jp.github.io](https://github.com/osdev-jp/osdev-jp.github.io)をforkして作りました。|開発継続中|
 ***
 
-## <a id="udk18_on_win10"></a>UEFI(vUDK2018) on Windows 10
+## <a id="memo"></a>メモ
+低レイヤに関する自分用のメモです。Slack等で流れた会話を自分なりに要約しています。間違い等がありましたら、教えてください。
+- このメモで特に指定が無ければ、CPUはx86_32かx86_64を指します。
+
+### <a id="udk18_on_win10"></a>UEFI(vUDK2018) on Windows 10
 Windows10上ではEDK2vUDK2018を以下の様にインストールします。
 ※これは備忘録です。間違いがあるかもしれません。自分の環境ではこれで上手くいきました。
 
@@ -49,10 +53,6 @@ Windows10上ではEDK2vUDK2018を以下の様にインストールします。
 8. `%WORKSPACE%\Conf\target.txt`の設定を確認する。
 9. `build`してテストする。
 ***
-
-## <a id="memo"></a>メモ
-低レイヤに関する自分用のメモです。Slack等で流れた会話を自分なりに要約しています。間違い等がありましたら、教えてください。
-- このメモで特に指定が無ければ、CPUはx86_32かx86_64を指します。
 
 ### <a id="memo_0000"></a>巨大なコードの読み方
 - [GNU GLOBAL](https://www.tamacom.com/global-j.html)：GNU製のコードリーディングを手伝ってくれるツール。タグ付けしてくれるのが特徴。

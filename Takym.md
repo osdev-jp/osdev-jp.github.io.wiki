@@ -35,6 +35,24 @@ Takymは ~~「タキム」~~ では無く **「たかやま」** と読みます
 低レイヤに関する自分用のメモです。Slack等で流れた会話を自分なりに要約しています。間違い等がありましたら、教えてください。
 - このメモで特に指定が無ければ、CPUはx86_32かx86_64を指します。
 
+<!--
+### <a id="edk2_201905_on_win10"></a>UEFI(edk2-stable201905) on Windows 10
+Windows 10 での EDK II (edk2-stable201905) の自分の環境では上手くできたインストール方法です。
+0. [https://github.com/tianocore/edk2/releases/tag/edk2-stable201905](https://github.com/tianocore/edk2/releases/tag/edk2-stable201905)からツールキットをダウンロードする。
+1. NASM をインストールする。(インストール先のパスは空白を含める事はできない。)
+    - 例: `C:\nasm\`
+2. 環境変数の NASM_PREFIX と PATH に NASM のインストール先のディレクトリを追加する。
+3. Microsoft Visual Studio 2017 の「C++ によるデスクトップ開発」をインストールする。
+4. Cygwin か MinGW をインストールする？ (必要かどうかは試していません。)
+5. ダウンロードしておいたツールキットを適当なディレクトリに配置する。
+    - ここでは便宜的に `%WORKSPACE%` 呼ぶ。
+6. `%WORKSPACE%\BaseTools\Bin\Win32` 内に [https://github.com/tianocore/edk2-BaseTools-win32](https://github.com/tianocore/edk2-BaseTools-win32) からダウンロードしてきたツールを入れる。
+6. `edksetup.bat` を実行。
+7. `%WORKSPACE%\Conf\tools_def.txt` から `/WX` を全て削除。
+8. `%WORKSPACE%\Conf\target.txt` の `TOOL_CHAIN_TAG` を `VS2017` に変更する。
+9. `build` してテストする。
+-->
+
 ### <a id="udk18_on_win10"></a>UEFI(vUDK2018) on Windows 10
 Windows10上ではEDK2vUDK2018を以下の様にインストールします。
 ※これは備忘録です。間違いがあるかもしれません。自分の環境ではこれで上手くいきました。

@@ -1,7 +1,8 @@
 USB のホスト側の制御（特に xHCI）についてのメモ書き
 
-2017/08/05 by uchan
-2017/10/27 updated by uchan
+- 2017/08/05 by uchan
+- 2017/10/27 updated by uchan
+- 2019/06/29 updated by uchan
 
 ## USB 制御の概要
 

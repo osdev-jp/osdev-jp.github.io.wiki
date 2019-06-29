@@ -134,7 +134,8 @@ xHCI 規格書の 1.6 "Terms and Abbreviations" 参照．
     - DCBAA は MaxSlotsEn + 1 個のエントリを持つ配列（となるようにプログラマがメモリを用意する）．
 - Device Context
     - 個々の USB デバイスを記述するデータ構造．
-    - 1 つの Device Context はコンテキストデータ構造の配列．1 つの Slot Context と 31 個以下の Endpoint Context を持つ．
+    - 1 つの Device Context は 1 つの Slot Context と 31 個の Endpoint Context を持つ．
+    - DCBAA から指される Device Context は xHC からの出力用．所有権は xHC にある．ソフトウェア側から変更してはいけない．
 
 ## xHC の初期化
 
@@ -149,12 +150,9 @@ xHCI 規格書の 4.2 "Host Controller Initialization" にいろいろ書いて�
 3. 
 
 この後，接続されているデバイスの列挙とそれぞれのデバイスの初期化を行う．
-やはり，電源投入時から接続されている USB デバイスについては UEFI が初期化してくれているので，やるべき作業はとても少ない．
-これは UEFI の実装に依るかもしれないが，UEFI の OSS 実装である OVMF（を載せた QEMU）では，USB デバイスの一般的な初期化は完了した状態で OS に処理が渡ってくる．
+（電源投入時から接続されている USB デバイスについては UEFI が一度初期化してくれているのだが，xHC をリセットしたらデバイスの初期化ももう一度しなければならない）
 
 QEMU に `-device usb-kbd` を指定すると PS/2 キーボードの代わりに USB キーボードが接続される．
-OS に処理が渡った時点でこの USB キーボードは状態 "Configured" になっており，USB デバイスアドレスやいくつかのエンドポイントなどが設定済みだ．
-ただ，USB キーボードから PC 方向のエンドポイントが Disabled になっているようなので，Configure Endpoint コマンドを発行する必要がある．
 
 ## データ構造のメモリ制約
 

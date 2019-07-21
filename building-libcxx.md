@@ -100,10 +100,12 @@ Newlib のときと同様，ソースコードのツリーの外側にビルド�
 
 `-D_LIBCPP_HAS_NO_THREADS` は libc++ のヘッダファイルを読み込む際にマルチスレッド関連の機能を誤って有効化しないために指定します。
 
-
 cmake のオプションで `LIBCXXABI_ENABLE_THREADS=False` と指定しているのでマルチスレッドが無効になって欲しいところですが，これだけではだめなのです。
 libc++abi は libc++ のヘッダファイルを利用しますが， `LIBCXXABI_ENABLE_THREADS` オプションは libc++abi のファイルにしか効果がなく，libc++ のファイルには影響を及ぼさないようなのです。
 libc++ のヘッダファイルを読み込む際にマルチスレッドを無効化するために上記の指定が必要です。
+
+`CMAKE_TRY_COMPILE_TARGET_TYPE=STATIC_LIBRARY` はビルドしたライブラリが正しいかどうかのテストを，静的ライブラリに対して実行するようにするオプションです。
+参考にしたページ [たのしい組み込み CMake](https://qiita.com/tnishinaga/items/c01dfd5f43e446653cd1#cmake_try_compile_target_type%E8%A8%AD%E5%AE%9A)
 
 `LIBCXXABI_ENABLE_EXCEPTIONS=False` と `LIBCXXABI_ENABLE_THREADS=False` は，それぞれ例外とマルチスレッドを無効にする指定です。例外もマルチスレッドも OS のサポートが必要なので，OS そのものの開発時には無効にしておきます。
 

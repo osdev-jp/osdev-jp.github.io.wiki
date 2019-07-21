@@ -36,8 +36,7 @@ Takymは ~~「タキム」~~ では無く **「たかやま」** と読みます
 - このメモで特に指定が無ければ、CPUはx86_32かx86_64を指します。
 
 ### <a id="udk18_on_win10"></a>EDK II (vUDK2018) on Windows 10
-<!-- Windows 10 (1809 ビルド 17763.557, 1709 ビルド 16299.1087) での EDK II (vUDK2018) の自分の環境では上手くできたインストール方法です。 -->
-現在試している途中の方法です。
+Windows 10 (1709 ビルド 16299.1087) での EDK II (vUDK2018) の自分の環境では上手くできたインストール方法です。
 
 0. [vUDK2018](https://github.com/tianocore/edk2/releases/tag/vUDK2018) からツールキットをダウンロードする。
 1. NASM をインストールする。(インストール先のパスは空白を含めると上手く読み込めなくなる)
@@ -52,6 +51,7 @@ Takymは ~~「タキム」~~ では無く **「たかやま」** と読みます
 7. `%WORKSPACE%\Conf\tools_def.txt` から `/WX` を全て削除。
 8. `%WORKSPACE%\Conf\target.txt` の `TOOL_CHAIN_TAG` を `VS2017` に変更する。
 9. `build` してテストする。
+***
 
 <!--
 ### <a id="udk18_on_win10"></a>UEFI(vUDK2018) on Windows 10

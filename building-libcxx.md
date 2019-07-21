@@ -138,7 +138,6 @@ OS 本体は普通は静的リンクで作るので，共有ライブラリ（.s
       -DLIBCXX_ENABLE_THREADS=False \
       -DLIBCXX_ENABLE_SHARED=False \
       -DLIBCXX_ENABLE_STATIC=True \
-      -DLIBCXX_HAS_GCC_S_LIB=0 \
       $BASEDIR/llvm-project/libcxx
     
     make -j4
@@ -166,3 +165,10 @@ libc++abi のときと同様に，`LIBCXX_ENABLE_機能名=False` として OS �
 C ライブラリのインクルードディレクトリより先に C++ のインクルードディレクトリを指定するのがポイントです。
 こうすることで libc++ のヘッダファイルが先に探索されるようになります。
 逆にすると，特に math ライブラリの使用時にエラー（`::isinf` が見つからないなど）が発生することがあります。
+
+## Docker によるビルド
+
+ライブラリのビルドの際はなるべくクリーンな環境を使うのが良いです。ビルドが安定しますし，気づかぬうちにシステム標準のライブラリが参照されてしまう，というような事故を防げます。
+この目的は Docker コンテナで簡単に達成できます。
+ということでライブラリのビルド用 Docker コンテナを作りましたのでご利用ください。
+https://hub.docker.com/r/uchannos/stdlib-builder

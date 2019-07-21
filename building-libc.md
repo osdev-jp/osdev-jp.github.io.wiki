@@ -139,3 +139,13 @@ OS 本体は普通は静的リンクで作るので，共有ライブラリ（.s
     
     make -j4
     make install
+
+`LIBCXX_CXX_ABI=libcxxabi` で ABI サポートライブラリとして libc++abi を使うことを指定します。
+
+`LIBCXX_CXX_ABI_INCLUDE_PATHS` と `LIBCXX_CXX_ABI_LIBRARY_PATH` で libc++abi のヘッダファイル（cxxabi.h）とライブラリファイル（libc++abi.a）が置いてあるパスを指定します。
+
+libc++abi のときと同様に，`LIBCXX_ENABLE_機能名=False` として OS のサポートが必要になる機能を軒並み無効化していきます。
+指定できるオプションは llvm-project/libcxx/CMakeLists.txt から探すことができます。
+
+この記事では例外，ファイルシステム，単調増加クロック，実行時型情報，マルチスレッドを無効化しています。
+これらの機能は OS のサポートが必要となるため，OS 自体の開発では無効化しておくのが良いでしょう。

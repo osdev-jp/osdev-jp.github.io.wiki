@@ -53,6 +53,8 @@ Newlib 公式リポジトリではなく私（uchan）のリポジトリから�
 `--disable-newlib-multithread` はマルチスレッドサポートを無効にします。
 マルチスレッドは OS のサポートが必要なので，無効化しておかないと OS にリンクした際にマルチスレッド関連の関数がいくつか要求されてしまいます。
 
+`make install` が完了すると `PREFIX` に指定したディレクトリ以下に `include` と `lib` というディレクトリが生成され，そこにファイルがインストールされるはずです。
+
 ## libc++abi のビルド
 
 libc++abi のソースコードをダウンロードし，cmake して make します。
@@ -88,6 +90,26 @@ libc++abi のソースコードをダウンロードし，cmake して make し�
     make install
 
 Newlib のときと同様，ソースコードのツリーの外側にビルド用ディレクトリを作ります。
+
+`CMAKE_CXX_FLAGS` と `CMAKE_C_FLAGS` に指定している `-I$PREFIX/include` は，Newlib のヘッダファイルを libc++abi のビルドで利用できるようにします。
+このオプションを付けないと libc++abi のビルド時に標準 C ライブラリが参照できずにエラーになります。
+
+`-D_LIBCPP_HAS_NO_THREADS` は libc++ のヘッダファイルを読み込む際にマルチスレッド関連の機能を誤って有効化しないために指定します。
+
+
+cmake のオプションで `LIBCXXABI_ENABLE_THREADS=False` と指定しているのでマルチスレッドが無効になって欲しいところですが，これだけではだめなのです。
+libc++abi は libc++ のヘッダファイルを利用しますが， `LIBCXXABI_ENABLE_THREADS` オプションは libc++abi のファイルにしか効果がなく，libc++ のファイルには影響を及ぼさないようなのです。
+libc++ のヘッダファイルを読み込む際にマルチスレッドを無効化するために上記の指定が必要です。
+
+`LIBCXXABI_ENABLE_EXCEPTIONS=False` と `LIBCXXABI_ENABLE_THREADS=False` は，それぞれ例外とマルチスレッドを無効にする指定です。例外もマルチスレッドも OS のサポートが必要なので，OS そのものの開発時には無効にしておきます。
+
+`LIBCXXABI_ENABLE_SHARED=False` と `LIBCXXABI_ENABLE_STATIC=True` によって静的ライブラリ（.a）のみを生成するようにします。
+OS 本体は普通は静的リンクで作るので，共有ライブラリ（.so）は不要です。
+
+## libc++ のビルド
+
+ソースコードは libc++abi のダウンロードのときに一緒にダウンロードされているので，改めてダウンロードする必要はありません。
+ビルド用ディレクトリを作って cmake して make するだけです。
 
     cd $BASEDIR
     mkdir build_libcxx

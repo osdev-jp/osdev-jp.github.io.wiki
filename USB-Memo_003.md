@@ -72,6 +72,10 @@ Interval はポーリング間隔を指定する．実際に有効な値が xHCI
 
 Max Packet Size はそのエンドポイントが一度に送受信できるパケットの大きさ（バイト数）である．Default Control Pipe ではポートのスピードによって設定できる値が決まる．
 
+参照：xHCI Spec "4.3 USB Device Initialization" 7 段落目に，LS なら 8，HS なら 64，SS なら 512 と書いてある。
+
+"7.2.2.1.1 Default USB Speed ID Mapping"
+
 Slot Context と Endpoint Context 0 を設定したら Address Device Command を発行する．
 
     struct AddressDeviceCommandTRB cmd;

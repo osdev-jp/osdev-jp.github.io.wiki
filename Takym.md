@@ -27,8 +27,9 @@ Takymは ~~「タキム」~~ では無く **「たかやま」** と読みます
 ## <a id="projects"></a>OSに関係のあるプロジェクト
 |名前|プロジェクト ページ|説明|備考/状態|
 |:--|:--|:--|:--|
-|OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定です。|開発中|
+|OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定です。|開発中 (サボり中)|
 |Takym/osdev-jp.github.io|[GitHub](https://github.com/Takym/osdev-jp.github.io)|osdev.jpのウェブサイトを個人的に改造しています。リポジトリは[osdev-jp/osdev-jp.github.io](https://github.com/osdev-jp/osdev-jp.github.io)をforkして作りました。|開発継続中|
+|syswiki|[GitHub](https://github.com/Takym/syswiki)|自分で集めた低レイヤに関する情報を保存する予定です。|準備中|
 ***
 
 ## <a id="memo"></a>メモ

@@ -51,6 +51,7 @@
 
 #### 開発環境
 - [libc++ のビルド](./building-libcxx)
+- [RISC-V 向け OS のリンカスクリプトの解説](https://github.com/pavehawk2007/osblog/commit/0b2cbfcb35bb6c1019b881545277dc2f4101c21c)（外部リンク）
 
 ### みんなの個人ページ
 自己紹介ページやメモなどの追加はお気軽にどうぞ！

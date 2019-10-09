@@ -1,5 +1,8 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2019/10/06 | 怒田 晟也 | [カーネルでもSanを使いたい!](https://drive.google.com/file/d/1QJa_bW-tIJIC38PguF3kT1E0k2kZ9gpI/view) |
+| 2019/10/06 | @bopbobpop | [30日でできる！OS自作入門で知れること、できること](https://www.slideshare.net/KokiYamashita2/day30-os-179330730) |
+| 2019/10/06 | @retrage | [Unikernelで始める自作OS](https://speakerdeck.com/retrage/os-development-with-unikernel) |
 | 2019/07/15 | @wata_ash | [カーネル開発でのcompilation database活用](https://scrapbox.io/wataash-pub/%E7%AC%AC16%E5%9B%9E_%E8%87%AA%E4%BD%9COS%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A_-_%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E9%96%8B%E7%99%BA%E3%81%A7%E3%81%AEcompilation_database%E6%B4%BB%E7%94%A8) |
 | 2019/07/15 | @garasubo | [Rustで始める自作組込みOS](https://speakerdeck.com/garasubo/rustdeshi-meruzi-zuo-zu-ip-mios) |
 | 2019/01/20 | @takekato | [OS開発最初の1歩](https://github.com/osdev-jp/osdev-jp.github.io/blob/master/slides/osdev_moku2_14th/develop-educational-embeded-os_sample-task-sw-2.pptx) |

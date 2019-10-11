@@ -24,6 +24,7 @@
 #### ブート
 - BIOS
 - UEFI
+    - [ブロックデバイスを読む](./UEFI-read-block-device)
 
 #### CPU アーキテクチャ
 - [x64_エンコーディングの概略.txt](https://gist.github.com/tenpoku1000/24c249e32c512611c079ce87a59a6a52) by tenpoku1000

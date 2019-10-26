@@ -70,6 +70,7 @@
     - [HPET メモ](./uchan_HPET)
     - [xHCI デバッグ奮闘記](./uchan_debugging_xhci)
     - [C++17 によるプログラミング入門](./uchan_cpp17prog_intro)
+    - [OS 自作向け C++ tips](./uchan_cpp_tips)
 
 - sksatのメモ
     - [自己紹介](./sksat)

@@ -1,10 +1,3 @@
-## この Wiki のルール（重要！）
-
-- みんなが楽しく過ごせるように、マナーを守ってね。
-- マナーを守れば、どのページも自由に編集して OK です。
-- **利用が初めての人** は、まず自己紹介のページを作って、そこで練習してくださいね。
-    - 画面右上の「New Page」ボタンから作れます。
-
 ## Core Wiki の目次
 - [Core Wiki トップページ](http://osdev-jp.readthedocs.io/ja/latest/)
 - [資料集](http://osdev-jp.readthedocs.io/ja/latest/general/references.html)
@@ -20,6 +13,11 @@
 - [自作 OS もくもく会 資料](./osdev-moku2-presentations)
 
 ### 技術メモ
+
+#### 開発環境
+- [libc++ のビルド](./building-libcxx)
+- [RISC-V 向け OS のリンカスクリプトの解説](https://github.com/pavehawk2007/osblog/commit/0b2cbfcb35bb6c1019b881545277dc2f4101c21c)（外部リンク）
+- [Mac OSX におけるはりぼてOSの開発環境](https://hikalium.com/pages/note/20161202.html)（外部リンク）macOS や Linux ではりぼて OS をビルドするための準公式ツールセットです。
 
 #### ブート
 - BIOS
@@ -49,11 +47,6 @@
 
 #### API
 - [APIとABIとシステムコールの関係](https://qiita.com/satoru_takeuchi/items/7e61398794849da2b920)（外部リンク）
-
-#### 開発環境
-- [libc++ のビルド](./building-libcxx)
-- [RISC-V 向け OS のリンカスクリプトの解説](https://github.com/pavehawk2007/osblog/commit/0b2cbfcb35bb6c1019b881545277dc2f4101c21c)（外部リンク）
-- [Mac OSX におけるはりぼてOSの開発環境](https://hikalium.com/pages/note/20161202.html)（外部リンク）macOS や Linux ではりぼて OS をビルドするための準公式ツールセットです。
 
 ### みんなの個人ページ
 自己紹介ページやメモなどの追加はお気軽にどうぞ！
@@ -89,7 +82,14 @@
 - Takymのメモ
     - [自己紹介](./takym)
 
-### 勉強用リソース
+## この Wiki のルール（重要！）
+
+- みんなが楽しく過ごせるように、マナーを守ってね。
+- マナーを守れば、どのページも自由に編集して OK です。
+- **利用が初めての人** は、まず自己紹介のページを作って、そこで練習してくださいね。
+    - 画面右上の「New Page」ボタンから作れます。
+
+## 勉強用リソース
 
 OS のお勉強に使えるリソース（osdev-jp メンバーではない人が作った資料へのリンク）
 - [Evolution of the x86 context switch in Linux](https://www.maizure.org/projects/evolution_x86_context_switch_linux/): x86 版 Linux におけるコンテキストスイッチの実装の変遷．

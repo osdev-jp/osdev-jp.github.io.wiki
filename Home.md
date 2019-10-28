@@ -53,6 +53,7 @@
 #### 開発環境
 - [libc++ のビルド](./building-libcxx)
 - [RISC-V 向け OS のリンカスクリプトの解説](https://github.com/pavehawk2007/osblog/commit/0b2cbfcb35bb6c1019b881545277dc2f4101c21c)（外部リンク）
+- [Mac OSX におけるはりぼてOSの開発環境](https://hikalium.com/pages/note/20161202.html)（外部リンク）macOS や Linux ではりぼて OS をビルドするための準公式ツールセットです。
 
 ### みんなの個人ページ
 自己紹介ページやメモなどの追加はお気軽にどうぞ！

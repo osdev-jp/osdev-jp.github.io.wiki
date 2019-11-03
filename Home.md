@@ -65,6 +65,7 @@
     - [xHCI デバッグ奮闘記](./uchan_debugging_xhci)
     - [C++17 によるプログラミング入門](./uchan_cpp17prog_intro)
     - [OS 自作向け C++ tips](./uchan_cpp_tips)
+    - [OSC 出展者向けメモ](./uchan_exhibition)
 
 - sksatのメモ
     - [自己紹介](./sksat)

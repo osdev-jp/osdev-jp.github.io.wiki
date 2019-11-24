@@ -14,6 +14,10 @@ osdev-jpの公式的なイベントを記録していきます。
 
 日付が新しいほど上にあります。
 
+- 2019年11月23日，24日：
+OSC 2019 Tokyo/Fall でブース展示
+- 2019年11月23日：
+OSC 2019 Tokyo/Fall で uchan_nos が発表。 [「レガシーフリーOSに必要な要素技術―「はりぼてOS」との違い―」](https://www.slideshare.net/uchan_nos/os-legacy-free-os)
 - 2019年10月06日：
 17回目の「自作OSもくもく会」を開催。 https://atnd.org/events/108488
 - 2019年07月15日：

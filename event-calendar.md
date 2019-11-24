@@ -24,10 +24,14 @@ OSC 2019 Tokyo/Fall で uchan_nos が発表。 [「レガシーフリーOSに必
 16回目の「自作OSもくもく会」を開催。 https://atnd.org/events/106678
 - 2019年05月12日：
 15回目の「自作OSもくもく会」を開催。 https://atnd.org/events/104831
+- 2019年02月22日，23日：
+OSC 2019 Tokyo/Spring でブース展示
 - 2019年01月20日：
 14回目の「自作OSもくもく会」を開催。 https://atnd.org/events/102594
 - 2018年12月01日：
 [自作OS Advent Calendar 2018](https://adventar.org/calendars/2915) を実施。
+- 2018年10月27日，28日：
+OSC 2018 Tokyo/Fall でブース展示。記念すべき osdev-jp の初回ブース展示。
 - 2018年08月05日：
 13回目の「自作OSもくもく会」を開催。 https://atnd.org/events/98569
 - 2018年05月26日：

@@ -40,6 +40,7 @@
     - [PCI の MSI 割り込み](./PCI-MSI)
 - [AHCI メモ](./AHCI-Memo)
 - [USB メモ](./USB-Memo)
+- [High Definition Audio メモ](./HDA-Memo)
 
 #### ファイルシステム
 - ext4

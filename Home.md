@@ -33,7 +33,9 @@
 
 #### 割り込み
 - IDT
-- システムコール
+
+#### システムコール
+- [Syscall/Sysret](./Syscall-Instruction)
 
 #### デバイスドライバ
 - [PCI メモ](./PCI-Memo)

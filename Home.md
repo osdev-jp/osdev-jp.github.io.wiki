@@ -11,6 +11,7 @@
 - [イベントカレンダー](./event-calendar)
 - [自作 OS ニュース](./homemade-os-news)
 - [自作 OS もくもく会 資料](./osdev-moku2-presentations)
+- [自作 OS リスト](./jisaku-os-list)
 
 ### 技術メモ
 

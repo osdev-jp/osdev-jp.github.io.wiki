@@ -2,8 +2,8 @@
 
 ## osdev-jp メンバーの自作 OS たち
 
-| OS 名 | 対象アーキテクチャ | 主な言語 | 特徴 | URL |
-|-------|-----------------|---------|-----|-----|
+| OS 名 | arch | lang | 特徴 | URL |
+|-------|------|------|-----|-----|
 | MikanOS | x86-64 | C++ | レガシーフリー | https://github.com/uchan-nos/mikanos |
 | liumOS | x86_64 | C++ | NVDIMMに対応 | https://github.com/hikalium/liumos |
 

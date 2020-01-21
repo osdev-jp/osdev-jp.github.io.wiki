@@ -5,7 +5,7 @@ MSI（および拡張規格の MSI-X）をサポートする PCI デバイスに
 それぞれ Message Address，Message Data という名前である．
 両者のレジスタの具体的な内容は PCI 規格では決まっておらず，CPU の種類により異なっている．
 
-x86 ベースのシステムにおけるレジスタの定義は Intel SDM Vol.3 "10.11 MESSAGE SIGNALLED INTERRUPTS" に載っている．
+x86 ベースのシステムにおけるレジスタの定義は Intel SDM Vol.3 "10.11 MESSAGE SIGNALED INTERRUPTS" に載っている．
 
 ### Message Address
 

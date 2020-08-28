@@ -95,16 +95,16 @@ address から整数へは暗黙的に変換可能。
 
 ```
 type PageEntry struct {
-  P uint1
-  RW uint1
-  US uint1
-  PWT uint1
-  PCD uint1
-  A   uint1
-  D   uint1
-  PAT uint1
-  G   uint1
-  _   uint3
+  P    uint1
+  RW   uint1
+  US   uint1
+  PWT  uint1
+  PCD  uint1
+  A    uint1
+  D    uint1
+  PAT  uint1
+  G    uint1
+  _    uint3
   Addr address64[63:12]
 }
 

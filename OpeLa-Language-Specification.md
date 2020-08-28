@@ -8,9 +8,9 @@ IDT の 21 に割り込みハンドラを登録し，割り込み許可（sti）
 
 ```
 // パディングを絶対に入れない構造体の定義
-// foo'bar は特別な構文で，接頭辞 foo が共通するメンバがグループ化される
+// foo[n] は特別な構文で，接頭辞 foo が共通するメンバがグループ化される
 type idtEntry packed_struct {
-  Offset'Low       address16[15:0]
+  Offset[0]        address16
   SegmentSelector  uint16
   IST              uint3
   _                uint5
@@ -18,8 +18,8 @@ type idtEntry packed_struct {
   _                uint1
   DPL              uint2
   P                uint1
-  Offset'Middle    address16[31:16]
-  Offset'High      address32[63:32]
+  Offset[1]        address16
+  Offset[2]        address32
   _                uint32
 }
 

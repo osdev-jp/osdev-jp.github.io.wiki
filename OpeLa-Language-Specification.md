@@ -3,31 +3,55 @@
 プログラム例
 
 ```
-type IDTEntry struct [[packed]] {
-  offset@low       uint16
-  segment_selector uint16
-  ist              uint3
+type idtEntry [[packed]] struct {
+  Offset'Low       address16
+  SegmentSelector  uint16
+  IST              uint3
   _                uint5
-  type             uint4
+  Type             uint4
   _                uint1
-  dpl              uint2
-  p                uint1
-  offset@middle    uint16
-  offset@high      uint32
+  DPL              uint2
+  P                uint1
+  Offset'Middle    address16
+  Offset'High      address32
   _                uint32
 }
 
-var (
-  idt IDTEntry[256]
-)
-
-func intHandler21() void {
-  
+type stackFrame struct {
+  SS    uint16
+  SP    address
+  Flags uint64
+  CS    uint16
+  IP    address
 }
 
-func main(argc int, argv char*) int {
-  idtr struct [[packed]] { _ uint16, _ void* } := { sizeof(idt) - 1, &idt }
-  intrin::lidt(&idtr)
-  intrin::sti()
+var (
+  idt idtEntry[256]
+)
+
+func notifyEndOfInterrupt() {
+  eoi *Atomic<uint32> := address(0xfee000b0)
+  eoi->Store(0);
+  // same as: *Atomic<uint32>(address(0xfee000b0))->Store(0)
+}
+
+[[interrupt]]
+func intHandler21(stackFrame *stackFrame) {
+  Printk("INT21 CS:RIP = {:02x}:{:08x}\n", stackFrame->CS, stackFrame->IP)
+  notifyEndOfInterrupt()
+}
+
+func main(argc int, argv *char) {
+  idt[21] = {
+    .offset = &intHandler21, .segment_selector = 1 * 8,
+    .type = 14, .dpl = 0, .p = 1
+  }
+  idtr [[packed]] struct { _ uint16, _ address } := { sizeof(idt) - 1, &idt }
+  intrin::Lidt(&idtr)
+  intrin::Sti()
+
+  for {
+    intrin::Hlt()
+  }
 }
 ```

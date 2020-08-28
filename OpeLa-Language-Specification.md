@@ -62,3 +62,22 @@ func main(argc int, argv *byte) {
   }
 }
 ```
+
+## 組み込み型
+
+- intN/uintN: N ビット幅の符号付き/符号無し整数
+- byte: uint8 の別名
+- address: ネイティブ幅のアドレス型
+- addressN: N ビット幅のアドレス型
+
+### アドレス型
+
+他の言語にない特徴的な型として address がある。アドレスはポインタから型情報を取り除いたものである。C の `void*` に近い。
+
+任意のポインタと address は相互に暗黙的に変換可能。
+address から整数へは暗黙的に変換可能。
+整数から address へは明示的なキャスト `address(整数)` が必要。
+
+## ユーザー定義型
+
+- type Name T: T という型に Name と言う名前を付ける。Name は T とは異なる型となる。

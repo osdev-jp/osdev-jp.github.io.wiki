@@ -83,3 +83,34 @@ address から整数へは暗黙的に変換可能。
 - type Name T: T という型に Name と言う名前を付ける。Name は T とは異なる型となる。
 - struct {..}: 構造体型
 - packed_struct {..}: パディングが無い構造体型
+
+### パディング
+
+8 ビット以上で，かつ 2 の累乗のビット幅を持つ整数型（int8, int16, int32, int64）は，自身のバイト数によってアラインされる。
+8 ビット未満か，2 の累乗ではないビット幅の整数型はアラインされない（= 前のメンバに連続して配置される）
+
+### マスクフィールド
+
+ページエントリのアドレスフィールドのように，下位 N ビットをマスクして読み書きすべきフィールドを定義できる。
+
+```
+type PageEntry struct {
+  P uint1
+  RW uint1
+  US uint1
+  PWT uint1
+  PCD uint1
+  A   uint1
+  D   uint1
+  PAT uint1
+  G   uint1
+  _   uint3
+  Addr address64[63:12]
+}
+
+func f() {
+  var e PageEntry
+  e.Addr = 0x12345
+  assert(e.Addr == 0x12000)
+}
+```

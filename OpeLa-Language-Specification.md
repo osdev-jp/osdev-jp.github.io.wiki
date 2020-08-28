@@ -5,6 +5,8 @@
 IDT の 21 に割り込みハンドラを登録し，割り込み許可（sti）する例です。
 
 ```
+// パディングを絶対に入れない構造体の定義
+// foo'bar は特別な構文で，接頭辞 foo が共通するメンバがグループ化される
 type idtEntry [[packed]] struct {
   Offset'Low       address16
   SegmentSelector  uint16
@@ -20,7 +22,7 @@ type idtEntry [[packed]] struct {
 }
 
 type stackFrame struct {
-  SS    uint16
+  SS    [[alignas 8]] uint16
   SP    address
   Flags uint64
   CS    uint16

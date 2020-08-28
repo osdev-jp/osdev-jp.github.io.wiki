@@ -71,7 +71,7 @@
     - [C++17 によるプログラミング入門](./uchan_cpp17prog_intro)
     - [OS 自作向け C++ tips](./uchan_cpp_tips)
     - [OSC 出展者向けメモ](./uchan_exhibition)
-    - [OS も言語処理系も自作したい](./uchan_os_and_lang)
+    - [OS も言語処理系も自作したい](./uchan-OpeLa)
 
 - sksatのメモ
     - [自己紹介](./sksat)

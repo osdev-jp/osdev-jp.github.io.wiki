@@ -1,6 +1,8 @@
 # OpeLa 言語仕様
 
-プログラム例
+## プログラム例：割り込み
+
+IDT の 21 に割り込みハンドラを登録し，割り込み許可（sti）する例です。
 
 ```
 type idtEntry [[packed]] struct {

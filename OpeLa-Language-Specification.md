@@ -52,8 +52,8 @@ isr intHandler21(stackFrame *stackFrame) {
 
 func main(argc int, argv *byte) {
   idt[21] = {
-    .offset = &intHandler21, .segment_selector = 1 * 8,
-    .type = 14, .dpl = 0, .p = 1
+    .Offset = &intHandler21, .SegmentSelector = 1 * 8,
+    .Type = 14, .DPL = 0, .P = 1
   }
   idtr packed_struct { _ uint16, _ address } := { sizeof(idt) - 1, &idt }
   intrin.Lidt(&idtr)

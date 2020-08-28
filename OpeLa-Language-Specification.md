@@ -56,11 +56,11 @@ func main(argc int, argv *byte) {
     .type = 14, .dpl = 0, .p = 1
   }
   idtr packed_struct { _ uint16, _ address } := { sizeof(idt) - 1, &idt }
-  intrin::Lidt(&idtr)
-  intrin::Sti()
+  intrin.Lidt(&idtr)
+  intrin.Sti()
 
   for {
-    intrin::Hlt()
+    intrin.Hlt()
   }
 }
 ```

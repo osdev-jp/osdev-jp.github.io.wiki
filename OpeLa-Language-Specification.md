@@ -81,3 +81,5 @@ address から整数へは暗黙的に変換可能。
 ## ユーザー定義型
 
 - type Name T: T という型に Name と言う名前を付ける。Name は T とは異なる型となる。
+- struct {..}: 構造体型
+- packed_struct {..}: パディングが無い構造体型

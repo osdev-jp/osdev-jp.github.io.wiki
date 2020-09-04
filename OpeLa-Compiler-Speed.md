@@ -3,6 +3,8 @@
 フィボナッチ数列の計算にかかる時間を，OpeLa，C，Python で比較してみました。
 使用した OpeLa コンパイラのバージョンは [94d09ecd4221162689d67fd8986b00cde16b829b](https://github.com/uchan-nos/opela/commit/94d09ecd4221162689d67fd8986b00cde16b829b)
 
+## 計測対象のプログラム
+
 計測に用いたソースコードは次の通りです。これは OpeLa のものですが，C，Python も同様のプログラムになっています。
 使用した OpeLa バージョンでは標準出力を使えませんので，exit code で結果を出力します。C，Python も公平のために exit code で出力を行います。
 
@@ -20,6 +22,15 @@ func fib(n) {
   }
 }
 ```
+
+## 計測環境
+
+- CPU: Intel(R) Core(TM) i7-8565U CPU @ 1.80GHz
+    - 論理 8 コア
+- MEM: 16GiB
+- OS: Ubuntu 18.04.5 LTS
+
+## 計測結果
 
 結果を示します。平均を取ってない，適当な計測であることをご了承ください。
 

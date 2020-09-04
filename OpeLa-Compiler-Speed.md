@@ -1,3 +1,5 @@
+[OpeLa メインページ](./uchan-OpeLa)
+
 フィボナッチ数列の計算にかかる時間を，OpeLa，C，Python で比較してみました。
 使用した OpeLa コンパイラのバージョンは [94d09ecd4221162689d67fd8986b00cde16b829b](https://github.com/uchan-nos/opela/commit/94d09ecd4221162689d67fd8986b00cde16b829b)
 

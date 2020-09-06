@@ -1,5 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2020/09/06 | @uchan_nos | [OpeLa セルフホストなOSと言語処理系の自作](https://www.slideshare.net/uchan_nos/opela-os) |
 | 2019/10/06 | @seiyanuta | [カーネルでもSanを使いたい!](https://drive.google.com/file/d/1QJa_bW-tIJIC38PguF3kT1E0k2kZ9gpI/view) |
 | 2019/10/06 | @bopbobpop | [30日でできる！OS自作入門で知れること、できること](https://www.slideshare.net/KokiYamashita2/day30-os-179330730) |
 | 2019/10/06 | @retrage | [Unikernelで始める自作OS](https://speakerdeck.com/retrage/os-development-with-unikernel) |

@@ -1,5 +1,5 @@
 <!-- # Takym -->
-自作OSの知識はまだまだ浅いです。今はOS開発の為の準備を進めています。
+OS開発・低レイヤの知識はまだまだ浅いです。OS開発ではあまり使いませんがC#が得意です。今はOS開発の為の準備を進めています。
 Takymは「たかやま」と読みます。
 
 ## 目次
@@ -26,8 +26,8 @@ Takymは「たかやま」と読みます。
 ## <a id="projects"></a>OSに関係のあるプロジェクト
 |名前|プロジェクト ページ|説明|備考/状態|
 |:--|:--|:--|:--|
-|OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定です。|開発中断|
-|syswiki|[GitHub](https://github.com/Takym/syswiki)|自分で集めた低レイヤに関する情報を保存する予定です。|中止しました。|
+|OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定でした。|開発中断|
+|syswiki|[GitHub](https://github.com/Takym/syswiki)|自分で集めた低レイヤに関する情報を保存する予定でした。|中止しました。|
 ***
 
 ## <a id="memo"></a>メモ

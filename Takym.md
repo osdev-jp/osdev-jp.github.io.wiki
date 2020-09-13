@@ -1,6 +1,6 @@
 <!-- # Takym -->
-自作OSの知識はまだまだ浅いです。今は[OS開発用のIDE](https://github.com/Takym/OSDeveloper)を開発しています。
-Takymは ~~「タキム」~~ では無く **「たかやま」** と読みます。
+自作OSの知識はまだまだ浅いです。今はOS開発の為の準備を進めています。
+Takymは「たかやま」と読みます。
 
 ## 目次
 - [リンク](#links)
@@ -19,17 +19,15 @@ Takymは ~~「タキム」~~ では無く **「たかやま」** と読みます
 
 ## <a id="links"></a>リンク
 - [FC2 ブログ](http://takymsystems.blog.fc2.com)
-- [FC2 ブログ - 目次](https://takymsystems.blog.fc2.com/blog-entry-84.html)
-- [@takym0818 on Twitter](https://twitter.com/takym0818)
+- [@takym_ on Twitter](https://twitter.com/takym_)
 - [@Takym on GitHub](https://github.com/Takym)
 ***
 
 ## <a id="projects"></a>OSに関係のあるプロジェクト
 |名前|プロジェクト ページ|説明|備考/状態|
 |:--|:--|:--|:--|
-|OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定です。|開発中 (サボり中)|
-|Takym/osdev-jp.github.io|[GitHub](https://github.com/Takym/osdev-jp.github.io)|osdev.jpのウェブサイトを個人的に改造しています。リポジトリは[osdev-jp/osdev-jp.github.io](https://github.com/osdev-jp/osdev-jp.github.io)をforkして作りました。|開発継続中|
-|syswiki|[GitHub](https://github.com/Takym/syswiki)|自分で集めた低レイヤに関する情報を保存する予定です。|準備中|
+|OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定です。|開発中断|
+|syswiki|[GitHub](https://github.com/Takym/syswiki)|自分で集めた低レイヤに関する情報を保存する予定です。|中止しました。|
 ***
 
 ## <a id="memo"></a>メモ

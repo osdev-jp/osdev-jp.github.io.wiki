@@ -30,6 +30,38 @@ Takymは「たかやま」と読みます。
 |syswiki|[GitHub](https://github.com/Takym/syswiki)|自分で集めた低レイヤに関する情報を保存する予定でした。|中止しました。|
 ***
 
+<!-- # Takym -->
+OS開発・低レイヤの知識はまだまだ浅いです。OS開発ではあまり使いませんがC#が得意です。今はOS開発の為の準備を進めています。
+Takymは「たかやま」と読みます。
+
+## 目次
+- [リンク](#links)
+- [OSに関係のあるプロジェクト](#projects)
+- [自分用のメモ](#memo)
+    - [EDK II (vUDK2018) on Windows 10](#udk18_on_win10)
+    - [巨大なコードの読み方](#memo_0000)
+    - [GDTのGビット](#memo_0001)
+    - [VGAのカラーパレット](#memo_0002)
+    - [Rust](#memo_0003)
+    - [HLT命令と特権](#memo_0004)
+    - [UEFIの注意点](#memo_0005)
+    - [プロテクトモード移行とパイプライン](#memo_0006)
+<!-- #memo_xxxx は 16進数で記述する -->
+***
+
+## <a id="links"></a>リンク
+- [FC2 ブログ](http://takymsystems.blog.fc2.com)
+- [@takym_ on Twitter](https://twitter.com/takym_)
+- [@Takym on GitHub](https://github.com/Takym)
+***
+
+## <a id="projects"></a>OSに関係のあるプロジェクト
+|名前|プロジェクト ページ|説明|備考/状態|
+|:--|:--|:--|:--|
+|OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定でした。OS自作後に再開するかもしれません。|開発中断|
+|syswiki|[GitHub](https://github.com/Takym/syswiki)|自分で集めた低レイヤに関する情報を保存する予定でした。|中止しました。|
+***
+
 ## <a id="memo"></a>メモ
 低レイヤに関する自分用のメモです。Slack等で流れた会話を自分なりに要約しています。間違い等がありましたら、教えてください。
 - このメモで特に指定が無ければ、CPUはx86_32かx86_64を指します。

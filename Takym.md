@@ -5,6 +5,7 @@ Takymは「たかやま」と読みます。
 ## 目次
 - [リンク](#links)
 - [OSに関係のあるプロジェクト](#projects)
+- [日本の低レイヤコミュニティ・OS開発プロジェクト](#communities)
 - [自分用のメモ](#memo)
     - [EDK II (vUDK2018) on Windows 10](#udk18_on_win10)
     - [巨大なコードの読み方](#memo_0000)
@@ -28,6 +29,24 @@ Takymは「たかやま」と読みます。
 |:--|:--|:--|:--|
 |OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定でした。OSを自作したら別の形で再開するかもしれません。|開発中断|
 |syswiki|[GitHub](https://github.com/Takym/syswiki)|自分で集めた低レイヤに関する情報を保存する予定でした。|中止しました。|
+***
+
+## <a id="communities"></a>日本の低レイヤコミュニティ・OS開発プロジェクト
+* [osdev-jp](http://osdev.jp/)
+* [OSASK計画](http://osask.net/)
+	* [30日でできる！ OS自作入門 公式Wiki](http://hrb.osask.jp/wiki/)
+	* [KのKiwi](http://k.osask.jp/wiki/)
+	* [Essen](http://essen.osask.jp/)
+	* [OSECPU-VM](http://osecpu.osask.jp/wiki/)
+	* [KH-FDPL](http://khfdpl.osask.jp/wiki/)
+	* [OS Wiki](http://oswiki.osask.jp/)
+		* [web archive](https://web.archive.org/web/20160530095714/http://community.osdev.info/index.php?cmd=list)
+	* [高密度プログラム研究所](http://hdp.osask.jp/)
+* [Mona OS](http://monaos.org/)
+	* [Mona OS Wiki](http://wiki.monaos.org/)
+* [Kozos](http://kozos.jp/kozos/)
+* [はりぼて友の会](https://ja.osdn.net/projects/haribote/)
+	* [web archive](http://web.archive.org/web/20170616232240/http://haribote.org/)
 ***
 
 ## <a id="memo"></a>メモ
@@ -112,6 +131,7 @@ for (i = 0; i < 256; ++i) {
 (中略)
 ```
 - カラーパレットの書き込み中は割り込みを禁止した方が良い。
+- io_out8関数は8ビットのOUT命令呼び出しを表す。
 ***
 
 ### <a id="memo_0003"></a>Rust
@@ -133,15 +153,19 @@ fn main() {
 ### <a id="memo_0004"></a>HLT命令と特権
 - HLT命令はリング3で動きそうな処理の命令だが、動かない。
 - この命令はリング0では確実に動く。(リング1、リング2で動くかどうかは知らない)
-- リング3で動かせないのは、アプリケーション上で実行させるとOSや他のアプリケーションが困るから。
-- 何故かと言うと、HLT命令はCPUを止める命令であり、マルチタスクの場合は時間の無駄になってしまう。
+- リング3で動かせないのは、アプリケーション上で実行させるとが下記の理由でOSや他のアプリケーションが困るから。
+- CPUが停止した何もしないスレッドは時間リソースの無駄になってしまう。
 - CPUを停止させる位なら、他のアプリやOSに処理を渡した方が効率的になる。
+- 時間の同期を行うSleep関数は実際にはスレッドは呼ばれていない。
+- しかし、それでもHLT命令のリング3で動かせない制限は腑に落ちない。
+- この他のセキュリティ上の理由があるのだろうか？
 ***
 
 ### <a id="memo_0005"></a>UEFIの注意点
 - ブート処理を行ったら必ず`ExitBootServices`を呼び出してUEFIを停止させなければならない。
-    - UEFIが裏で何をしているか分からない為、OSの実行中にUEFI何か処理を行うと危険だから。
+    - UEFIが裏で何をしているか分からない為(ハードウェアに依り実装が異なる)、OSの実行の妨げになる可能性がある。
 - ブートローダーとカーネルは分ける必要は無く、UEFIアプリとしてOSを開発しても良い。
+- ただし、この場合でもUEFIは停止しなければならない。
 ***
 
 ### <a id="memo_0006"></a>プロテクトモード移行とパイプライン

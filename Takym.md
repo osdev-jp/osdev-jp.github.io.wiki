@@ -44,9 +44,11 @@ Takymは「たかやま」と読みます。
 	* [高密度プログラム研究所](http://hdp.osask.jp/)
 * [Mona OS](http://monaos.org/)
 	* [Mona OS Wiki](http://wiki.monaos.org/)
+	* Monacoin とは関係無い。両方とも2ch発祥。
 * [Kozos](http://kozos.jp/kozos/)
 * [はりぼて友の会](https://ja.osdn.net/projects/haribote/)
 	* [web archive](http://web.archive.org/web/20170616232240/http://haribote.org/)
+* その他日本産Linux等：[Wikipedia 日本のLinux開発](https://ja.wikipedia.org/wiki/日本のLinux開発)
 ***
 
 ## <a id="memo"></a>メモ

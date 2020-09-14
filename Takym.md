@@ -33,6 +33,7 @@ Takymは「たかやま」と読みます。
 ***
 
 ## <a id="communities"></a>日本の低レイヤコミュニティ・OS開発プロジェクト
+少しまとめてみましたが、完全では無いです。
 * [osdev-jp](http://osdev.jp/)
 * [OSASK計画](http://osask.net/)
 	* [30日でできる！ OS自作入門 公式Wiki](http://hrb.osask.jp/wiki/)

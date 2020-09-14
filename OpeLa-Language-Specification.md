@@ -7,69 +7,72 @@
 IDT の 21 に割り込みハンドラを登録し，割り込み許可（sti）する例です。
 
 ```
-// パディングを絶対に入れない構造体の定義
+// 構造体の定義
 // foo[n] は特別な構文で，接頭辞 foo が共通するメンバがグループ化される
-type idtEntry packed_struct {
-  Offset[0]        address16
-  SegmentSelector  uint16
-  IST              uint3
-  _                uint5
-  Type             uint4
-  _                uint1
-  DPL              uint2
-  P                uint1
-  Offset[1]        address16
-  Offset[2]        address32
-  _                uint32
-}
+type idtEntry struct {
+  Offset[0]        address16;
+  SegmentSelector  uint16;
+  IST              uint3;
+  _                uint5;
+  Type             uint4;
+  _                uint1;
+  DPL              uint2;
+  P                uint1;
+  Offset[1]        address16;
+  Offset[2]        address32;
+  _                uint32;
+};
 
-// こちらは適切にパディングが入る構造体
+// OpeLa の構造体にはパディング機能がないので明示的にパディングする
 type stackFrame struct {
-  SS    uint16
-  SP    address
-  Flags uint64
-  CS    uint16
-  IP    address
-}
+  SS    uint16;
+  _     uint48;
+  SP    address;
+  Flags uint64;
+  CS    uint16;
+  _     uint48;
+  IP    address;
+};
 
 // グローバル変数
 var (
-  idt idtEntry[256]
+  idt idtEntry[256];
 )
 
 func notifyEndOfInterrupt() {
   // 組み込みの Atomic 型を使ってレジスタアクセス
-  eoi *Atomic<uint32> := address(0xfee000b0)
+  eoi *Atomic<uint32> := address(0xfee000b0);
   eoi->Store(0);
   // same as: *Atomic<uint32>(address(0xfee000b0))->Store(0)
 }
 
 // interrupt service routine
 isr intHandler21(stackFrame *stackFrame) {
-  Printk("INT21 CS:RIP = {:02x}:{:08x}\n", stackFrame->CS, stackFrame->IP)
-  notifyEndOfInterrupt()
+  Printk("INT21 CS:RIP = {:02x}:{:08x}\n", stackFrame->CS, stackFrame->IP);
+  notifyEndOfInterrupt();
 }
 
 func main(argc int, argv *byte) {
   idt[21] = {
     .Offset = &intHandler21, .SegmentSelector = 1 * 8,
     .Type = 14, .DPL = 0, .P = 1
-  }
-  idtr packed_struct { _ uint16, _ address } := { sizeof(idt) - 1, &idt }
-  intrin.Lidt(&idtr)
-  intrin.Sti()
+  };
+  idtr packed_struct { _ uint16, _ address } := { sizeof(idt) - 1, &idt };
+  intrin.Lidt(&idtr);
+  intrin.Sti();
 
   for {
-    intrin.Hlt()
+    intrin.Hlt();
   }
 }
 ```
 
 ## 組み込み型
 
+- int: ネイティブ幅の整数型（Intel 64 モードでは 64 ビット）
 - intN/uintN: N ビット幅の符号付き/符号無し整数
 - byte: uint8 の別名
-- address: ネイティブ幅のアドレス型
+- address: ネイティブ幅のアドレス型（Intel 64 モードでは 64 ビット）
 - addressN: N ビット幅のアドレス型
 
 ### アドレス型
@@ -83,13 +86,7 @@ address から整数へは暗黙的に変換可能。
 ## ユーザー定義型
 
 - type Name T: T という型に Name と言う名前を付ける。Name は T とは異なる型となる。
-- struct {..}: 構造体型
-- packed_struct {..}: パディングが無い構造体型
-
-### パディング
-
-8 ビット以上で，かつ 2 の累乗のビット幅を持つ整数型（int8, int16, int32, int64）は，自身のバイト数によってアラインされる。
-8 ビット未満か，2 の累乗ではないビット幅の整数型はアラインされない（= 前のメンバに連続して配置される）
+- struct {..}: 構造体型（パディングなし）
 
 ### マスクフィールド
 

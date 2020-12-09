@@ -91,6 +91,7 @@
 
 - kagura1050のメモ
     - [自己紹介](./kagura1050)
+    - [便利なライブラリ集](./kagura1050_useful_libs)
 
 ## この Wiki のルール（重要！）
 

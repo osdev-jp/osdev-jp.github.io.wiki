@@ -1,3 +1,5 @@
+[OpeLa トップページ](https://github.com/osdev-jp/osdev-jp.github.io/wiki/uchan-OpeLa)
+
 OpeLa コンパイラ（opelac）は当初 x86-64 専用のコンパイラとして開発されましたが、2020/12/25 現在は AArch64 にも対応しています。
 このページは OpeLa コンパイラのマルチアーキテクチャ対応状況を説明します。
 

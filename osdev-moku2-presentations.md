@@ -1,6 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
-| 2020/12/30 | @yohgami  | to be uploaded |
+| 2020/12/30 | @yohgami  | [ゲームボーイ向けOSの作り方](https://www.slideshare.net/yarakawa/os-240719009) |
 | 2020/12/30 | @hikalium | [自作OS×自作ブラウザで学ぶWebページが表示されるまで](https://docs.google.com/presentation/d/e/2PACX-1vQ7fDK6vEqauV62Tx3K8F9KqVm7afjbedycMlOtqjsRAhx_n4PBe0Q0dvovf2ENNcs9cr6-jUxG4g4p/pub?start=false&loop=false&delayms=30000&slide=id.p) |
 | 2020/12/30 | @uchan_nos | [OpeLa の進捗報告](https://www2.slideshare.net/uchan_nos/opela-at-23os) |
 | 2020/09/06 | @uchan_nos | [OpeLa セルフホストなOSと言語処理系の自作](https://www.slideshare.net/uchan_nos/opela-os) |

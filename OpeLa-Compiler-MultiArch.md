@@ -22,3 +22,8 @@ AArch64 が使えるコンピュータは他にも Raspberry Pi 等がありま�
 - 命令セット：x86-64 で実行できる命令セットか、AArch64 で実行できる命令セットか
 - 実行可能ファイル形式：ELF か Mach-O か
 - OS システムコール：どのように OS のシステムコールを呼ぶか
+
+## Mach-O の資料
+
+- [Introduction - OS X Assembler Reference](https://developer.apple.com/library/archive/documentation/DeveloperTools/Reference/Assembler/000-Introduction/introduction.html#//apple_ref/doc/uid/TP30000851-CH211-SW1) Mac OS X のアセンブラリファレンス。Mach-O バイナリを作るときの参考になる。
+    - [Assembler Directives](https://developer.apple.com/library/archive/documentation/DeveloperTools/Reference/Assembler/040-Assembler_Directives/asm_directives.html#//apple_ref/doc/uid/TP30000823-SW1) Mach-O のセクションの説明。`__TEXT,__text,regular,pure_instructions` の意味などが載っている。

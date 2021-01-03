@@ -27,3 +27,15 @@ AArch64 が使えるコンピュータは他にも Raspberry Pi 等がありま�
 
 - [Introduction - OS X Assembler Reference](https://developer.apple.com/library/archive/documentation/DeveloperTools/Reference/Assembler/000-Introduction/introduction.html#//apple_ref/doc/uid/TP30000851-CH211-SW1): Mac OS X のアセンブラリファレンス。Mach-O バイナリを作るときの参考になる。
     - [Assembler Directives](https://developer.apple.com/library/archive/documentation/DeveloperTools/Reference/Assembler/040-Assembler_Directives/asm_directives.html#//apple_ref/doc/uid/TP30000823-SW1): Mach-O のセクションの説明。`__TEXT,__text,regular,pure_instructions` の意味などが載っている。
+
+## 可変長引数
+
+`int printf(const char* format, ...);` の `...` は引数省略の記号で、可変長引数を表すのに使われる。
+`...` には 0 個以上の引数を渡せる。
+
+OpeLa で上記の関数の型は `func (format *byte, ...) int` のように書く。
+
+SystemV AMD64 ABI では可変長引数かどうかに関わらず、先頭から 6 個まではレジスタ渡し。
+
+AArch64 でよく使われる EABI でも同様らしいが、M1 Mac が採用する ABI はそれとは異なっており、可変長引数は全てスタックで渡す。
+`printf` の例では `format` が x0 レジスタで渡され、それ以降の引数はスタックで渡す事になる。

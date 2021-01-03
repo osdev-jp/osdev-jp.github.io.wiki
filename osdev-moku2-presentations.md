@@ -1,5 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2021/01/03 | @hikalium | [liumOSに画面描画APIを追加してみた](https://docs.google.com/presentation/d/e/2PACX-1vRpP413aI_IFtJtSe8Dy5X9YuNyRyksLiTlEA0tuS5dsmLtXl2ohaDullJK4B_n98fcLv5DnDIi4FSW/pub?start=false&loop=false&delayms=3000) |
 | 2021/01/03 | @uchan_nos | [自作言語でお絵描き](https://www2.slideshare.net/uchan_nos/ss-240863566) |
 | 2020/12/30 | @yohgami   | [ゲームボーイ向けOSの作り方](https://www.slideshare.net/yarakawa/os-240719009) |
 | 2020/12/30 | @hikalium  | [自作OS×自作ブラウザで学ぶWebページが表示されるまで](https://docs.google.com/presentation/d/e/2PACX-1vQ7fDK6vEqauV62Tx3K8F9KqVm7afjbedycMlOtqjsRAhx_n4PBe0Q0dvovf2ENNcs9cr6-jUxG4g4p/pub?start=false&loop=false&delayms=30000&slide=id.p) |

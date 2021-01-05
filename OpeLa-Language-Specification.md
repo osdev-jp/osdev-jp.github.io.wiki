@@ -98,23 +98,30 @@ address から整数へは暗黙的に変換可能。
 - type Name T: T という型に Name と言う名前を付ける。Name は T とは異なる型となる。
 - struct {..}: 構造体型（パディングなし）
 
+### 構造体
+
+```
+type Foo struct { ... }; // 構造体型に名前 "Foo" を付ける
+var x struct { ... }; // 構造体型の変数 x の定義
+```
+
 ### マスクフィールド
 
 ページエントリのアドレスフィールドのように，下位 N ビットをマスクして読み書きすべきフィールドを定義できる。
 
 ```
 type PageEntry struct {
-  P    uint1
-  RW   uint1
-  US   uint1
-  PWT  uint1
-  PCD  uint1
-  A    uint1
-  D    uint1
-  PAT  uint1
-  G    uint1
-  _    uint3
-  Addr address64[63:12]
+  P    uint1;
+  RW   uint1;
+  US   uint1;
+  PWT  uint1;
+  PCD  uint1;
+  A    uint1;
+  D    uint1;
+  PAT  uint1;
+  G    uint1;
+  _    uint3;
+  Addr address64[63:12];
 }
 
 func f() {

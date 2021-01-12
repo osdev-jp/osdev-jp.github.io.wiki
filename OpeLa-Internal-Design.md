@@ -8,4 +8,6 @@
 
 ### 関数型 kFunc
 
+[[images/opela_type_spec_kFunc.png]]
+
 ### 構造体型 kStruct

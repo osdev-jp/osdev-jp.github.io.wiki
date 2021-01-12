@@ -98,6 +98,7 @@ OS や言語処理系を一緒に作ってくれる仲間を募集します。�
 
 - 行き当たりばったりに作るといい言語にならなさそうなので，まずはある程度，言語仕様を考えます。
 [OpeLa 言語仕様](./OpeLa-Language-Specification)
+- OpeLa コンパイラの内部設計など [OpeLa 内部設計](./OpeLa-Internal-Design)
 - 開発途中の状態をここで公開しています https://github.com/uchan-nos/opela
 - 2020/09/04 時点でのコンパイラを用いて性能計測をやってみました。[OpeLa コンパイラの性能計測](./OpeLa-Compiler-Speed)
 - 2020/09/30 時点でのコンパイラを用いて[RPN（逆ポーランド記法電卓）を実装してみました。](./OpeLa-RPN)

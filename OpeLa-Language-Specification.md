@@ -41,7 +41,7 @@ var (
 
 func notifyEndOfInterrupt() {
   // 組み込みの Atomic 型を使ってレジスタアクセス
-  eoi *Atomic<uint32> := address(0xfee000b0);
+  var eoi *Atomic<uint32> = address(0xfee000b0);
   eoi->Store(0);
   // same as: *Atomic<uint32>(address(0xfee000b0))->Store(0)
 }
@@ -52,12 +52,12 @@ isr intHandler21(stackFrame *stackFrame) {
   notifyEndOfInterrupt();
 }
 
-func main(argc int, argv *byte) {
+func main(argc int, argv **byte) {
   idt[21] = {
     .Offset = &intHandler21, .SegmentSelector = 1 * 8,
     .Type = 14, .DPL = 0, .P = 1
   };
-  idtr packed_struct { _ uint16, _ address } := { sizeof(idt) - 1, &idt };
+  idtr := packed_struct { _ uint16, _ address }{ sizeof(idt) - 1, &idt };
   intrin.Lidt(&idtr);
   intrin.Sti();
 

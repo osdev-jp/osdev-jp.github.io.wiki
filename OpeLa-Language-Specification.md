@@ -41,9 +41,9 @@ var (
 
 func notifyEndOfInterrupt() {
   // 組み込みの Atomic 型を使ってレジスタアクセス
-  var eoi *Atomic<uint32> = address(0xfee000b0);
+  var eoi *Atomic<uint32> = 0xfee000b0 @ address;
   eoi->Store(0);
-  // same as: *Atomic<uint32>(address(0xfee000b0))->Store(0)
+  // same as: 0xfee000b0@address@*Atomic<uint32>->Store(0)
 }
 
 // interrupt service routine
@@ -89,9 +89,9 @@ address から整数へは暗黙的に変換可能。
 
 ### 定数リテラルの型は int
 
-`var v uint2 = 1; v = v + 3;` では i は uint2、3 は int となる。型が異なるためコンパイルエラー。
-正しくは `var v uint2 = 1; v = v + uint2(3);` とする。
-ちなみに、v はオーバーフローして 0 となる。
+`var a uint2 = 1; var b int = 3; a = a + b;` では a は uint2、b は int となる。型が異なるためコンパイルエラー。
+正しくは `var a uint2 = 1; var b int = 3; a = a + b@uint2;` とする。
+ちなみに、a はオーバーフローして 0 となる。
 
 ## ユーザー定義型
 
@@ -130,6 +130,10 @@ func f() {
   assert(e.Addr == 0x12000)
 }
 ```
+
+## 型変換
+
+当初は `型 ( 値 )` を型変換として扱うつもりだったが、ポインタへの変換と間接演算子の区別が付かないことから、今は `値 @ 型` と書くことになっている。
 
 ## レジスタ差分定義
 

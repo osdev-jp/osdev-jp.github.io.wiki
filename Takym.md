@@ -51,6 +51,7 @@ Takymは「たかやま」と読みます。
 * [はりぼて友の会](https://ja.osdn.net/projects/haribote/)
 	* [web archive](http://web.archive.org/web/20170616232240/http://haribote.org/)
 * その他日本産Linux等：[Wikipedia 日本のLinux開発](https://ja.wikipedia.org/wiki/日本のLinux開発)
+	* [web archive](https://web.archive.org/web/20201121051246/https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AELinux%E9%96%8B%E7%99%BA)
 ***
 
 ## <a id="memo"></a>メモ

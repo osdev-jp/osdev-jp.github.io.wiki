@@ -1,6 +1,7 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
 | 2021/05/05 | @83_hasu | [ウィンドウと仮想デスクトップ](https://docs.google.com/presentation/d/1ctM6_MoB3ZcZ5ox5EFsDnHsGUSRvyDvzbJJ22JfbVHQ/edit?usp=sharing) |
+| 2021/05/05 | @uchan_nos | [USB CDCドライバでシリアル通信](https://github.com/uchan-nos/os-from-zero/wiki/uchan%3B-MikanOS%E3%81%ABUSB-CDC%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%97%E3%81%A6%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1) |
 | 2021/01/03 | @hikalium | [liumOSに画面描画APIを追加してみた](https://docs.google.com/presentation/d/e/2PACX-1vRpP413aI_IFtJtSe8Dy5X9YuNyRyksLiTlEA0tuS5dsmLtXl2ohaDullJK4B_n98fcLv5DnDIi4FSW/pub?start=false&loop=false&delayms=3000) |
 | 2021/01/03 | @uchan_nos | [自作言語でお絵描き](https://www2.slideshare.net/uchan_nos/ss-240863566) |
 | 2020/12/30 | @yohgami   | [ゲームボーイ向けOSの作り方](https://www.slideshare.net/yarakawa/os-240719009) |

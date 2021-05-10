@@ -24,7 +24,7 @@
 
 #### ブート
 - BIOS
-- UEFI
+- [UEFI](./UEFI)
     - [ブロックデバイスを読む](./UEFI-read-block-device)
 
 #### CPU アーキテクチャ

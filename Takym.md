@@ -6,6 +6,7 @@ Takymは「たかやま」と読みます。
 - [リンク](#links)
 - [OSに関係のあるプロジェクト](#projects)
 - [日本の低レイヤコミュニティ・OS開発プロジェクト](#communities)
+- [いずれ日本語に翻訳したい資料](#specs)
 - [自分用のメモ](#memo)
     - [EDK II (vUDK2018) on Windows 10](#udk18_on_win10)
     - [巨大なコードの読み方](#memo_0000)
@@ -55,7 +56,13 @@ Takymは「たかやま」と読みます。
 	* [web archive](https://web.archive.org/web/20201121051246/https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AELinux%E9%96%8B%E7%99%BA)
 ***
 
-## <a id="memo"></a>メモ
+## <a id="specs"></a>いずれ日本語に翻訳したい資料
+- [UEFI](https://uefi.org/specifications)
+- [Intel SDM](https://software.intel.com/content/www/jp/ja/develop/articles/intel-sdm.html)
+
+***
+
+## <a id="memo"></a>自分用のメモ
 低レイヤに関する自分用のメモです。Slack等で流れた会話を自分なりに要約しています。間違い等がありましたら、教えてください。
 - このメモで特に指定が無ければ、CPUはx86_32かx86_64を指します。
 

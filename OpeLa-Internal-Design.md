@@ -130,9 +130,22 @@ uint64_t Ceil(uint64_t value, uint64_t alignment) {
   }
 ```
 
-この関数は、いわゆるダウンキャストのための関数です。与えられたポインタが、キャスト先の型に変換できるかを調べ、変換できるなら変換し、できないなら nullptr を返します。
+この関数は、いわゆるダウンキャストのための関数です。与えられたポインタが、キャスト先の型に変換できるかを調べ、変換できるなら変換し、できないなら nullptr を返します。関数の実装で `T::kType` を使っているのが特徴的です。`kType` は構造体の静的フィールドとして宣言するもので、例えば次のようになっています。
 
+```cpp
+  struct EndpointDescriptor {
+    static const uint8_t kType = 5;
+```
 
+このタイプ値と、実際に渡されてきた値を比較し、一致すれば `desc_data` は `EndpointDescriptor` だと判断し、キャスト成功とします。
+
+この関数をテンプレート無しで代替するのはかなり難しいのではないかと思います。素直に実装するのであれば、if 文でタイプ値をチェックした後でキャストを行うことでしょう。
+
+```cpp
+EndpointDescriptor* desc = desc_data[1] == EndpointDescriptor::kType
+                         ? (EndpointDescriptor*)desc_data : nullptr;
+```
+このような具合です。長くなりすぎたので改行するほどです。非常に面倒ですね。これをテンプレート無しで、もっとシンプルに実装するアイデアは……今のところ思いついていません。
 
 
 最後に [usb/xhci/ring.hpp の Ring クラス](https://github.com/uchan-nos/mikanos/blob/d4048a3a0eda64c6c533bcdba0e2f494d17c3b06/kernel/usb/xhci/ring.hpp#L19-L64) を見てみます。このクラスはテンプレートを用いた Push メソッドを持っています。

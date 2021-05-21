@@ -87,6 +87,54 @@ struct WithError {
 もう 1 つの選択肢は、関数が複数の戻り値を返せるような文法にすることです。Go 言語では `func f(i int) (int, Error) {...}` という感じで記述できます。この方法はかなり有力な選択肢だと思います。型情報が失われることがありませんからね。加えて、はじめから複数の戻り値を返す関数に対し、エラー値も返すように改良したいとき、`WithError` と同様の、しかしフィールド数が異なる構造体を定義する必要がありません。テンプレートを使った手法より、むしろ幅広く問題に対処できています。
 
 
+[Ceil](https://github.com/uchan-nos/mikanos/blob/a68d282796d81d161dc99b7196ac86bd6fe42f60/kernel/usb/memory.cpp#L6-L9) という関数テンプレートはどうでしょうか。
+
+```cpp
+  template <class T>
+  T Ceil(T value, unsigned int alignment) {
+    return (value + alignment - 1) & ~static_cast<T>(alignment - 1);
+  }
+```
+
+この関数は、与えられた整数を、指定されたアライメントに揃える関数です。例えばこんな使い方です。
+
+```cpp
+uint64_t x = 0xffffffffdeadbeef;
+assert(Ceil(x, 64) == 0xffffffffdeadbf00);
+```
+
+`Ceil` 関数の中で重要なのは `static_cast<T>(alignment - 1)` というキャストです。T が int かそれより小さい型のときはこのキャスト無しで `~(alignment - 1)` としても良いのですが、T が uint64_t など、大きな型のときは必要です。なぜなら、`alignment - 1` はそのままだと unsigned int なので、そのビット反転も unsigned int で計算されてしまい、上位ビットの情報が失われるからです。
+
+テンプレートを用いない代替案としては、引数および戻り値の型を、可能な限り大きな整数型とする方法があります。64 ビット整数が最大の場合は次のように書くわけです。
+
+```cpp
+uint64_t Ceil(uint64_t value, uint64_t alignment) {
+  中身は同じ
+}
+```
+
+関数の戻り値を変数に代入する際に、型推論を使おうと思うと困ったことになります。32 ビット整数をアライメントしたかっただけなのに、戻り値が 64 ビット整数になってしまった、なんてことになります。
+
+……実際のところ、アライメントはほとんどの場合に「アドレス」に対して必要になる処理だから、64 ビット整数にしか使わないのです。ということで、`Ceil` はテンプレートを使わずに定義しても、実は何も困らないんじゃないかと思います。（テンプレートという機能があると、それを使おうという頭になってしまい、本当にテンプレートで書くべきか深く考えなくなるので、怖いですね）
+
+
+次は [DescriptorDynamicCast](https://github.com/uchan-nos/mikanos/blob/d4048a3a0eda64c6c533bcdba0e2f494d17c3b06/kernel/usb/descriptor.hpp#L121-L127) という関数を見てみます。
+
+```cpp
+  template <class T>
+  T* DescriptorDynamicCast(uint8_t* desc_data) {
+    if (desc_data[1] == T::kType) {
+      return reinterpret_cast<T*>(desc_data);
+    }
+    return nullptr;
+  }
+```
+
+この関数は、いわゆるダウンキャストのための関数です。与えられたポインタが、キャスト先の型に変換できるかを調べ、変換できるなら変換し、できないなら nullptr を返します。
+
+
+
+
 最後に [usb/xhci/ring.hpp の Ring クラス](https://github.com/uchan-nos/mikanos/blob/d4048a3a0eda64c6c533bcdba0e2f494d17c3b06/kernel/usb/xhci/ring.hpp#L19-L64) を見てみます。このクラスはテンプレートを用いた Push メソッドを持っています。
 
 ```cpp

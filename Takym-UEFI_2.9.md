@@ -1,4 +1,4 @@
-[Takym](../Takym) > UEFI_2.9
+[Takym](Takym) > UEFI_2.9
 
 このページでは、[UEFI 2.9](https://uefi.org/sites/default/files/resources/UEFI_Spec_2_9_2021_03_18.pdf) の一部を翻訳しています。
 この翻訳は正しいとは限りません。

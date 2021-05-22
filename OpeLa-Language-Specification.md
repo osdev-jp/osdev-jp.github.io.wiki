@@ -170,6 +170,31 @@ var x2 [3]int = {1, 2}; --> {1, 2, 0} という初期値を持つ 3 要素の配
 p := &x1; --> p は x1 の先頭位置と要素数を持つ
 ```
 
+## 値付き列挙型
+
+```
+enum A {
+  kInt(int),
+  kStr(*byte),
+}
+```
+
+メモリ上は次のような C 言語の構造体で表されるような構造となる。
+
+```
+struct A {
+  enum {
+    kInt,
+    kStr,
+  } kind;
+
+  union {
+    int as_int;
+    uint8_t* as_str;
+  } value;
+};
+```
+
 ## 形式定義
 
 hsjoihs さんが EBNF で定義を書いてくださいました。

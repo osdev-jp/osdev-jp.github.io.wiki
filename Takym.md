@@ -59,6 +59,7 @@ Takym は「たかやま」と読みます。
 
 ## <a id="specs"></a>いずれ日本語に翻訳したい資料
 - [UEFI](https://uefi.org/specifications)
+    - [UEFI 2.8](Takym-UEFI_2.9)
 - [Intel SDM](https://software.intel.com/content/www/jp/ja/develop/articles/intel-sdm.html)
 
 ***

@@ -9,7 +9,7 @@ IDT の 21 に割り込みハンドラを登録し，割り込み許可（sti）
 ```
 // 構造体の定義
 // foo[n] は特別な構文で，接頭辞 foo が共通するメンバがグループ化される
-type idtEntry struct {
+type idtEntry packed_struct {
   Offset[0]        address16;
   SegmentSelector  uint16;
   IST              uint3;
@@ -24,7 +24,7 @@ type idtEntry struct {
 };
 
 // OpeLa の構造体にはパディング機能がないので明示的にパディングする
-type stackFrame struct {
+type stackFrame packed_struct {
   SS    uint16;
   _     uint48;
   SP    address;
@@ -40,10 +40,10 @@ var (
 )
 
 func notifyEndOfInterrupt() {
-  // 組み込みの Atomic 型を使ってレジスタアクセス
-  var eoi *Atomic<uint32> = 0xfee000b0 @ address;
-  eoi->Store(0);
-  // same as: 0xfee000b0@address@*Atomic<uint32>->Store(0)
+  // 組み込みのアトミック読み書き関数を使ってレジスタアクセス
+  var eoi *uint32 = 0xfee000b0 @ address;
+  AtomicStore(eoi, 0);
+  // same as: AtomicStore(0xfee000b0@address@*uint32, 0)
 }
 
 // interrupt service routine

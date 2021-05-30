@@ -253,5 +253,5 @@ EDK II に入っているソースコードは UEFI の実装の一つである�
 ***
 
 ### <a id="memo_0009"></a>Legacy BIOS に関する資料
-Legacy BIOS に関する資料を見つけた。
+Legacy BIOS に関する興味深い資料を見つけた。
 https://www.glamenv-septzen.net/view/614

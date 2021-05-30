@@ -175,7 +175,10 @@ p := &x1; --> p は x1 の先頭位置と要素数を持つ
 ```
 enum A {
   kInt(int),
-  kStr(*byte),
+  kString(*byte),
+  kStruct(packed_struct{
+    x:int, y:int
+  }),
 };
 ```
 
@@ -185,12 +188,12 @@ enum A {
 struct A {
   enum {
     kInt,
-    kStr,
+    kString,
   } kind;
 
   union {
     int as_int;
-    uint8_t* as_str;
+    uint8_t* as_string;
   } value;
 };
 ```

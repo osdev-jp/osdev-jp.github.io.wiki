@@ -173,11 +173,11 @@ p := &x1; --> p は x1 の先頭位置と要素数を持つ
 ## 値付き列挙型
 
 ```
-enum A {
-  kInt(int),
-  kString(*byte),
-  kStruct(packed_struct{
-    x:int, y:int
+enum Message {
+  kInterruptXHCI,         // 単純な列挙子
+  kWindowClose(int),      // 整数を値として持つ列挙子
+  kKeyPush(packed_struct{ // 構造体を値として持つ列挙子
+    keycode uint8; modifier uint8; press bool;
   }),
 };
 ```
@@ -185,15 +185,16 @@ enum A {
 メモリ上は次のような C 言語の構造体で表されるような構造となる。
 
 ```
-struct A {
+struct Message {
   enum {
-    kInt,
-    kString,
+    kInterruptXHCI,
+    kWindowClose,
+    kKeyPush,
   } kind;
 
   union {
-    int as_int;
-    uint8_t* as_string;
+    int window_close;
+    uint8_t* key_push;
   } value;
 };
 ```
@@ -201,8 +202,28 @@ struct A {
 初期化や読み書きは次のようになる。
 
 ```
-x := A::kInt(42); // 初期値付き変数定義
+x := Message::kWindowClose(42); // 初期値付き変数定義
+assert(x == kWindowClose);      // 列挙子との比較では列挙子のみ比較される
+assert(x != kWindowClose(1));   // 値付きの列挙子リテラルとの比較では値も比較される
+assert(x.kind == kWindowClose(1).kind); // 値を無視する場合は .kind を使う
+
+kWindowClose(win_id) := x; // 値を取り出す（x が kWindowClose でなければ UB）
+
+if kWindowClose(win_id) := x { // x が kWindowClose のときに真
+  Printk("window id = {}", win_id);
+}
+
+match x {
+  kInterruptXHCI => Printk("xHCI interrupt");
+  kKeyPush(arg) => Printk("keycode={}", arg.keycode);
+  _ => return -1; // Error
+}
 ```
+### 列挙子のスコープ
+
+列挙子のスコープは原則、列挙体に閉じる。つまり `Message::` というプレフィクスが必要。
+
+ただ、その列挙体型のインスタンスと列挙子の比較（`x == kWindowCLose`）では、インスタンスの型から列挙体を特定できるため、列挙子に `Message::` を付けなくて良い。
 
 ## 形式定義
 

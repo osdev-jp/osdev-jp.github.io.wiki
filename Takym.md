@@ -18,6 +18,7 @@ Takym は「たかやま」と読みます。
     - [プロテクトモード移行とパイプライン](#memo_0006)
     - [スタック領域の場所とページング](#memo_0007)
     - [UEFIアプリケーションの開発について](#memo_0008)
+    - [Legacy BIOS に関する資料](#memo_0009)
 <!-- #memo_xxxx は 16進数で記述する -->
 ***
 
@@ -250,3 +251,7 @@ UEFIアプリケーションの開発をする時には必ずしも EDK を使�
 [UEFIの仕様](https://uefi.org/specifications)に合わせてインターフェースを公開しているだけであって、仕様書を見ながら自ら定義する事もできる。
 EDK II に入っているソースコードは UEFI の実装の一つである。
 ***
+
+### <a id="memo_0009"></a>Legacy BIOS に関する資料
+Legacy BIOS に関する資料を見つけた。
+https://www.glamenv-septzen.net/view/614

@@ -36,7 +36,9 @@ EFI_STATUS
 * `SystemTable` - EFI システムテーブルへの参照です。
 
 **説明**
-(翻訳中...)
+この関数はEFIイメージの開始地点です。EFIイメージはEFIブートサービスの `EFI_BOOT_SERVICES.LoadImage()` によりシステムメモリに配置されます。EFIサービスはEFIブートサービスの `EFI_BOOT_SERVICES.StartImage()` により呼び出されます。
+
+最初の引数はイメージのイメージハンドルです。二番目の引数はシステムテーブルへの参照です。システムテーブルは標準入出力ハンドル、`EFI_BOOT_SERVICES`、及び `EFI_RUNTIME_SERVICES` への参照を含みます。(翻訳中...)
 
 **戻り値**
 * `EFI_SUCCESS` - ドライバは正常に初期化されました。

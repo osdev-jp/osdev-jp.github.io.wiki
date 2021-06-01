@@ -1,5 +1,53 @@
 [OpeLa メインページ](./uchan-OpeLa)
 
+Ver.1 と Ver.2 で、生成された機械語の性能を測定しました。測定対象の OpeLa プログラムは次の通り。
+ただし、計測当時、Ver.2 コンパイラはまだ関数定義に対応してなかったので、`func main()` を取り除いたプログラムをコンパイラへの入力とします。
+
+```
+func main() { s:=0; for i:=1;i<10000;i=i+1{ for j:=1;j<200000;j=j+1{ s=s+i*j; } } s; }
+```
+
+出力されたアセンブリ言語プログラムは Gist に載せました。[Ver.1 の出力](https://gist.github.com/uchan-nos/9ab878c1a16b8693d88f4db07eb1f096#file-v1-nested-for_bench-s) [Ver.2 の出力](https://gist.github.com/uchan-nos/9ab878c1a16b8693d88f4db07eb1f096#file-v2-nested-for_bench-s)
+
+Ver.2 はデバッグ情報を大量に出力しているため、ファイルの行数は多いです。コメントと、main の前にあるディレクティブを除いた行数は、Ver.1 が 123 行、Ver.2 が 54 行でした。
+
+実行結果
+
+```
+uchan@uchan-lifebook:~/workspace/github.com/uchan-nos/opela/compiler/bench$ time ./v1-nested-for_bench 
+
+real	0m14.590s
+user	0m14.567s
+sys	0m0.000s
+uchan@uchan-lifebook:~/workspace/github.com/uchan-nos/opela/compiler/bench$ time ./v1-nested-for_bench 
+
+real	0m14.569s
+user	0m14.560s
+sys	0m0.001s
+uchan@uchan-lifebook:~/workspace/github.com/uchan-nos/opela/compiler/bench$ time ./v1-nested-for_bench 
+
+real	0m14.680s
+user	0m14.643s
+sys	0m0.009s
+uchan@uchan-lifebook:~/workspace/github.com/uchan-nos/opela/compiler/bench$ time ./v2-nested-for_bench 
+
+real	0m4.947s
+user	0m4.935s
+sys	0m0.004s
+uchan@uchan-lifebook:~/workspace/github.com/uchan-nos/opela/compiler/bench$ time ./v2-nested-for_bench 
+
+real	0m4.901s
+user	0m4.892s
+sys	0m0.005s
+uchan@uchan-lifebook:~/workspace/github.com/uchan-nos/opela/compiler/bench$ time ./v2-nested-for_bench 
+
+real	0m4.962s
+user	0m4.957s
+sys	0m0.001s
+```
+
+## Ver.1 の速度測定
+
 フィボナッチ数列の計算にかかる時間を，OpeLa，C，Python で比較してみました。
 使用した OpeLa コンパイラのバージョンは [94d09ecd4221162689d67fd8986b00cde16b829b](https://github.com/uchan-nos/opela/commit/94d09ecd4221162689d67fd8986b00cde16b829b)
 

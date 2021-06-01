@@ -20,12 +20,14 @@ Takym は「たかやま」と読みます。
     - [UEFIアプリケーションの開発について](#memo_0008)
     - [Legacy BIOS に関する資料](#memo_0009)
 <!-- #memo_xxxx は 16進数で記述する -->
+
 ***
 
 ## <a id="links"></a>リンク
 - [FC2 ブログ](http://takymsystems.blog.fc2.com)
 - [@takym_ on Twitter](https://twitter.com/takym_)
 - [@Takym on GitHub](https://github.com/Takym)
+
 ***
 
 ## <a id="projects"></a>OSに関係のあるプロジェクト
@@ -56,6 +58,7 @@ Takym は「たかやま」と読みます。
 	* [web archive](http://web.archive.org/web/20170616232240/http://haribote.org/)
 * その他日本産Linux等：[Wikipedia 日本のLinux開発](https://ja.wikipedia.org/wiki/日本のLinux開発)
 	* [web archive](https://web.archive.org/web/20201121051246/https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AELinux%E9%96%8B%E7%99%BA)
+
 ***
 
 ## <a id="specs"></a>いずれ日本語に翻訳したい資料
@@ -85,6 +88,7 @@ Windows 10 (1709 ビルド 16299.1087) での EDK II (vUDK2018) の自分の環�
 7. `%WORKSPACE%\Conf\tools_def.txt` から `/WX` を全て削除。
 8. `%WORKSPACE%\Conf\target.txt` の `TOOL_CHAIN_TAG` を `VS2017` に変更する。
 9. `build` してテストする。
+
 ***
 
 <!--
@@ -112,6 +116,7 @@ Windows10上ではEDK2vUDK2018を以下の様にインストールします。
 - [GNU GLOBAL](https://www.tamacom.com/global-j.html)：GNU製のコードリーディングを手伝ってくれるツール。タグ付けしてくれるのが特徴。
 - [カーネルソースツアー](https://www.tamacom.com/tour-j.html)
 - [Vimでコードリーディング](https://garasubo.github.io/hexo/2014/04/19/code-reading.html)
+
 ***
 
 ### <a id="memo_0001"></a>GDTのGビット
@@ -128,6 +133,7 @@ if (limit > 0xFFFFF) {
 }
 (中略)
 ```
+
 ***
 
 ### <a id="memo_0002"></a>VGAのカラーパレット
@@ -149,6 +155,7 @@ for (i = 0; i < 256; ++i) {
 ```
 - カラーパレットの書き込み中は割り込みを禁止した方が良い。
 - io_out8関数は8ビットのOUT命令呼び出しを表す。
+
 ***
 
 ### <a id="memo_0003"></a>Rust
@@ -165,6 +172,7 @@ fn main() {
     println!("Hello, World!!");
 }
 ```
+
 ***
 
 ### <a id="memo_0004"></a>HLT命令と特権
@@ -176,6 +184,7 @@ fn main() {
 - 時間の同期を行うSleep関数は実際にはスレッドは呼ばれていない。
 - しかし、それでもHLT命令のリング3で動かせない制限は腑に落ちない。
 - この他のセキュリティ上の理由があるのだろうか？
+
 ***
 
 ### <a id="memo_0005"></a>UEFIの注意点
@@ -183,6 +192,7 @@ fn main() {
     - UEFIが裏で何をしているか分からない為(ハードウェアに依り実装が異なる)、OSの実行の妨げになる可能性がある。
 - ブートローダーとカーネルは分ける必要は無く、UEFIアプリとしてOSを開発しても良い。
 - ただし、この場合でもUEFIは停止しなければならない。
+
 ***
 
 ### <a id="memo_0006"></a>プロテクトモード移行とパイプライン
@@ -227,6 +237,7 @@ GDTR0:
     - もしかしたら、正常に動作している様に見えて、実は不具合が発生しているかもしれない。
 - Intelのマニュアル(SDMのVol.3の9.1.1)にはモードの移行後は `far JMP` を呼ぶ事が推奨されている。
 - 内部動作については特に記載されていなかった。
+
 ***
 
 ### <a id="memo_0007"></a>スタック領域の場所とページング
@@ -242,6 +253,7 @@ GDTR0:
 			* 更に、アプリとライブラリはスタックを共有する。
 			* ライブラリに依ってはセキュリティ上問題になるかもしれないが、責任はOS開発者ではなく、アプリ・ライブラリ開発者になる。
 			* セキュリティ確認機構を作れば問題ない。
+
 ***
 
 ### <a id="memo_0008"></a>UEFIアプリケーションの開発について
@@ -250,8 +262,11 @@ UEFIアプリケーションの開発をする時には必ずしも EDK を使�
 例えば [EDK II](https://github.com/tianocore/edk2) に付属している `Uefi.h` は
 [UEFIの仕様](https://uefi.org/specifications)に合わせてインターフェースを公開しているだけであって、仕様書を見ながら自ら定義する事もできる。
 EDK II に入っているソースコードは UEFI の実装の一つである。
+
 ***
 
 ### <a id="memo_0009"></a>Legacy BIOS に関する資料
 Legacy BIOS に関する興味深い資料を見つけた。
-https://www.glamenv-septzen.net/view/614
+<https://www.glamenv-septzen.net/view/614>
+
+***

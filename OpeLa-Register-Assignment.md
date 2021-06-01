@@ -160,13 +160,13 @@ OpeLa 言語は SystemV AMD64 ABI にしたがった機械語を出力します�
 レジスタが不足した場合、レジスタスピル（register spill）という、レジスタの値をメモリに退避させる処理が必要になります。
 とりあえずは単一式のみでレジスタ割り当てを行うことで、最適化を妥協します。
 
-## Register allocation vs assignment
+## レジスタ割付けとレジスタ割当て
 
-"Register allocation" と "Register assignment" は似ていますが、コンパイラの分野では明確に使い分けられているようです。
+レジスタ割付け（Register allocation）とレジスタ割当て（Register assignment）は似ていますが、コンパイラの分野では明確に使い分けられているようです。
 
-- Register allocation: どの変数をレジスタに置くかを決める処理のこと。具体的なレジスタ名までは決めない。
-- Register assignment: レジスタに置くと決めたそれぞれの値をどのレジスタに置くかを決める処理のこと。
+- レジスタ割付け: どの変数をレジスタに置くかを決める処理のこと。具体的なレジスタ名までは決めない。
+- レジスタ割当て: レジスタに置くと決めたそれぞれの値をどのレジスタに置くかを決める処理のこと。
 
 - 参考
-    - Compilers - Principles, Techniques, & Tools Second Edition "8.8 Register Allocation and Assignment"
+    - コンパイラ ―原理・技法・ツール― 第2版 「レジスタの割付けと割当て」
     - "11.6.1 Register Allocation vs. Assignment" https://web.cs.wpi.edu/~cs544/PLT11.6.1.html

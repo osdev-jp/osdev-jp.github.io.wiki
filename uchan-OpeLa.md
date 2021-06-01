@@ -118,6 +118,7 @@ OpeLa プロジェクトでは OS や言語処理系を一緒に作ってくれ�
 - OpeLa コンパイラの内部設計など（随時更新） [OpeLa 内部設計](./OpeLa-Internal-Design)
 - 開発途中の状態をここで公開しています https://github.com/uchan-nos/opela
 
+以下、時々進捗を記事にします
 - 2020/09/04 時点でのコンパイラを用いて性能計測をやってみました。[OpeLa コンパイラの性能計測](./OpeLa-Compiler-Speed)
 - 2020/09/30 時点でのコンパイラを用いて[RPN（逆ポーランド記法電卓）を実装してみました。](./OpeLa-RPN)
 - 2020/12/25 OpeLa コンパイラを AArch64 に対応させ、M1 Mac で動作するようになりました。 `./opelac -target-arch aarch64` とすれば M1 Mac 用のアセンブラを出力できます。 [マルチアーキテクチャ対応の詳細](./OpeLa-Compiler-MultiArch)

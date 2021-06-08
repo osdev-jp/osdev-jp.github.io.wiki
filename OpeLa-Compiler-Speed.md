@@ -58,6 +58,7 @@ func fib(n int) int {
 | GCC -O3  |         | 8192            | 0.372   |
 | Python3  |         |                 | 29.716（1 回だけ測定） |
 
+使用したコミット fa1d12f8318c77ff53a01b7a2556c62d23cef093
 
 ## Ver.1 の性能測定
 

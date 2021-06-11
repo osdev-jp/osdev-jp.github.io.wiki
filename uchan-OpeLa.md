@@ -91,7 +91,7 @@ CPU アーキテクチャ、ソースコードの文字体系なども独自仕�
 
 ## 協力者募集
 
-OpeLa の開発に関する議論を osdev-jp Slack の #opela チャンネルでやっています。
+OpeLa の開発に関する議論を osdev-jp Slack の [#opela チャンネル](https://osdev-jp.slack.com/archives/C019W0Z5YLX)でやっています。
 興味のある方は気軽に覗いてみてください。
 
 OpeLa プロジェクトでは OS や言語処理系を一緒に作ってくれる仲間を募集しています。協力して設計や実装をしていきませんか？

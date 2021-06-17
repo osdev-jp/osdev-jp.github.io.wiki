@@ -124,3 +124,4 @@ OpeLa プロジェクトでは OS や言語処理系を一緒に作ってくれ�
 - 2020/12/25 OpeLa コンパイラを AArch64 に対応させ、M1 Mac で動作するようになりました。 `./opelac -target-arch aarch64` とすれば M1 Mac 用のアセンブラを出力できます。 [マルチアーキテクチャ対応の詳細](./OpeLa-Compiler-MultiArch)
 - 2021/05/20 これまでの実装の知見を生かし、新規に実装を開始しました。Ver.2 です。
 - 2021/06/01 Ver.2 に for 文が実装できたので、[Ver.1 と Ver.2 の性能比較](./OpeLa-Compiler-Speed) をしてみました。
+- 2021/06/18 Ver.2 が Ver.1 と同等の表現力を持つまでになり、Ver.1 のサンプル rpn、list、sdl が Ver.2 で動作しました。

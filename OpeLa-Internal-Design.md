@@ -39,13 +39,18 @@ OpeLa コンパイラ V2 を実装するのに利用する C++ の機能を考�
 ## Ver.2 の言語仕様
 
 MikanOS の実装で使っている C++ の機能の洗い出し結果を踏まえ、Ver.2 の言語仕様をまとめます。
-言語仕様は内部設計ではないので [[OpeLa-Language-Specification]] で扱います。
+言語仕様は内部設計ではないので [OpeLa 言語仕様](OpeLa-Language-Specification) で扱います。
 
 ## レジスタ割り当て
 
 Ver.2 はレジスタマシンとして構成するため、どの値をどのレジスタに割り当てるかを決める「レジスタ割り当て」が重要です。
 ナイーブなアルゴリズムではすぐにレジスタが足りなくなる可能性があります。
-[[OpeLa Register Assignment]] で設計します。
+[OpeLa Register Assignment](./OpeLa-Register-Assignment) で設計します。
+
+## 整数のキャスト方法
+
+整数のキャストとは `uint8` や `int64` などの整数型の間の型変換のことです。
+[OpeLa Type Cast](./OpeLa-Type-Cast) で説明します。
 
 ## Ver.1 の設計
 

@@ -1,4 +1,4 @@
-[[OpeLa コンパイラの内部設計|OpeLa-Internal-Design]]
+[OpeLa コンパイラの内部設計](OpeLa-Internal-Design)
 
 OpeLa コンパイラのレジスタ割り当てアルゴリズムの説明です。
 

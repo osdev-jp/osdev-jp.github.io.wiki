@@ -1,10 +1,12 @@
 [Takym](Takym) > QA
 
 # 質疑応答
-このページでは Slack の[初心者質問相談](https://osdev-jp.slack.com/messages/CGEGWHRGQ/)チャンネルで行われた質問とその回答を要約しています。
+このページでは低レイヤに関する質問とその回答をまとめています。
+下記に該当する質問が無い場合は Slack の [#初心者質問相談](https://osdev-jp.slack.com/messages/CGEGWHRGQ/) チャンネルに訪れてみてください。
 
 ## 目次
 * [機械語](#machine_language)
+* [メモリ](#memory)
 * [BIOS/UEFI](#bios_uefi)
 * [文字コード](#encoding)
 * [その他](#misc)
@@ -28,13 +30,71 @@
 
 --------
 
+### **質問**: GCC のインラインアセンブラの `"a"(arg0)` や `"Nd"(arg1)` は何を意味しますか？
+<details>
+<summary><strong>回答</strong>: オペランド制約を意味します。</summary>
+
+* `a` は **EAX** レジスタを表します。
+* `d` は **EDX** レジスタを表します。
+* `N` は8ビット即値の命令エンコーディングを優先する事を表します。
+	* `IN` 命令と `OUT` 命令で使用されます。
+* `Nd` は `N` と `d` の両方を指定しています。
+
+#### 参考
+* <https://gcc.gnu.org/onlinedocs/gcc/Constraints.html>
+* <https://gcc.gnu.org/onlinedocs/gcc/Machine-Constraints.html>
+* <https://wocota.hatenadiary.org/entry/20090628/1246188338>
+* <https://msyksphinz.hatenablog.com/entry/2016/03/28/020000>
+* <https://wiki.onakasuita.org/pukiwiki/?%E3%82%AA%E3%83%9A%E3%83%A9%E3%83%B3%E3%83%89%E5%88%B6%E7%B4%84>
+* <https://github.com/torvalds/linux/blob/3dbdb38e286903ec220aaf1fb29a8d94297da246/arch/x86/include/asm/io.h#L275-L287>
+
+#### 補足
+これは GCC における仕様です。
+[Microsoft Visual C] の[インラインアセンブラの仕様](https://docs.microsoft.com/ja-jp/cpp/assembler/inline/inline-assembler?view=msvc-160)とは異なります。
+
+</details>
+
+--------
+
+## <a id="memory" href="#memory">メモリ</a>
+
+### **質問**: C言語で構造体のアライメントを無効化する方法を教えてください。
+<details>
+<summary><strong>回答</strong>: 属性 <code>__attribute__((packed))</code> を構造体に付与します。</summary>
+
+* 下記の様に属性を指定します。
+	```c
+	typedef struct _STRUCT_A_ {
+		unsigned int   id;
+		unsigned char *name;
+	} __attribute__((packed)) StructA;
+	```
+* [Microsoft Visual C] では下記の様に [`#pragma pack`] を使って記述できます。
+	```c
+	#pragma pack(1)
+
+	typedef struct _STRUCT_A_ {
+		unsigned int   id;
+		unsigned char *name;
+	} StructA;
+
+	#pragma pack()
+	```
+
+#### 補足
+[データ構造アライメント]はメモリ上のデータを効率的に配置する為に利用されています。
+
+</details>
+
+--------
+
 ## <a id="bios_uefi" href="#bios_uefi">BIOS/UEFI</a>
 
 ### **質問**: リアルモードで BIOS (`INT 0x10` 命令) を使わずに描画処理を行う方法はありますか？
 <details>
 <summary><strong>回答</strong>: ありますが、難易度は高いです。</summary>
 
-BIOS (`INT 0x10` 命令) を使わずに描画処理を行うには下記の方法が考えられます：
+BIOS (`INT 0x10` 命令) を使わずに描画処理を行うには下記の方法が考えられます。
 * グラフィックコントローラ、ビデオチップ、GPU等の仕様書を入手する。
 	* 仕様書は有料である場合や公開されていない場合もあります。
 * [X Window System] 等既存のオープンソースシステムを利用または解析する。
@@ -82,13 +142,16 @@ C言語の型 `wchar_t` はワイド文字型であり、どの文字コード�
 
 --------
 
-<!-- リンク -->
-[巡回冗長検査]:    https://ja.wikipedia.org/wiki/%E5%B7%A1%E5%9B%9E%E5%86%97%E9%95%B7%E6%A4%9C%E6%9F%BB
-[X Window System]: https://ja.wikipedia.org/wiki/X_Window_System
-[Unicode]:         https://ja.wikipedia.org/wiki/Unicode
-[UTF-8]:           https://ja.wikipedia.org/wiki/UTF-8
-[UTF-16]:          https://ja.wikipedia.org/wiki/UTF-16
-[UTF-32]:          https://ja.wikipedia.org/wiki/UTF-32
+<!-- リンク (名前の昇順) -->
+[`#pragma pack`]:         https://docs.microsoft.com/ja-jp/cpp/preprocessor/pack?view=msvc-160
+[Microsoft Visual C]:     https://docs.microsoft.com/ja-jp/cpp/?view=msvc-160
+[Unicode]:                https://ja.wikipedia.org/wiki/Unicode
+[UTF-8]:                  https://ja.wikipedia.org/wiki/UTF-8
+[UTF-16]:                 https://ja.wikipedia.org/wiki/UTF-16
+[UTF-32]:                 https://ja.wikipedia.org/wiki/UTF-32
+[X Window System]:        https://ja.wikipedia.org/wiki/X_Window_System
+[巡回冗長検査]:           https://ja.wikipedia.org/wiki/%E5%B7%A1%E5%9B%9E%E5%86%97%E9%95%B7%E6%A4%9C%E6%9F%BB
+[データ構造アライメント]: https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E6%A7%8B%E9%80%A0%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%A1%E3%83%B3%E3%83%88
 
 <!-- テンプレート
 

@@ -32,9 +32,10 @@ Takym は「たかやま」と読みます。
 
 ## <a id="projects"></a>OSに関係のあるプロジェクト
 
-|名前|プロジェクト ページ|説明|備考/状態|
+|名前|リポジトリ|説明|備考/状態|
 |:--|:--|:--|:--|
-|OSDeveloper|[GitHub](https://github.com/Takym/OSDeveloper)|OSの開発ができるIDEになる予定でした。OSを自作したら別の形を模索して再開するかもしれません。|開発中断|
+|Exyzer|<https://github.com/YigtyORG/Exyzer>|CPU の動きを理解する為のウェブアプリです。|開発継続中|
+|OSDeveloper|<https://github.com/Takym/OSDeveloper>|OSの開発ができるIDEになる予定でした。OSを自作したら別の形を模索して再開するかもしれません。|開発中断|
 
 ***
 

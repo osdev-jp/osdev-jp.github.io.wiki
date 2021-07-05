@@ -8,9 +8,9 @@ IDT の 21 に割り込みハンドラを登録し，割り込み許可（sti）
 
 ```
 // 構造体の定義
-// foo[n] は特別な構文で，接頭辞 foo が共通するメンバがグループ化される
+// foo (msb:lsb) は特別な構文で，接頭辞 foo が共通するメンバがグループ化される
 type idtEntry packed_struct {
-  Offset[0]        address16;
+  Offset(15:0)     address16;
   SegmentSelector  uint16;
   IST              uint3;
   _                uint5;
@@ -18,8 +18,8 @@ type idtEntry packed_struct {
   _                uint1;
   DPL              uint2;
   P                uint1;
-  Offset[1]        address16;
-  Offset[2]        address32;
+  Offset(31:16)    address16;
+  Offset(63:32)    address32;
   _                uint32;
 };
 
@@ -36,7 +36,7 @@ type stackFrame packed_struct {
 
 // グローバル変数
 var (
-  idt idtEntry[256];
+  idt [256]idtEntry;
 )
 
 func notifyEndOfInterrupt() {
@@ -121,7 +121,7 @@ type PageEntry struct {
   PAT  uint1;
   G    uint1;
   _    uint3;
-  Addr address64[63:12];
+  Addr(63:12) address64;
 }
 
 func f() {

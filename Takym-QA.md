@@ -7,6 +7,7 @@
 ## 目次
 * [機械語](#machine_language)
 * [メモリ](#memory)
+* [割り込み処理](#interruption)
 * [BIOS/UEFI](#bios_uefi)
 * [文字コード](#encoding)
 * [その他](#misc)
@@ -88,6 +89,28 @@
 
 --------
 
+## <a id="interruption" href="#interruption">割り込み処理</a>
+
+### **質問**: `INT 0xXX` 命令で呼び出されるコードを読む方法を教えてください。
+<details>
+<summary><strong>回答</strong>: 環境に依存しますが、デバッガで覗く事ができます。</summary>
+
+`INT 0xXX` 命令にブレークポイントを貼り、デバッガを使ってコードを覗く事ができます。
+実機でデバッグを行う場合は専用の機器が必要になります。
+仮想環境でデバッグを行う場合は [QEMU] に [GDB] を接続すれば良いでしょう。
+もしくはオープンソースの実装を読む事もできます。
+
+#### Legacy BIOS のコードを読む場合
+* [Compatibility Support Module](https://github.com/tianocore/edk2/tree/master/OvmfPkg/Csm)
+* [SeaBIOS](https://review.coreboot.org/plugins/gitiles/seabios/)
+
+#### OS のコードを読む場合
+* [Linux](https://github.com/torvalds/linux)
+
+</details>
+
+--------
+
 ## <a id="bios_uefi" href="#bios_uefi">BIOS/UEFI</a>
 
 ### **質問**: リアルモードで BIOS (`INT 0x10` 命令) を使わずに描画処理を行う方法はありますか？
@@ -144,12 +167,14 @@ C言語の型 `wchar_t` はワイド文字型であり、どの文字コード�
 
 <!-- リンク (名前の昇順) -->
 [`#pragma pack`]:         https://docs.microsoft.com/ja-jp/cpp/preprocessor/pack?view=msvc-160
+[GDB]:                    https://www.gnu.org/software/gdb/
 [Microsoft Visual C]:     https://docs.microsoft.com/ja-jp/cpp/?view=msvc-160
+[QEMU]:                   https://www.qemu.org/
 [Unicode]:                https://ja.wikipedia.org/wiki/Unicode
 [UTF-8]:                  https://ja.wikipedia.org/wiki/UTF-8
 [UTF-16]:                 https://ja.wikipedia.org/wiki/UTF-16
 [UTF-32]:                 https://ja.wikipedia.org/wiki/UTF-32
-[X Window System]:        https://ja.wikipedia.org/wiki/X_Window_System
+[X Window System]:        https://www.x.org/wiki/
 [巡回冗長検査]:           https://ja.wikipedia.org/wiki/%E5%B7%A1%E5%9B%9E%E5%86%97%E9%95%B7%E6%A4%9C%E6%9F%BB
 [データ構造アライメント]: https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E6%A7%8B%E9%80%A0%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%A1%E3%83%B3%E3%83%88
 

@@ -311,3 +311,4 @@ https://gist.github.com/sozysozbot/b973b6f592eb3e990f904f56584a43a7
 
 - パターンマッチを実装するにはコンストラクタと型を結び付けておく必要がある https://twitter.com/takoeight0821/status/1303531973722304513
 - Go の文字列は読み取り専用のスライス https://blog.golang.org/strings
+- 「コンパイラ側でMMIOとin/outを隠蔽できると移植性が高い言語になりそう」 https://twitter.com/retrage/status/1413773900920418304

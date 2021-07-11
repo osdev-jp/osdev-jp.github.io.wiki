@@ -5,14 +5,14 @@
 下記に該当する質問が無い場合は Slack の [#初心者質問相談](https://osdev-jp.slack.com/messages/CGEGWHRGQ/) チャンネルに訪れてみてください。
 
 ## 目次
-* [機械語](#machine_language)
+* [機械語/CPU](#machine_language)
 * [メモリ](#memory)
 * [割り込み処理](#interruption)
 * [BIOS/UEFI](#bios_uefi)
 * [文字コード](#encoding)
 * [その他](#misc)
 
-## <a id="machine_language" href="#machine_language">機械語</a>
+## <a id="machine_language" href="#machine_language">機械語/CPU</a>
 
 ### **質問**: 機械語命令に数字が使われる事はありますか？
 <details>
@@ -52,6 +52,34 @@
 #### 補足
 これは GCC における仕様です。
 [Microsoft Visual C] の[インラインアセンブラの仕様](https://docs.microsoft.com/ja-jp/cpp/assembler/inline/inline-assembler?view=msvc-160)とは異なります。
+
+</details>
+
+--------
+
+### **質問**: CPU動作モードはどの様にして決定・判定しますか？
+<details>
+<summary><strong>回答</strong>: 区画記述子（セグメント・ディスクリプタ、Segment Descriptor）の属性から決定・判定します。</summary>
+
+x86 での区画記述子は下記の書式になります。
+
+|31...24   |23 |22 |21 |20 |19...16         |15 |14...13|12 |11...8|7...0     |
+|:--------:|:-:|:-:|:-:|:-:|:--------------:|:-:|:-----:|:-:|:----:|:--------:|
+|Base 31:24| G |D/B|L  |AVL|Seg. Limit 19:16|P  |DPL    |S  |Type  |Base 23:16|
+
+|31...16           |15...0             |
+|:----------------:|:-----------------:|
+|Base Address 15:00|Segment Limit 15:00|
+
+* **`G`** (Granularity) - 粒度。`0` の場合は 1 B 単位で設定し、`1` の場合は 4 KB 単位で設定する。
+* **`D/B`** (Default operation size) - 既定の制御ビット数。`0` の場合は16ビット、`1` の場合は32ビット。
+* **`L`** (64-bit code segment) - `1` の場合は64ビット。(IA-32e のみ)
+* **`AVL`** (Available for use by system software)
+* **`P`** (Segment present) - セグメントが存在する場合は `1`、存在しない場合は `0`。
+* **`DPL`** (Descriptor privilege level) - 特権レベルを0～3で指定する。
+* **`S`** (Descriptor type) - `0` の場合はシステム、`1` の場合はコードまたはデータ。
+
+<cite>出典：<https://software.intel.com/content/www/us/en/develop/articles/intel-sdm.html>、ページ：`Vol. 3A 3-9` 下部から `Vol. 3A 3-12` 上部、参照日：2021/07/11</cite>
 
 </details>
 

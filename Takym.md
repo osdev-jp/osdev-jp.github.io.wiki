@@ -9,6 +9,7 @@ Takym は「たかやま」と読みます。
 - [OSに関係のあるプロジェクト](#projects)
 - [日本の低レイヤコミュニティ・OS開発プロジェクト](#communities)
 - [いずれ日本語に翻訳したい資料](#specs)
+- [質疑応答](#QA)
 - [自分用のメモ](#memo)
     - [EDK II (vUDK2018) on Windows 10](#udk18_on_win10)
     - [巨大なコードの読み方](#memo_0000)
@@ -68,6 +69,12 @@ Takym は「たかやま」と読みます。
 - [UEFI](https://uefi.org/specifications)
     - [UEFI 2.9](Takym-UEFI_2.9)
 - [Intel SDM](https://software.intel.com/content/www/jp/ja/develop/articles/intel-sdm.html)
+
+***
+
+## <a id="QA"></a>質疑応答
+* [最新](../Takym-QA)
+* [最古](../Takym-QA/a230a5df406bc2644ac582dff8eb2945994fa245)
 
 ***
 

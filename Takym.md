@@ -73,8 +73,8 @@ Takym は「たかやま」と読みます。
 ***
 
 ## <a id="QA"></a>質疑応答
-* [最新](../Takym-QA)
-* [最古](../Takym-QA/a230a5df406bc2644ac582dff8eb2945994fa245)
+* [最新](./Takym-QA)
+* [最古](./Takym-QA/a230a5df406bc2644ac582dff8eb2945994fa245)
 
 ***
 

@@ -51,7 +51,7 @@
 
 #### 補足
 これは GCC における仕様です。
-[Microsoft Visual C] の[インラインアセンブラの仕様](https://docs.microsoft.com/ja-jp/cpp/assembler/inline/inline-assembler?view=msvc-160)とは異なります。
+[Microsoft Visual C] の[インラインアセンブラの仕様](https://docs.microsoft.com/cpp/assembler/inline/inline-assembler?view=msvc-160)とは異なります。
 
 </details>
 
@@ -194,9 +194,9 @@ C言語の型 `wchar_t` はワイド文字型であり、どの文字コード�
 --------
 
 <!-- リンク (名前の昇順) -->
-[`#pragma pack`]:         https://docs.microsoft.com/ja-jp/cpp/preprocessor/pack?view=msvc-160
+[`#pragma pack`]:         https://docs.microsoft.com/cpp/preprocessor/pack?view=msvc-160
 [GDB]:                    https://www.gnu.org/software/gdb/
-[Microsoft Visual C]:     https://docs.microsoft.com/ja-jp/cpp/?view=msvc-160
+[Microsoft Visual C]:     https://docs.microsoft.com/cpp/?view=msvc-160
 [QEMU]:                   https://www.qemu.org/
 [Unicode]:                https://ja.wikipedia.org/wiki/Unicode
 [UTF-8]:                  https://ja.wikipedia.org/wiki/UTF-8

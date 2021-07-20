@@ -15,7 +15,7 @@ AST ノードを表す `Node` や型を表す `Type` などについて知りた
     
     extern "C" printf func(*byte, ...) int;
 
-これをコンパイルする歳、OpeLa コンパイラが内部で構築したデータ構造を可視化した図を次に示します。
+これをコンパイルする際、OpeLa コンパイラが内部で構築するデータ構造を可視化した図を次に示します。
 
 ![hello.oplの抽象構文木](images/opela_ast_diagram_hello.png)
 

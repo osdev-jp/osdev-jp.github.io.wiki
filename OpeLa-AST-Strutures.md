@@ -155,3 +155,84 @@ type が指す楕円は [`struct Type`](https://github.com/uchan-nos/opela/blob/
 仮引数 a、b が next により接続されていることが分かります。
 この仮引数リスト自体は、kDefFunc の rhs から接続されています。
 ちなみに、kDefFunc の lhs は関数本体の複文 kBlock、cond は関数の戻り値型 kType を指します。
+
+## 型のデータ構造
+
+抽象構文木のデータ構造と並んで重要なのは型の構造でしょう。OpeLa コンパイラでは、型は [`struct Type`](https://github.com/uchan-nos/opela/blob/02784d52d2f694252b5f311b57f340bea73f5b8c/compiler/v2/typespec.hpp#L11) で表します。構造体の定義は次の通りです。
+
+    struct Type {
+      enum Kind {
+        《中略》
+      } kind;
+    
+      Type* base;
+      Type* next;
+    
+      std::variant<long, Token*> value;
+    };
+
+型の種類（kind）に応じて、base や next、value の意味が変わります。
+
+| kind の値   | 型種別                   | base           | next             | value    |
+| ----------- | ------------------------ | -------------- | ---------------- | -------- |
+| kUndefined  | 型という概念がない場合   |                |                  |          |
+| kUnresolved | ある時点で未解決の型     |                |                  | 型名     |
+| kInt        | 符号付き整数型           |                |                  | ビット幅 |
+| kUInt       | 符号無し整数型           |                |                  | ビット幅 |
+| kPointer    | ポインタ型               | 指す先の型     |                  |          |
+| kFunc       | 関数型                   | 戻り値の型     | 引数リスト       |          |
+| kParam      | 仮引数など               | 引数の型       | 次の kParam      | 引数名   |
+| kVParam     | 可変長仮引数             |                |                  |          |
+| kVoid       | void型                   |                |                  |          |
+| kUser       | ユーザ定義型             | ベース型       |                  | 型名     |
+| kBool       | 真理値型                 |                |                  |          |
+| kArray      | 配列型                   | 要素の型       |                  | 要素数   |
+| kInitList   |                          |                |                  |          |
+| kStruct     | 構造体型                 |                | フィールドリスト |          |
+| kGParam     | 型変数                   |                |                  | 型変数名 |
+| kGeneric    | ジェネリック型           | ベース型       |                  |          |
+| kConcrete   | 具体型                   | 型パラメタ     | 型パラメタリスト |          |
+
+### kParam の用途
+
+kParam は次に示す用途に使われます。
+
+- 関数の仮引数
+    - 仮引数を左から順に接続した線形リスト。kFunc の next から指される。
+    - base: 仮引数の型
+    - next: 次の仮引数（kParam）
+    - value: 仮引数の名前
+- 構造体のフィールド
+    - フィールドを上から順に接続した線形リスト。kStruct の next から指される。
+    - base: フィールドの型
+    - next: 次のフィールド（kParam）
+    - value: フィールドの名前
+- 初期化リストのフィールド
+    - 初期化リスト（`{x,y,…}`）の要素を接続した線形リスト。kInitList の next から指される。
+    - base: 要素の型
+    - next: 次の要素
+    - value: null
+- ジェネリクスの型パラメタ
+    - ジェネリックな関数や構造体を具体化する際に使う型パラメタのリスト。kConcrete の next から指される。
+    - base: 型パラメタ
+    - next: 次の型パラメタ（kParam）
+    - value: null
+
+## 再帰的データ型
+
+自分自身へのポインタを持つような型を再帰的データ型と呼びます。木構造を作る際などによく使います。OpeLa 言語はもちろん再帰的データ型をサポートしています。
+
+次の再帰的データ型により生成される型を
+
+    type Node struct {
+        v int;
+        next *Node;
+    };
+
+下図に示します。
+
+![再帰的データ型を表すデータ構造](images/opela_recursive_struct.png)
+
+kPointer の base が自分自身（kUser）を指しているのが再帰的データ型である証拠です。
+
+再帰的データ型を取り扱う際は無限ループしないように注意が必要です。通常、型を処理するプログラムは、再帰的に base と next をたどるように実装します。再帰的データ型に対処するために、「過去にたどったことがある型」を記憶するなど、無限ループを防ぐ工夫が必要です。

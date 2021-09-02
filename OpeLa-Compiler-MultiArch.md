@@ -27,7 +27,8 @@ AArch64 が使えるコンピュータは他にも Raspberry Pi 等がありま�
 
 - [Introduction - OS X Assembler Reference](https://developer.apple.com/library/archive/documentation/DeveloperTools/Reference/Assembler/000-Introduction/introduction.html#//apple_ref/doc/uid/TP30000851-CH211-SW1): Mac OS X のアセンブラリファレンス。Mach-O バイナリを作るときの参考になる。
     - [Assembler Directives](https://developer.apple.com/library/archive/documentation/DeveloperTools/Reference/Assembler/040-Assembler_Directives/asm_directives.html#//apple_ref/doc/uid/TP30000823-SW1): Mach-O のセクションの説明。`__TEXT,__text,regular,pure_instructions` の意味などが載っている。
-- [Writing ARM64 Code for Apple Platforms](https://developer.apple.com/documentation/xcode/writing-arm64-code-for-apple-platforms): Mac の ARM64 ABI
+- [ARM64 ABI 規則の概要](https://docs.microsoft.com/ja-jp/cpp/build/arm64-windows-abi-conventions?view=msvc-160): 一般的な ARM64 ABI の説明
+- [Writing ARM64 Code for Apple Platforms](https://developer.apple.com/documentation/xcode/writing-arm64-code-for-apple-platforms): Mac 特有の ARM64 ABI の説明
 
 ## 可変長引数
 

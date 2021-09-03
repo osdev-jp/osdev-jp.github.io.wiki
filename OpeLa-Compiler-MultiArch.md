@@ -61,3 +61,27 @@ OpeLa Ver.2 は x86-64 と AArch64 でコード生成を共通化するために
 裏を返せば、OpeLa のコード生成プログラム（GenerateAsm 関数）はそれらのレジスタを利用しないということだから、`asmgen` の中で勝手にそれらのレジスタを使っても競合しない。では、使われないレジスタのうち、どのレジスタを使うのが最適だろうか。
 
 [herumi さんの AArch64 呼び出し規約の記事](https://github.com/herumi/blog/blob/main/aarch64/convension.md) によれば、x16 と x17 はプロシージャ内呼び出しスクラッチレジスタであり、「リンカが挿入する小さいコード(veneer)や共有ライブラリのシンボル解決に利用するPLT(procedure linkage table)コードなどで利用」されるとのことだ。[Arm 公式のドキュメント](https://github.com/ARM-software/abi-aa/blob/2bcab1e3b22d55170c563c3c7940134089176746/aapcs64/aapcs64.rst#611general-purpose-registers) には、x16 と x17 について「intra-procedure-call scratch register (can be used by call veneers and PLT code); at other times may be used as a temporary register.」とある。関数呼び出し時にちょこっと処理を追加するような目的で使うが、その他の場面では一時レジスタとして使って良い、ということだ。したがって、今回の目的に最適だと思う。
+
+スタックを使う方法とスクラッチレジスタを活用する方法で、生成される機械語はどう変わるだろう。`func main() *int { var a *int; return a + 2; }` というコードをコンパイルして機械語の変化を見た。
+
+```
+    ldr x0, [x29, #-8]    # ポインタ a の読み出し
+    mov x1, #2            # a に加算する値（2）をレジスタに設定
+    str x2, [sp, #-16]!   # x2 をスタックに push
+    mov x2, #8            # sizeof(int) = 8
+    mul x1, x1, x2        # 2×sizeof(int) を計算
+    ldr x2, [sp], #16     # x2 をスタックから復帰
+    add x0, x0, x1        # a に 2×sizeof(int) を加算
+```
+
+`asmgen` 側では x2 が使用中なのか空いているのかを判断できないため、安全側に倒してスタックに保存する。これが、スクラッチレジスタを使うようにしたら次のようになった。
+
+```
+    ldr x0, [x29, #-8]    # ポインタ a の読み出し
+    mov x1, #2            # a に加算する値（2）をレジスタに設定
+    mov x16, #8           # sizeof(int) = 8
+    mul x1, x1, x16       # 2×sizeof(int) を計算
+    add x0, x0, x1        # a に 2×sizeof(int) を加算
+```
+
+x16 は GenerateAsm のコード生成処理で使われないため、スタックに保存せず利用でき、コードがシンプルになった。

@@ -84,4 +84,4 @@ OpeLa Ver.2 は x86-64 と AArch64 でコード生成を共通化するために
     add x0, x0, x1        # a に 2×sizeof(int) を加算
 ```
 
-x16 は GenerateAsm のコード生成処理で使われないため、スタックに保存せず利用でき、コードがシンプルになった。
+x16 は GenerateAsm のコード生成処理で使われないため、スタックに保存せず利用でき、コードがシンプルになった。この最適化を導入したコミットは [0cbd656ab6eb80d60927e22e52450c96942afce1](https://github.com/uchan-nos/opela/commit/0cbd656ab6eb80d60927e22e52450c96942afce1)

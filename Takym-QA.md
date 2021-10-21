@@ -210,7 +210,7 @@ UI 上から電源を切る事(シャットダウン)ができない場合(UI �
 	* 正しくないプログラムが保存され、誤動作を引き起こす可能性があります。
 	* または、OS そのものが起動しなくなる可能性もあります。
 
-因みに、この項の執筆者は Windows 10 で強制終了を行った事がありますが、壊れた事はありません。
+因みに、[@Takym] は [Windows 10] で強制終了を行った事がありますが、壊れた事はありません。
 強制終了しても壊れないOSの開発に挑戦してみるのも良いと思います。
 
 </details>
@@ -218,19 +218,21 @@ UI 上から電源を切る事(シャットダウン)ができない場合(UI �
 --------
 
 <!-- リンク (名前の昇順) -->
+[@Takym]:                 https://github.com/Takym
 [`#pragma pack`]:         https://docs.microsoft.com/cpp/preprocessor/pack?view=msvc-160
 [GDB]:                    https://www.gnu.org/software/gdb/
 [Microsoft Visual C]:     https://docs.microsoft.com/cpp/?view=msvc-160
+[MikanOS]:                http://zero.osdev.jp/
 [QEMU]:                   https://www.qemu.org/
 [Unicode]:                https://ja.wikipedia.org/wiki/Unicode
 [UTF-8]:                  https://ja.wikipedia.org/wiki/UTF-8
 [UTF-16]:                 https://ja.wikipedia.org/wiki/UTF-16
 [UTF-32]:                 https://ja.wikipedia.org/wiki/UTF-32
+[Windows 10]:             https://ja.wikipedia.org/wiki/Microsoft_Windows_10
 [X Window System]:        https://www.x.org/wiki/
 [巡回冗長検査]:           https://ja.wikipedia.org/wiki/%E5%B7%A1%E5%9B%9E%E5%86%97%E9%95%B7%E6%A4%9C%E6%9F%BB
 [データ構造アライメント]: https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E6%A7%8B%E9%80%A0%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%A1%E3%83%B3%E3%83%88
 [はりぼてOS]:             http://hrb.osask.jp/
-[MikanOS]:                http://zero.osdev.jp/
 
 <!-- テンプレート
 

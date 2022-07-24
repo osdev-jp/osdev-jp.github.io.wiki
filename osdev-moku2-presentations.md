@@ -1,7 +1,8 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
 | 2022/07/23 | @uchan_nos  | [MikanOSと自作CPUをUSBで接続する](https://www.slideshare.net/uchan_nos/mikanoscpuusb) |
-| 2022/05/28 | @Egh2Deywos | [「30日でできる！OS自作入門」が寄り道しすぎて終わらない話](https://docs.google.com/presentation/d/1APImwYkUu1tCQBXUtYlKprNhTBSp-EC4CMxBOLw92_w/edit?usp=sharing)
+| 2022/07/23 | @Egh2Deywos | [FPUを用いた計算アプリを作ってみた](https://docs.google.com/presentation/d/1BlDUYvpDhnN1ubwj53Nv5ENlaXvTMYn91wYrYrSWe8c/edit?usp=sharing) |
+| 2022/05/28 | @Egh2Deywos | [「30日でできる！OS自作入門」が寄り道しすぎて終わらない話](https://docs.google.com/presentation/d/1APImwYkUu1tCQBXUtYlKprNhTBSp-EC4CMxBOLw92_w/edit?usp=sharing) |
 | 2021/11/14 | @uchan_nos | [OSを手作りするという趣味と仕事](https://www.slideshare.net/uchan_nos/creating-os-as-hobby-and-work) |
 | 2021/11/14 | @Egh2Deywos | [アルファ値を含む重ね合わせ処理](https://docs.google.com/presentation/d/1Zz7n1qYvjHbRfvB_HH7BPnXOnu_2CNsXAwblduUcPzU/edit?usp=sharing) |
 | 2021/09/12 | @Egh2Deywos | [最適な画面モードの設定で苦戦した話](https://docs.google.com/presentation/d/1SLPyLuv_3p7tipw59PPpJsz7osB5Woq0iXWfVXZp7GY/edit?usp=sharing) |

@@ -43,11 +43,11 @@
 * `Nd` は `N` と `d` の両方を指定しています。
 
 #### 参考
-* <https://gcc.gnu.org/onlinedocs/gcc/Constraints.html>
-* <https://gcc.gnu.org/onlinedocs/gcc/Machine-Constraints.html>
-* <https://wocota.hatenadiary.org/entry/20090628/1246188338>
-* <https://msyksphinz.hatenablog.com/entry/2016/03/28/020000>
-* <https://wiki.onakasuita.org/pukiwiki/?%E3%82%AA%E3%83%9A%E3%83%A9%E3%83%B3%E3%83%89%E5%88%B6%E7%B4%84>
+* [Constraints (Using the GNU Compiler Collection (GCC))](https://gcc.gnu.org/onlinedocs/gcc/Constraints.html>)
+* [Machine Constraints (Using the GNU Compiler Collection (GCC))](https://gcc.gnu.org/onlinedocs/gcc/Machine-Constraints.html)
+* [GCCのインラインアセンブラの書き方 for x86](https://wocota.hatenadiary.org/entry/20090628/1246188338)
+* [GCCのインラインアセンブラの構文について調査](https://msyksphinz.hatenablog.com/entry/2016/03/28/020000)
+* [オペランド制約](https://wiki.onakasuita.org/pukiwiki/?%E3%82%AA%E3%83%9A%E3%83%A9%E3%83%B3%E3%83%89%E5%88%B6%E7%B4%84)
 * <https://github.com/torvalds/linux/blob/3dbdb38e286903ec220aaf1fb29a8d94297da246/arch/x86/include/asm/io.h#L275-L287>
 
 #### 補足
@@ -188,9 +188,9 @@ C言語の型 `wchar_t` はワイド文字型であり、どの文字コード�
 <details>
 <summary><strong>回答</strong>: 不定値が返却されます。異常な値が入力された場合の動作は未定義です。</summary>
 
-#### scanf の場合
+#### `scanf` の場合
 異常な値が入力された場合、標準入力ストリームにその値を残したままにしてしまいます。
-例えば、下記のコードを実行し「123a」と入力した場合、(2) で入力は行われず、(3) は「123」を出力します。勿論、(1) は「123」を出力します。
+例えば、下記のコードを実行し「`123a`」と入力した場合、`(2)` で入力は行われず、`(3)` は「`123`」を出力します。勿論、`(1)` は「`123`」を出力します。
 ```c
 #include <stdio.h>
 
@@ -205,10 +205,10 @@ int main(int argc, char *argv[])
 }
 ```
 Wikipedia の「[Scanf#異常な入力が行われた時の処理]」が参考になります。
-scanf の内部実装は下記のページが参考になります。
-<https://github.com/bminor/glibc/blob/b92a49359f33a461db080a33940d73f47c756126/stdio-common/vfscanf-internal.c#L266-L276>
+`scanf` の内部実装は下記のページが参考になります。
+* <https://github.com/bminor/glibc/blob/b92a49359f33a461db080a33940d73f47c756126/stdio-common/vfscanf-internal.c#L266>
 
-#### cin の場合
+#### `cin` の場合
 異常な値が入力された場合、正しい値は返却されません。
 下記の様に正しい整数値が入力されたかどうか検証する事ができます。
 ```cpp
@@ -227,14 +227,15 @@ int main(int argc, char *argv[])
 }
 ```
 下記のページが参考になります。
-* <https://qiita.com/gyu-don/items/28d32117cf9463fda2be>
-* <https://www.delftstack.com/ja/howto/cpp/cpp-cin-fail/>
-* cin の内部実装
-	* <https://github.com/gcc-mirror/gcc/blob/84beef30a51988e77e9df3104ed6203756172d65/libstdc%2B%2B-v3/include/std/istream#L167-L177>
-	* <https://github.com/gcc-mirror/gcc/blob/84beef30a51988e77e9df3104ed6203756172d65/libstdc%2B%2B-v3/src/c%2B%2B98/istream.cc#L207-L217>
+* [[短文メモ][初級記事]std::cinから整数受け取るのは、エラーチェックしないと怖くて使えないね](https://qiita.com/gyu-don/items/28d32117cf9463fda2be)
+* [C++ で cin.fail メソッドを使用する](https://www.delftstack.com/ja/howto/cpp/cpp-cin-fail/)
+* `cin` の内部実装
+	* <https://github.com/gcc-mirror/gcc/blob/84beef30a51988e77e9df3104ed6203756172d65/libstdc%2B%2B-v3/include/std/istream#L167>
+	* <https://github.com/gcc-mirror/gcc/blob/84beef30a51988e77e9df3104ed6203756172d65/libstdc%2B%2B-v3/src/c%2B%2B98/istream.cc#L207>
 
-#### scanf 及び cin の動作実験
-[こちらのページ](https://gist.github.com/Takym/a7e1f9236f2de11aa0c48d733422a565)をご参照ください。
+#### 補足
+* `scanf` 及び `cin` の動作実験は、[こちらのページ](https://gist.github.com/Takym/a7e1f9236f2de11aa0c48d733422a565)をご参照ください。
+* 上記のコードは GCC で検証しました。VC など他のコンパイラでは異なる動作をする場合があります。
 
 </details>
 

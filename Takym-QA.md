@@ -10,6 +10,7 @@
 * [割り込み処理](#interruption)
 * [BIOS/UEFI](#bios_uefi)
 * [文字コード](#encoding)
+* [C/C++ 言語](#c)
 * [その他](#misc)
 
 ## <a id="machine_language" href="#machine_language">機械語/CPU</a>
@@ -181,6 +182,64 @@ C言語の型 `wchar_t` はワイド文字型であり、どの文字コード�
 
 --------
 
+## <a id="c" href="#c">C/C++ 言語</a>
+
+### **質問**: `scanf` や `cin` を使って整数値を読み取る時に、`a` などの文字列を入力するとどうなりますか？
+<details>
+<summary><strong>回答</strong>: 不定値が返却されます。異常な値が入力された場合の動作は未定義です。</summary>
+
+#### scanf の場合
+異常な値が入力された場合、標準入力ストリームにその値を残したままにしてしまいます。
+例えば、下記のコードを実行し「123a」と入力した場合、(2) で入力は行われず、(3) は「123」を出力します。勿論、(1) は「123」を出力します。
+```c
+#include <stdio.h>
+
+int main(int argc, char *argv[])
+{
+	int a;
+	scanf("%d", &a);
+	printf("%d\r\n", a); // (1)
+	scanf("%d", &a);     // (2)
+	printf("%d\r\n", a); // (3)
+	return 0;
+}
+```
+Wikipedia の「[Scanf#異常な入力が行われた時の処理]」が参考になります。
+scanf の内部実装は下記のページが参考になります。
+<https://github.com/bminor/glibc/blob/b92a49359f33a461db080a33940d73f47c756126/stdio-common/vfscanf-internal.c#L266-L276>
+
+#### cin の場合
+異常な値が入力された場合、正しい値は返却されません。
+下記の様に正しい整数値が入力されたかどうか検証する事ができます。
+```cpp
+#include <iostream>
+using namespace std;
+int main(int argc, char *argv[])
+{
+	int a;
+	cin >> a;
+	if (cin.fail()) {
+		cout << "Not a number" << endl;
+	} else {
+		cout << a << endl;
+	}
+	return 0;
+}
+```
+下記のページが参考になります。
+* <https://qiita.com/gyu-don/items/28d32117cf9463fda2be>
+* <https://www.delftstack.com/ja/howto/cpp/cpp-cin-fail/>
+* cin の内部実装
+	* <https://github.com/gcc-mirror/gcc/blob/84beef30a51988e77e9df3104ed6203756172d65/libstdc%2B%2B-v3/include/std/istream#L167-L177>
+	* <https://github.com/gcc-mirror/gcc/blob/84beef30a51988e77e9df3104ed6203756172d65/libstdc%2B%2B-v3/src/c%2B%2B98/istream.cc#L207-L217>
+
+#### scanf 及び cin の動作実験
+[こちらのページ](https://gist.github.com/Takym/a7e1f9236f2de11aa0c48d733422a565)をご参照ください。
+
+</details>
+
+--------
+
 ## <a id="misc" href="#misc">その他</a>
 
 ### **質問**: 立方体を回転させるプログラムの作り方を教えてください。
@@ -198,7 +257,7 @@ C言語の型 `wchar_t` はワイド文字型であり、どの文字コード�
 <summary><strong>回答</strong>: OS の仕組みに依りますが恐らく問題ありません。</summary>
 
 「[はりぼてOS]」や「[MikanOS]」等を参考に開発した OS であれば強制終了しても問題は無いでしょう。
-UI 上から電源を切る事(シャットダウン)ができない場合(UI が壊れている場合を除く)は殆どの場合は問題無いと考えても良いと思います。
+UI 上から電源を切る機能(シャットダウン)がない場合（UI が破損している場合を除く）は殆どの場合は問題無いと考えても良いと思います。
 強制終了して PC が壊れる原因としては下記の様な原因が挙げられます：
 * **常にハードディスクを読み書きしている場合**
 	* 強制終了すると、ハードディスクの読み書きが中断され、保存されているデータが壊れる可能性があります。
@@ -210,29 +269,30 @@ UI 上から電源を切る事(シャットダウン)ができない場合(UI �
 	* 正しくないプログラムが保存され、誤動作を引き起こす可能性があります。
 	* または、OS そのものが起動しなくなる可能性もあります。
 
-因みに、[@Takym] は [Windows 10] で強制終了を行った事がありますが、壊れた事はありません。
-強制終了しても壊れないOSの開発に挑戦してみるのも良いと思います。
+因みに、筆者（[@Takym]）は [Windows 10] で強制終了を行った事がありますが、壊れた事はありません。
+強制終了しても壊れない OS の開発に挑戦してみるのも良いと思います。
 
 </details>
 
 --------
 
 <!-- リンク (名前の昇順) -->
-[@Takym]:                 https://github.com/Takym
-[`#pragma pack`]:         https://docs.microsoft.com/cpp/preprocessor/pack?view=msvc-160
-[GDB]:                    https://www.gnu.org/software/gdb/
-[Microsoft Visual C]:     https://docs.microsoft.com/cpp/?view=msvc-160
-[MikanOS]:                http://zero.osdev.jp/
-[QEMU]:                   https://www.qemu.org/
-[Unicode]:                https://ja.wikipedia.org/wiki/Unicode
-[UTF-8]:                  https://ja.wikipedia.org/wiki/UTF-8
-[UTF-16]:                 https://ja.wikipedia.org/wiki/UTF-16
-[UTF-32]:                 https://ja.wikipedia.org/wiki/UTF-32
-[Windows 10]:             https://ja.wikipedia.org/wiki/Microsoft_Windows_10
-[X Window System]:        https://www.x.org/wiki/
-[巡回冗長検査]:           https://ja.wikipedia.org/wiki/%E5%B7%A1%E5%9B%9E%E5%86%97%E9%95%B7%E6%A4%9C%E6%9F%BB
-[データ構造アライメント]: https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E6%A7%8B%E9%80%A0%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%A1%E3%83%B3%E3%83%88
-[はりぼてOS]:             http://hrb.osask.jp/
+[@Takym]:                             https://github.com/Takym
+[`#pragma pack`]:                     https://docs.microsoft.com/cpp/preprocessor/pack?view=msvc-160
+[GDB]:                                https://www.gnu.org/software/gdb/
+[Microsoft Visual C]:                 https://docs.microsoft.com/cpp/?view=msvc-160
+[MikanOS]:                            http://zero.osdev.jp/
+[QEMU]:                               https://www.qemu.org/
+[Scanf#異常な入力が行われた時の処理]: https://ja.wikipedia.org/wiki/Scanf#%E7%95%B0%E5%B8%B8%E3%81%AA%E5%85%A5%E5%8A%9B%E3%81%8C%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%9F%E6%99%82%E3%81%AE%E5%87%A6%E7%90%86
+[Unicode]:                            https://ja.wikipedia.org/wiki/Unicode
+[UTF-8]:                              https://ja.wikipedia.org/wiki/UTF-8
+[UTF-16]:                             https://ja.wikipedia.org/wiki/UTF-16
+[UTF-32]:                             https://ja.wikipedia.org/wiki/UTF-32
+[Windows 10]:                         https://ja.wikipedia.org/wiki/Microsoft_Windows_10
+[X Window System]:                    https://www.x.org/wiki/
+[巡回冗長検査]:                       https://ja.wikipedia.org/wiki/%E5%B7%A1%E5%9B%9E%E5%86%97%E9%95%B7%E6%A4%9C%E6%9F%BB
+[データ構造アライメント]:             https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E6%A7%8B%E9%80%A0%E3%82%A2%E3%83%A9%E3%82%A4%E3%83%A1%E3%83%B3%E3%83%88
+[はりぼてOS]:                         http://hrb.osask.jp/
 
 <!-- テンプレート
 

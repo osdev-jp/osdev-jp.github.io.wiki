@@ -79,8 +79,46 @@ Takym は「たかやま」と読みます。
 ***
 
 ## <a id="memo"></a>自分用のメモ
-低レイヤに関する自分用のメモです。Slack等で流れた会話を自分なりに要約しています。間違い等がありましたら、教えてください。
-- このメモで特に指定が無ければ、CPUはx86_32かx86_64を指します。
+低レイヤ技術に関する自分用のメモです。
+間違い等がありましたら、ご指摘お願いいたします。
+このメモでは、CPU は基本的に x86_32 または x86_64 を想定しています。
+
+### <a id="edk2-stable202208_on_win10"></a>EDK II (edk2-stable202208) on Windows 10
+0. 下記を予めインストールする。
+	* [NASM](https://nasm.us/)
+		* 環境変数 `NASM_PREFIX` にインストール先ディレクトリを記入する。
+	* [Cygwin](https://www.cygwin.com/)
+		* `C:\cygwin` にインストールする。
+	* [Python](https://www.python.org/)
+		* 環境変数 `PYTHON_HOME` にインストール先ディレクトリを記入する。
+	* [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/ja/vs/older-downloads/)
+		* 標準の場所にインストールする。
+		* ワークロード「C++ によるデスクトップ開発」
+		* 現時点では Microsoft Visual Studio 2022 に対応していない。
+1. 任意のリポジトリを開いて下記のコマンドを実行する。
+	```bat
+	git submodule add https://github.com/tianocore/edk2.git modules/edk2
+	cd modules/edk2
+	git checkout edk2-stable202208
+	git submodule update --init --recursive
+	edksetup.bat Rebuild
+	edksetup.bat
+	```
+2. `modules/edk2/Conf/tools_def.txt` から `/WX` を全て削除する。
+3. `modules/edk2/Conf/target.txt` の `TOOL_CHAIN_TAG` を `VS2019` に設定する。
+4. リポジトリのルートディレクトリで下記のコマンドを実行して、ビルドできるか確認する。
+	```bat
+	modules\edk2\edksetup.bat
+	build
+	```
+	* `- Done -` と表示され、`modules/edk2/Build/EmulatorIA32/DEBUG_VS2019` が生成されれば成功。
+<!-- 5. **EDK II LIBC** をインストールする方法
+	1. リポジトリのルートディレクトリで下記のコマンドを実行する。
+		```bat
+		git submodule add https://github.com/tianocore/edk2-libc.git modules/edk2-libc
+		git submodule update --init --recursive
+		``` -->
+* 参考：<https://github.com/tianocore/tianocore.github.io/wiki/Windows-systems#compile-tools>
 
 ### <a id="udk18_on_win10"></a>EDK II (vUDK2018) on Windows 10
 Windows 10 (1709 ビルド 16299.1087) での EDK II (vUDK2018) の自分の環境では上手くできたインストール方法です。

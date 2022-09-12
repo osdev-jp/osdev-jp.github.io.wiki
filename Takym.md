@@ -11,6 +11,7 @@ Takym は「たかやま」と読みます。
 - [いずれ日本語に翻訳したい資料](#specs)
 - [質疑応答](#QA)
 - [自分用のメモ](#memo)
+    - [EDK II (edk2-stable202208) on Windows 10](#edk2-stable202208_on_win10)
     - [EDK II (vUDK2018) on Windows 10](#udk18_on_win10)
     - [巨大なコードの読み方](#memo_0000)
     - [GDTのGビット](#memo_0001)

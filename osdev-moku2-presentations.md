@@ -1,5 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2022/09/24 | @Egh2Deywos | [QEMUにパッチ送ってみた](https://docs.google.com/presentation/d/1Hg2JJUHNAtN6VVNze3GQxpSDzSaIgeo0vsqiePIyRJk/edit?usp=sharing) |
 | 2022/07/23 | @uchan_nos  | [MikanOSと自作CPUをUSBで接続する](https://www.slideshare.net/uchan_nos/mikanoscpuusb) |
 | 2022/07/23 | @Egh2Deywos | [FPUを用いた計算アプリを作ってみた](https://docs.google.com/presentation/d/1BlDUYvpDhnN1ubwj53Nv5ENlaXvTMYn91wYrYrSWe8c/edit?usp=sharing) |
 | 2022/05/28 | @Egh2Deywos | [「30日でできる！OS自作入門」が寄り道しすぎて終わらない話](https://docs.google.com/presentation/d/1APImwYkUu1tCQBXUtYlKprNhTBSp-EC4CMxBOLw92_w/edit?usp=sharing) |

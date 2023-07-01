@@ -1,5 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2022/11/26 | @Egh2Deywos | [RustでOSを作り始めた話](https://docs.google.com/presentation/d/1NCJ7MyFR8gk8feCacPTiva5lmSs59QioBODYAFpKKRo/edit?usp=sharing) |
 | 2022/11/26 | @Egh2Deywos | [シャットダウンへの挑戦](https://docs.google.com/presentation/d/1OnM5So3rDXsWuLiAPBtwyqPQJnrxZAfR1F_Y_L3a1ZQ/edit?usp=sharing) |
 | 2022/09/24 | @Egh2Deywos | [QEMUにパッチ送ってみた](https://docs.google.com/presentation/d/1Hg2JJUHNAtN6VVNze3GQxpSDzSaIgeo0vsqiePIyRJk/edit?usp=sharing) |
 | 2022/07/23 | @uchan_nos  | [MikanOSと自作CPUをUSBで接続する](https://www.slideshare.net/uchan_nos/mikanoscpuusb) |

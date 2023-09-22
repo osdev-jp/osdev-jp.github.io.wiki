@@ -46,6 +46,7 @@
 - [AHCI メモ](./AHCI-Memo)
 - [USB メモ](./USB-Memo)
 - [High Definition Audio メモ](./HDA-Memo)
+- [シリアルポート](./serial)
 
 #### ファイルシステム
 - ext4

@@ -1,8 +1,13 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
-| 2023/7/29 | @rkarsnk カナやん | [RISC-V SBC VisionFive 2 のBoot フロー](https://www.docswell.com/s/rkarsnk/ZNR9NV-2023-07-29-191956) |
-| 2023/7/29 | @uchan_nos | [RTOSの特徴](https://www.docswell.com/s/uchan_nos/5M169X-difference-rtos-and-generic-os) |
-| 2023/5/26 | @Egh2Deywos | [RustでOSを作り始めた話](https://docs.google.com/presentation/d/1NCJ7MyFR8gk8feCacPTiva5lmSs59QioBODYAFpKKRo/edit?usp=sharing) |
+| 2023/9/23 | @Egh2Deywos | [ライブラリを使わないhello worldから学ぶ
+仕様書の読み方](https://docs.google.com/presentation/d/19bLuEgtGlEIxd6sTD-EM-AoAvIoWE66v28fhiVaxBQg/edit?usp=sharing) |
+| 2023/09/23 | @RI5255 | WASMバイナリを実行する自作Microkernel, mavisの紹介 |
+| 2023/09/23 | ささきまりか | 自分のOSを書くために現時点まで得た知識 |
+| 2023/09/23 | junyaU | 自作OSのメモリ管理をBuddy Systemで実装してみて学んだこと |
+| 2023/07/29 | @rkarsnk カナやん | [RISC-V SBC VisionFive 2 のBoot フロー](https://www.docswell.com/s/rkarsnk/ZNR9NV-2023-07-29-191956) |
+| 2023/07/29 | @uchan_nos | [RTOSの特徴](https://www.docswell.com/s/uchan_nos/5M169X-difference-rtos-and-generic-os) |
+| 2023/05/26 | @Egh2Deywos | [RustでOSを作り始めた話](https://docs.google.com/presentation/d/1NCJ7MyFR8gk8feCacPTiva5lmSs59QioBODYAFpKKRo/edit?usp=sharing) |
 | 2022/11/26 | @Egh2Deywos | [シャットダウンへの挑戦](https://docs.google.com/presentation/d/1OnM5So3rDXsWuLiAPBtwyqPQJnrxZAfR1F_Y_L3a1ZQ/edit?usp=sharing) |
 | 2022/09/24 | @Egh2Deywos | [QEMUにパッチ送ってみた](https://docs.google.com/presentation/d/1Hg2JJUHNAtN6VVNze3GQxpSDzSaIgeo0vsqiePIyRJk/edit?usp=sharing) |
 | 2022/07/23 | @uchan_nos  | [MikanOSと自作CPUをUSBで接続する](https://www.slideshare.net/uchan_nos/mikanoscpuusb) |

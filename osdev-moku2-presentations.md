@@ -1,6 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
-| 2023/9/23 | @Egh2Deywos | [ライブラリを使わないhello worldから学ぶ仕様書の読み方](https://docs.google.com/presentation/d/19bLuEgtGlEIxd6sTD-EM-AoAvIoWE66v28fhiVaxBQg/edit?usp=sharing) |
+| 2023/09/23 | @Egh2Deywos | [ライブラリを使わないhello worldから学ぶ仕様書の読み方](https://docs.google.com/presentation/d/19bLuEgtGlEIxd6sTD-EM-AoAvIoWE66v28fhiVaxBQg/edit?usp=sharing) |
 | 2023/09/23 | @RI5255 | WASMバイナリを実行する自作Microkernel, mavisの紹介 |
 | 2023/09/23 | ささきまりか | 自分のOSを書くために現時点まで得た知識 |
 | 2023/09/23 | junyaU | 自作OSのメモリ管理をBuddy Systemで実装してみて学んだこと |

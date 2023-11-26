@@ -6,8 +6,8 @@
 
 新しくページを作ったら目次に付け足してください。
 
-- [ガイドライン](https://github.com/osdev-jp/osdev-jp.github.io/wiki/Guidlines)
-- [OS 開発を始める人たちへ](https://github.com/osdev-jp/osdev-jp.github.io/wiki/for-beginners)
+- [ガイドライン](./Guidlines)
+- [OS 開発を始める人たちへ](./for-beginners)
 - [イベントカレンダー](./event-calendar)
 - [自作 OS ニュース](./homemade-os-news)
 - [自作 OS もくもく会 資料](./osdev-moku2-presentations)

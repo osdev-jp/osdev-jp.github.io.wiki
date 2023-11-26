@@ -10,27 +10,27 @@
 | 2023/05/26 | @Egh2Deywos | [RustでOSを作り始めた話](https://docs.google.com/presentation/d/1NCJ7MyFR8gk8feCacPTiva5lmSs59QioBODYAFpKKRo/edit?usp=sharing) |
 | 2022/11/26 | @Egh2Deywos | [シャットダウンへの挑戦](https://docs.google.com/presentation/d/1OnM5So3rDXsWuLiAPBtwyqPQJnrxZAfR1F_Y_L3a1ZQ/edit?usp=sharing) |
 | 2022/09/24 | @Egh2Deywos | [QEMUにパッチ送ってみた](https://docs.google.com/presentation/d/1Hg2JJUHNAtN6VVNze3GQxpSDzSaIgeo0vsqiePIyRJk/edit?usp=sharing) |
-| 2022/07/23 | @uchan_nos  | [MikanOSと自作CPUをUSBで接続する](https://www.slideshare.net/uchan_nos/mikanoscpuusb) |
+| 2022/07/23 | @uchan_nos  | [MikanOSと自作CPUをUSBで接続する](https://www.docswell.com/s/uchan_nos/ZGXV6Q-connect-mikanos-to-my-handmade-cpu-by-usb) |
 | 2022/07/23 | @Egh2Deywos | [FPUを用いた計算アプリを作ってみた](https://docs.google.com/presentation/d/1BlDUYvpDhnN1ubwj53Nv5ENlaXvTMYn91wYrYrSWe8c/edit?usp=sharing) |
 | 2022/05/28 | @Egh2Deywos | [「30日でできる！OS自作入門」が寄り道しすぎて終わらない話](https://docs.google.com/presentation/d/1APImwYkUu1tCQBXUtYlKprNhTBSp-EC4CMxBOLw92_w/edit?usp=sharing) |
-| 2021/11/14 | @uchan_nos | [OSを手作りするという趣味と仕事](https://www.slideshare.net/uchan_nos/creating-os-as-hobby-and-work) |
+| 2021/11/14 | @uchan_nos | [OSを手作りするという趣味と仕事](https://www.docswell.com/s/uchan_nos/ZQ8XNY-creating-os-as-hobby-and-work) |
 | 2021/11/14 | @Egh2Deywos | [アルファ値を含む重ね合わせ処理](https://docs.google.com/presentation/d/1Zz7n1qYvjHbRfvB_HH7BPnXOnu_2CNsXAwblduUcPzU/edit?usp=sharing) |
 | 2021/09/12 | @Egh2Deywos | [最適な画面モードの設定で苦戦した話](https://docs.google.com/presentation/d/1SLPyLuv_3p7tipw59PPpJsz7osB5Woq0iXWfVXZp7GY/edit?usp=sharing) |
 | 2021/05/05 | @83_hasu | [ウィンドウと仮想デスクトップ](https://docs.google.com/presentation/d/1ctM6_MoB3ZcZ5ox5EFsDnHsGUSRvyDvzbJJ22JfbVHQ/edit?usp=sharing) |
 | 2021/05/05 | @uchan_nos | [USB CDCドライバでシリアル通信](https://github.com/uchan-nos/os-from-zero/wiki/uchan%3B-MikanOS%E3%81%ABUSB-CDC%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%97%E3%81%A6%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E9%80%9A%E4%BF%A1) |
 | 2021/01/03 | @hikalium | [liumOSに画面描画APIを追加してみた](https://docs.google.com/presentation/d/e/2PACX-1vRpP413aI_IFtJtSe8Dy5X9YuNyRyksLiTlEA0tuS5dsmLtXl2ohaDullJK4B_n98fcLv5DnDIi4FSW/pub?start=false&loop=false&delayms=3000) |
-| 2021/01/03 | @uchan_nos | [自作言語でお絵描き](https://www2.slideshare.net/uchan_nos/ss-240863566) |
+| 2021/01/03 | @uchan_nos | [自作言語でお絵描き](https://www.docswell.com/s/uchan_nos/KW1M3Q-painting-with-my-handmade-language) |
 | 2020/12/30 | @yohgami   | [ゲームボーイ向けOSの作り方](https://www.slideshare.net/yarakawa/os-240719009) |
 | 2020/12/30 | @hikalium  | [自作OS×自作ブラウザで学ぶWebページが表示されるまで](https://docs.google.com/presentation/d/e/2PACX-1vQ7fDK6vEqauV62Tx3K8F9KqVm7afjbedycMlOtqjsRAhx_n4PBe0Q0dvovf2ENNcs9cr6-jUxG4g4p/pub?start=false&loop=false&delayms=30000&slide=id.p) |
-| 2020/12/30 | @uchan_nos | [OpeLa の進捗報告](https://www2.slideshare.net/uchan_nos/opela-at-23os) |
-| 2020/09/06 | @uchan_nos | [OpeLa セルフホストなOSと言語処理系の自作](https://www.slideshare.net/uchan_nos/opela-os) |
+| 2020/12/30 | @uchan_nos | [OpeLa の進捗報告](https://www.docswell.com/s/uchan_nos/5DEW64-opela-at-23os) |
+| 2020/09/06 | @uchan_nos | [OpeLa セルフホストなOSと言語処理系の自作](https://www.docswell.com/s/uchan_nos/ZGX26J-osdev-opela-handmade-selfhosted-os-and-lps) |
 | 2019/10/06 | @seiyanuta | [カーネルでもSanを使いたい!](https://drive.google.com/file/d/1QJa_bW-tIJIC38PguF3kT1E0k2kZ9gpI/view) |
 | 2019/10/06 | @bopbobpop | [30日でできる！OS自作入門で知れること、できること](https://www.slideshare.net/KokiYamashita2/day30-os-179330730) |
 | 2019/10/06 | @retrage | [Unikernelで始める自作OS](https://speakerdeck.com/retrage/os-development-with-unikernel) |
 | 2019/07/15 | @wata_ash | [カーネル開発でのcompilation database活用](https://scrapbox.io/wataash-pub/%E7%AC%AC16%E5%9B%9E_%E8%87%AA%E4%BD%9COS%E3%82%82%E3%81%8F%E3%82%82%E3%81%8F%E4%BC%9A_-_%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E9%96%8B%E7%99%BA%E3%81%A7%E3%81%AEcompilation_database%E6%B4%BB%E7%94%A8) |
 | 2019/07/15 | @garasubo | [Rustで始める自作組込みOS](https://speakerdeck.com/garasubo/rustdeshi-meruzi-zuo-zu-ip-mios) |
 | 2019/01/20 | @takekato | [OS開発最初の1歩](https://github.com/osdev-jp/osdev-jp.github.io/blob/master/slides/osdev_moku2_14th/develop-educational-embeded-os_sample-task-sw-2.pptx) |
-| 2019/01/20 | @uchan_nos | [タイマー](https://www.slideshare.net/uchan_nos/timers-128542256) |
+| 2019/01/20 | @uchan_nos | [タイマー](https://www.docswell.com/s/uchan_nos/ZW1MGQ-timers-in-os) |
 | 2018/08/05 | @yuyabu2 | [hariboteOSの例に見る小さなOSのブートの流れ](https://speakerdeck.com/yuyabu/gong-kai-yong) |
 | 2018/08/05 | @takekato | [教育用組み込みOSの開発](https://github.com/osdev-jp/osdev-jp.github.io/blob/master/slides/osdev_moku2_13th/develop-educational-embeded-os_sample-task-sw-1.pptx) |
 | 2018/08/05 | @tyfkda | [XV6とその改造](https://docs.google.com/presentation/d/1FAotLeEPxbglJ-XigDlPcDQeffhw1zbcok9Bp0Pt8t8/edit?usp=sharing) |
@@ -39,7 +39,7 @@
 | 2018/03/24 | @retrage01 | [UEFIをつくる](https://speakerdeck.com/retrage/uefiwotukuru) |
 | 2017/11/19 | @akachochin | [ビギナーのためのACPI](https://www.slideshare.net/akachochin/acpi-82304408) |
 | 2017/11/19 | @rui314 | [スタティックリンカlldの話](http://goo.gl/fVCgLk) |
-| 2017/09/18 | @uchan_nos | [UEFI による ELF バイナリの起動](https://www.slideshare.net/uchan_nos/uefielf) |
+| 2017/09/18 | @uchan_nos | [UEFI による ELF バイナリの起動](https://www.docswell.com/s/uchan_nos/Z1J3W4-run-elf-binary-using-uefi) |
 | 2017/09/18 | @yohgami | [UEFIで始めるLinux From Scratch](https://www.slideshare.net/secret/j4Iq3F06JMEVgK) |
 | 2017/09/18 | @yitabashi | リアルタイムOSのスケジューラとAPIの設計と実装(仮) |
 | 2017/07/02 | @uchan_nos | [WalB: Real-time and Incremental Backup System for Block Devices](https://ossjapan2017.sched.com/event/AOn5) |
@@ -48,4 +48,4 @@
 | 2017/04/23 | @Mopp_jp | [自作OSのメモリ管理アルゴリズム詳解（仮）](https://docs.google.com/presentation/d/1hxOPD1N0PVe0LKs8UTGYgfxAgfvyGgtFnY-phD_E2jc/edit#slide=id.p) |
 | 2017/04/23 | @uchan_nos | はりぼてOSにカーネルモジュール機能を付けよう（仮） |
 | 2017/04/23 | etokiwa | スマホ向けOS市場の新たな可能性 |
-| 2016/11/26 | @uchan_nos | [はりぼて OS で ELF なアプリを起動してみた](https://www.slideshare.net/uchan_nos/os-elf) |
+| 2016/11/26 | @uchan_nos | [はりぼて OS で ELF なアプリを起動してみた](https://www.docswell.com/s/uchan_nos/Z6YE1E-run-elf-app-on-haribote-os) |

@@ -15,6 +15,12 @@
 5. GitHub Actions が Markdown を HTML へ変換してウェブサイトとして公開する。
     * GitHub Actions は Jekyll を利用している。
 
+## その他
+* GitHub Wiki をサブモジュールとして `wiki` ディレクトリへ埋め込んでいる。
+* Dependabot はサブモジュールの更新を検知する事ができる。
+* Dependabot が作成し、且つ `dependencies` と `submodules` の二つのラベルを持つプルリクエストのみをマージする様にしている。
+* リポジトリに対して権限があれば、<https://github.com/osdev-jp/osdev-jp.github.io/network/updates> から強制的に Dependabot を実行できる。
+
 ## 関連 PR
 * <https://github.com/osdev-jp/osdev-jp.github.io/pull/6>
 * <https://github.com/osdev-jp/osdev-jp.github.io/pull/23>

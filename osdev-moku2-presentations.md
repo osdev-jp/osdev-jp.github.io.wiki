@@ -1,5 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2023/11/26 | @uchan_nos  | [ゼロからのOS自作入門　書籍への質問を分析](https://www.docswell.com/s/uchan_nos/KVVY8P-analyze-os-from-zero-issues) |
 | 2023/09/23 | @Egh2Deywos | [ライブラリを使わないhello worldから学ぶ仕様書の読み方](https://docs.google.com/presentation/d/19bLuEgtGlEIxd6sTD-EM-AoAvIoWE66v28fhiVaxBQg/edit?usp=sharing) |
 | 2023/09/23 | @RI5255 | [WASMバイナリを実行する自作Microkernel, mavisの紹介](https://speakerdeck.com/riru/wasmwoshi-xing-surumicrokernel-mavisnoshao-jie) |
 | 2023/09/23 | ささきまりか | [自分のOSを書くために現時点まで得た知識](https://github.com/ricchando/ricchando-slides/blob/main/mokumoku_0923/mokumoku_0923.odp) |

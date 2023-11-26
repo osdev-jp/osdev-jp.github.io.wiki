@@ -92,6 +92,7 @@
     - [自己紹介](./Takym)
     - [UEFI v2.9](./Takym-UEFI_2.9)
     - [質疑応答](./Takym-QA)
+    - [GitHub Wiki を GitHub Pages に変換する仕組み](./Takym-WikiToPages)
 
 - kagura1050のメモ
     - [自己紹介](./kagura1050)

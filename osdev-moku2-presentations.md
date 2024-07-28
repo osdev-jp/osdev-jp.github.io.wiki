@@ -1,5 +1,7 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2024/07/28 | junyaU | [ブロックデバイスのドライバを実装した後が大変だった話](https://www.docswell.com/s/junyaU/57RY8V-2024-07-28-170029) |
+| 2024/07/28 | @Egh2Deywos | [QEMUのHPET割り込みがガバガバだったので直した（直してもらった）話](https://docs.google.com/presentation/d/1XWu1Cu9h8xZRQLUfAsx2MnhikxK212gnnrPNf58h3oQ/edit?usp=sharing) |
 | 2024/05/26 | @Unk_nowned | [xHCI珍道中](https://t.co/t2X0vxdaCC) |
 | 2024/05/26 | @Egh2Deywos | [並列処理の第一歩](https://docs.google.com/presentation/d/1lQTcokOe90c4tqpEUUq3vDWmqE8TSx9bIsbemhze4j0/edit?usp=sharing) |
 | 2024/03/23 | @Egh2Deywos | [Buddy memory allocator（っぽいもの）作ってみた！](https://docs.google.com/presentation/d/1T5DHqNtfSG0kNAWC_LH4DBx4487htKtcLHQqRO9zST4/edit?usp=sharing) |

@@ -1,5 +1,5 @@
 <!-- # Takym -->
-最新の自己紹介は <https://takym.github.io> に書いています。
+最近の自己紹介は <https://takym.github.io> に書いています。
 下記の情報はかなり古いため注意してください。
 
 ---

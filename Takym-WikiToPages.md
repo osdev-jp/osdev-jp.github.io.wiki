@@ -1,3 +1,5 @@
+[Takym](Takym) > **WikiToPages**
+
 # GitHub Wiki を GitHub Pages に変換する仕組み
 
 ## 現行の仕組み

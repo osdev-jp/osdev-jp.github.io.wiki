@@ -19,10 +19,10 @@ OS自作をやっている人々で集まって，進捗を共有したり，み
 - [自作 OS もくもく会 イベント告知ページ](https://osdev-jp.connpass.com/)
 - [自作 OS もくもく会 資料](./osdev-moku2-presentations)
 
-#### osdev-jp もくもく作業会(仮称)
+#### もくもく作業会(仮称)
 雑談したりしながら，勉強や作業をする会です．
 
-- [osdev-jp もくもく作業会(仮称) レポート](./moku2work_index)
+- [もくもく作業会(仮称) レポート](./moku2work_index)
 
 ### 技術メモ
 

@@ -1,5 +1,7 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2024/09/28 | @hikalium | [EDK2の（雑な）歩き方 シグネチャ編](https://docs.google.com/presentation/d/e/2PACX-1vQLPymyjbQYzGlpplD-JN6V2iJQGODp8vfclWjXYc2uCHZlj8uXNXq8r5Yq3aVZOn66EdABenhM8g1z/pub?start=false&loop=false&delayms=3000&slide=id.p) |
+| 2024/09/28 | @Egh2Deywos | [RustでDSDT構文解析してみた](https://docs.google.com/presentation/d/1fJvcZRQwaI4zU3-nhZZFA13z1SZRbkFVZ0xmC-kWVDY/edit?usp=sharing) |
 | 2024/07/28 | junyaU | [ブロックデバイスのドライバを実装した後が大変だった話](https://www.docswell.com/s/junyaU/57RY8V-2024-07-28-170029) |
 | 2024/07/28 | @Egh2Deywos | [QEMUのHPET割り込みがガバガバだったので直した（直してもらった）話](https://docs.google.com/presentation/d/1XWu1Cu9h8xZRQLUfAsx2MnhikxK212gnnrPNf58h3oQ/edit?usp=sharing) |
 | 2024/05/26 | @Unk_nowned | [xHCI珍道中](https://t.co/t2X0vxdaCC) |

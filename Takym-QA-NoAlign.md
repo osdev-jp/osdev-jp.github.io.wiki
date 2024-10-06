@@ -76,3 +76,6 @@ int main(int argc, char *argv[], char *envp[])
 
 それぞれの指定方法で異なる動作になったり、環境によって機能しなかったりする場合がある。
 筆者の環境では `#pragma pack(1)` を指定した `struct B` で想定通りに機能した。
+
+## 編集後記
+GCC を使う時は、個人的には、`__attribute__((packed))` を多用していたが今後は控える事にする。

@@ -103,6 +103,7 @@ OS自作をやっている人々で集まって，進捗を共有したり，み
     - [自己紹介](./Takym)
     - [UEFI v2.9](./Takym-UEFI_2.9)
     - [質疑応答](./Takym-QA)
+        - [アラインメント無効化](./Takym-QA-NoAlign)
     - [GitHub Wiki を GitHub Pages に変換する仕組み](./Takym-WikiToPages)
 
 - kagura1050のメモ

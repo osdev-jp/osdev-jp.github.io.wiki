@@ -1,4 +1,4 @@
-[Takym](Takym) > [QA](Takym-QA) > **QA**
+[Takym](Takym) > [QA](Takym-QA) > **NoAlign**
 
 # アラインメント無効化
 

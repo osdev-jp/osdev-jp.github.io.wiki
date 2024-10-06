@@ -90,8 +90,9 @@ x86 での区画記述子は下記の書式になります。
 
 ### **質問**: C言語で構造体のアライメントを無効化する方法を教えてください。
 <details>
-<summary><strong>回答</strong>: 属性 <code>__attribute__((packed))</code> を構造体に付与します。</summary>
+<summary><strong>回答</strong>: <del>属性 <code>__attribute__((packed))</code> を構造体に付与します。</del><ins>構造体を宣言する前に `#pragma pack(1)` を指定します。</ins></summary>
 
+* 詳しくは [NoAlign](Takym-QA-NoAlign) をご覧ください。下記の説明は古い情報ですが、記録として残しておきます。
 * 下記の様に属性を指定します。
 	```c
 	typedef struct _STRUCT_A_ {

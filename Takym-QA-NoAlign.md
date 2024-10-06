@@ -6,6 +6,23 @@
 VC++ でも GCC でも `#pragma pack(1)` に対応している。
 アラインメントの無効化にはこれを使うべき。
 
+```cpp
+// 現在のアラインメント設定をバックアップする
+#pragma pack(push)
+
+// アラインメントを 1 に設定する（つまり、アラインメントを無効化する）
+#pragma pack(1)
+
+// 構造体を定義する
+typedef struct _STRUCT_A_
+{
+    // 任意のフィールド変数
+} StructA;
+
+// アラインメント設定をバックアップから復元する
+#pragma pack(pop)
+```
+
 ## 検証用ソースコード
 ```cpp
 // GCC   g++ -m64 -o noalign.elf noalign.cpp; ./noalign.elf

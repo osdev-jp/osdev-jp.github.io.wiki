@@ -1,5 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2025/03/29 | @Egh2Deywos | [USBの実装を始めた話](https://docs.google.com/presentation/d/1q8kpHP1AQB3LwbDDvaoDCCYUo42V5oKOzGLpC90-zHI/edit?usp=sharing) |
 | 2025/01/26 | @Egh2Deywos | [MikanOSのビルドを自動化してみた](https://docs.google.com/presentation/d/1vKoUCf-9YH7gB6tCbH4pY0w3oLCcHnSGOQn8DiAAPx0/edit?usp=sharing) |
 | 2025/01/26 | @uchan_nos | [ComProcでDOSを動かす](https://www.docswell.com/s/uchan_nos/KV1MRD-dos-on-comproc) |
 | 2024/11/30 | @Egh2Deywos | [シャットダウンの実装](https://docs.google.com/presentation/d/19p_YE9_-eH_okhqKXgBsFT3e64osOqzgCzU_aRIhjIc/edit?usp=sharing) |

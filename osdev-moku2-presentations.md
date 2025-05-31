@@ -1,9 +1,7 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
 | 2025/05/31 | @Egh2Deywos | [アプリケーションプロセッサの起動を改良した話](https://docs.google.com/presentation/d/1JbDDbcJX1P5HhWPv4qLvqVsdHDNdi0aGT6lE-wl6vo8/edit?usp=sharing) |
-| 2025/05/31 | @KFTamang
- | [RustでRISC-Vエミュレータを作成して
-xv6を動かす](https://drive.google.com/file/d/1iXLa4mGeTiXQb-AxL9rru1ElAlhvByli/view?usp=sharing) |
+| 2025/05/31 | @KFTamang | [RustでRISC-Vエミュレータを作成してxv6を動かす](https://drive.google.com/file/d/1iXLa4mGeTiXQb-AxL9rru1ElAlhvByli/view?usp=sharing) |
 | 2025/03/29 | @Egh2Deywos | [USBの実装を始めた話](https://docs.google.com/presentation/d/1q8kpHP1AQB3LwbDDvaoDCCYUo42V5oKOzGLpC90-zHI/edit?usp=sharing) |
 | 2025/01/26 | @Egh2Deywos | [MikanOSのビルドを自動化してみた](https://docs.google.com/presentation/d/1vKoUCf-9YH7gB6tCbH4pY0w3oLCcHnSGOQn8DiAAPx0/edit?usp=sharing) |
 | 2025/01/26 | @uchan_nos | [ComProcでDOSを動かす](https://www.docswell.com/s/uchan_nos/KV1MRD-dos-on-comproc) |

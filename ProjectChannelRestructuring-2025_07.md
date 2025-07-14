@@ -72,5 +72,13 @@
 * （疑問）その場合、メーリングリストや以前試用していた Zulip や提案されている GitHub Discussions はどうなるのか。
 	* Zulip は使用しない。
 
+## 過去の編集履歴
+* ページ名の変更によって失われてしまったのでここに記す。
+* [最新の履歴](https://github.com/osdev-jp/osdev-jp.github.io/wiki/ProjectChannelRestructuring-2025_07/_history)
+* [URL が読み難かったので英語化](https://github.com/osdev-jp/osdev-jp.github.io/wiki/_compare/1f811cdbbe539590590360f05f1260d1ff28d077...275153159d1a28a7f5adce9f99d17234f09764ce)
+* [fix title](https://github.com/osdev-jp/osdev-jp.github.io/wiki/_compare/353297d26d11f5a01119a015322fc27333bf9c69...1f811cdbbe539590590360f05f1260d1ff28d077)
+* [目的明確化＆自分の案を再執筆](https://github.com/osdev-jp/osdev-jp.github.io/wiki/_compare/647ed4be8c22aa5801ac16832e14bc8e94746c03...353297d26d11f5a01119a015322fc27333bf9c69)
+* [提案再整理](https://github.com/osdev-jp/osdev-jp.github.io/wiki/_compare/7058b489ed52ffe45a21e3daad249ff161a4bd5c...647ed4be8c22aa5801ac16832e14bc8e94746c03)
+
 ## 執筆者情報
 * [@Takym](https://github.com/Takym)

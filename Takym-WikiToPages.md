@@ -22,6 +22,9 @@
 
 ### その他
 * 上手く動作しなかった時の保険として Dependabot の設定は残してある。
+* ステータスバッジの表示例：
+    * [![Update Wiki Submodule](https://github.com/osdev-jp/osdev-jp.github.io/actions/workflows/UpdateWikiSubmodule.yml/badge.svg)](https://github.com/osdev-jp/osdev-jp.github.io/actions/workflows/UpdateWikiSubmodule.yml)
+    * [![Update Wiki Submodule](https://github.com/Takym/osdev-jp/actions/workflows/UpdateWikiSubmodule.yml/badge.svg)](https://github.com/Takym/osdev-jp/actions/workflows/UpdateWikiSubmodule.yml)（フォーク）
 
 ## 廃案
 1. GitHub Wiki を更新する。

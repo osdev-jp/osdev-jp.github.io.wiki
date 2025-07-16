@@ -34,7 +34,7 @@
 * （新設）→`独り言-名前ID`
 	* ※`名前ID`は各参加者の名前。
 
-### 私[@たかやま](https://osdev-jp.slack.com/team/UCA4XAX7G)の案
+### 私[@たかやま](https://osdev-jp.slack.com/team/UCA4XAX7G)の案１
 * 重要チャンネル
 	* [#general](https://osdev-jp.slack.com/archives/C0XA3GB7F)→`重要-自己紹介`
 	* [#random](https://osdev-jp.slack.com/archives/C0XA87EM7)→`重要-情報共有-コンピュータ関連`
@@ -58,9 +58,33 @@
 	* プルリクエスト
 		* https://github.com/osdev-jp/osdev-jp.github.io/pull/40
 
+### 私[@たかやま](https://osdev-jp.slack.com/team/UCA4XAX7G)の案２
+* 重要チャンネル（コミュニティに関するチャンネル、常設され定期GCの対象外となる）
+	* [#general](https://osdev-jp.slack.com/archives/C0XA3GB7F)→`重要-自己紹介`
+	* [#運営に相談](https://osdev-jp.slack.com/archives/C094HQGNTU2)→`重要-コミュニティ管理と運営`
+* 一般チャンネル（議論・雑談・情報共有を行うチャンネル、常設され定期GCの対象外となる）
+	* [#random](https://osdev-jp.slack.com/archives/C0XA87EM7)→`一般-コンピュータ関連`
+	* （新設）→`一般-コンピュータ以外`
+	* [#雑談](https://osdev-jp.slack.com/archives/CTC0F40TV)→`一般-気軽にフリートーク`
+	* [#event](https://osdev-jp.slack.com/archives/C626TTWMP)→`一般-もくもく会`
+	* [#初心者質問相談](https://osdev-jp.slack.com/archives/CGEGWHRGQ)→`一般-質問相談`
+	* [#進捗発表](https://osdev-jp.slack.com/archives/CA13F2LAH)→`一般-進捗発表`
+* 特別チャンネル（特殊な用途で使われるチャンネル）
+	* [#未読位置消え防止用待避所](https://osdev-jp.slack.com/archives/C07GFJP0SEQ)→`特別-避難所`
+* 専門チャンネル（専門的な話題を取り扱うチャンネル）
+	* [#自作vmm](https://osdev-jp.slack.com/archives/CA0N3LCTE)→`専門-自作vmm`
+* 個人チャンネル（特定の参加者によって管理されるチャンネル、一人につき一つまで）
+* その他
+	* <https://osdev.jp> に表示するチャンネルは重要・一般・特別のチャンネルのみにする。
+	* 専門・個人チャンネルはウィキに記載する。
+	* 専門チャンネルは何時でも自由に作成できるが、書き込みが無くなるとアーカイブされる。
+	* 個人チャンネルの作成には運営による許可が必要（未許可で作成された場合は専門チャンネルと見做す）。
+	* チャンネルの説明の具体的な修正案はまだ作成していない。
+
 ## 空のチャンネルのアーカイブ化
 * 通称「**定期GC**」
 * チャンネルが空になった場合は、その時点でアーカイブ化する。
+* 通常の参加者もアーカイブ権限を持っており、コミュニティの協力でアーカイブ化を行うべき。
 * 複数の話題が同時に話される事もあるので、チャンネルの作成には制限を掛けない。
 * 書き込みの在るチャンネルの中で興味の無いものは各自で退出する。
 * また、スター機能や「非アクティブのチャンネルから退出する」機能も活用できる。

@@ -15,40 +15,40 @@
 ## チャンネル名の整理
 
 ### [@nkatani](https://osdev-jp.slack.com/team/U156FK678)さんの案
-* ~~（新設）→`雑談-コンピュータ関連以外`~~
-* [#random](https://osdev-jp.slack.com/archives/C0XA87EM7)→`雑談-コンピュータ関連`
-* [#雑談](https://osdev-jp.slack.com/archives/CTC0F40TV)→`雑談-フリートーク`
-* [#general](https://osdev-jp.slack.com/archives/C0XA3GB7F)→`連絡-自己紹介`/`連絡-全体`
-* [#event](https://osdev-jp.slack.com/archives/C626TTWMP)→`連絡-イベント`
-* [#運営に相談](https://osdev-jp.slack.com/archives/C094HQGNTU2)→`相談-運営へ`
-* [#初心者質問相談](https://osdev-jp.slack.com/archives/CGEGWHRGQ)→`相談-初心者質問`
-* [#自作vmm](https://osdev-jp.slack.com/archives/CA0N3LCTE)→（思案中）
-* [#進捗発表](https://osdev-jp.slack.com/archives/CA13F2LAH)→（思案中）
-* [#未読位置消え防止用待避所](https://osdev-jp.slack.com/archives/C07GFJP0SEQ)→（廃止検討中）
+* ~~（新設）→`#雑談-コンピュータ関連以外`~~
+* [`#random`](https://osdev-jp.slack.com/archives/C0XA87EM7)→`#雑談-コンピュータ関連`
+* [`#雑談`](https://osdev-jp.slack.com/archives/CTC0F40TV)→`#雑談-フリートーク`
+* [`#general`](https://osdev-jp.slack.com/archives/C0XA3GB7F)→`#連絡-自己紹介`/`#連絡-全体`
+* [`#event`](https://osdev-jp.slack.com/archives/C626TTWMP)→`#連絡-イベント`
+* [`#運営に相談`](https://osdev-jp.slack.com/archives/C094HQGNTU2)→`#相談-運営へ`
+* [`#初心者質問相談`](https://osdev-jp.slack.com/archives/CGEGWHRGQ)→`#相談-初心者質問`
+* [`#自作vmm`](https://osdev-jp.slack.com/archives/CA0N3LCTE)→（思案中）
+* [`#進捗発表`](https://osdev-jp.slack.com/archives/CA13F2LAH)→（思案中）
+* [`#未読位置消え防止用待避所`](https://osdev-jp.slack.com/archives/C07GFJP0SEQ)→（廃止検討中）
 
 ### [@カナやん](https://osdev-jp.slack.com/team/U020PRVQG20)さんの案
-* [#random](https://osdev-jp.slack.com/archives/C0XA87EM7)→雑談_CS関連
-* [#雑談](https://osdev-jp.slack.com/archives/CTC0F40TV)
-	* →雑談_CS以外
-	* →雑談_フリートーク
-* （新設）→`独り言-名前ID`
+* [`#random`](https://osdev-jp.slack.com/archives/C0XA87EM7)→`#雑談_CS関連`
+* [`#雑談`](https://osdev-jp.slack.com/archives/CTC0F40TV)
+	* →`#雑談_CS以外`
+	* →`#雑談_フリートーク`
+* （新設）→`#独り言-名前ID`
 	* ※`名前ID`は各参加者の名前。
 
 ### ~~私[@たかやま](https://osdev-jp.slack.com/team/UCA4XAX7G)の案１~~
 * 重要チャンネル
-	* [#general](https://osdev-jp.slack.com/archives/C0XA3GB7F)→`重要-自己紹介`
-	* [#random](https://osdev-jp.slack.com/archives/C0XA87EM7)→`重要-情報共有-コンピュータ関連`
+	* [`#general`](https://osdev-jp.slack.com/archives/C0XA3GB7F)→`#重要-自己紹介`
+	* [`#random`](https://osdev-jp.slack.com/archives/C0XA87EM7)→`#重要-情報共有-コンピュータ関連`
 * 一般チャンネル
-	* [#雑談](https://osdev-jp.slack.com/archives/CTC0F40TV)→`一般-議論雑談-気軽にフリートーク`
-	* （新設）→`一般-議論雑談-コンピュータ以外`
-	* [#event](https://osdev-jp.slack.com/archives/C626TTWMP)→`一般-もくもく会`
-	* [#初心者質問相談](https://osdev-jp.slack.com/archives/CGEGWHRGQ)→`一般-質問相談`
-	* [#進捗発表](https://osdev-jp.slack.com/archives/CA13F2LAH)→`一般-進捗発表`
+	* [`#雑談`](https://osdev-jp.slack.com/archives/CTC0F40TV)→`#一般-議論雑談-気軽にフリートーク`
+	* （新設）→`#一般-議論雑談-コンピュータ以外`
+	* [`#event`](https://osdev-jp.slack.com/archives/C626TTWMP)→`#一般-もくもく会`
+	* [`#初心者質問相談`](https://osdev-jp.slack.com/archives/CGEGWHRGQ)→`#一般-質問相談`
+	* [`#進捗発表`](https://osdev-jp.slack.com/archives/CA13F2LAH)→`#一般-進捗発表`
 * 特別チャンネル
-	* [#運営に相談](https://osdev-jp.slack.com/archives/C094HQGNTU2)→`特別-コミュニティ管理と運営`
-	* [#未読位置消え防止用待避所](https://osdev-jp.slack.com/archives/C07GFJP0SEQ)→`特別-避難所`
+	* [`#運営に相談`](https://osdev-jp.slack.com/archives/C094HQGNTU2)→`#特別-コミュニティ管理と運営`
+	* [`#未読位置消え防止用待避所`](https://osdev-jp.slack.com/archives/C07GFJP0SEQ)→`#特別-避難所`
 * 専門チャンネル
-	* [#自作vmm](https://osdev-jp.slack.com/archives/CA0N3LCTE)→`専門-自作vmm`
+	* [`#自作vmm`](https://osdev-jp.slack.com/archives/CA0N3LCTE)→`#専門-自作vmm`
 * 個人チャンネル
 * その他
 	* 説明の修正
@@ -60,19 +60,19 @@
 
 ### 私[@たかやま](https://osdev-jp.slack.com/team/UCA4XAX7G)の案２
 * 重要チャンネル（コミュニティに関するチャンネル、常設され定期GCの対象外となる）
-	* [#general](https://osdev-jp.slack.com/archives/C0XA3GB7F)→`重要-自己紹介`
-	* [#運営に相談](https://osdev-jp.slack.com/archives/C094HQGNTU2)→`重要-コミュニティ管理と運営`
+	* [`#general`](https://osdev-jp.slack.com/archives/C0XA3GB7F)→`#重要-自己紹介`
+	* [`#運営に相談`](https://osdev-jp.slack.com/archives/C094HQGNTU2)→`#重要-コミュニティ管理と運営`
 * 一般チャンネル（議論・雑談・情報共有を行うチャンネル、常設され定期GCの対象外となる）
-	* [#random](https://osdev-jp.slack.com/archives/C0XA87EM7)→`一般-コンピュータ関連`
-	* （新設）→`一般-コンピュータ以外`
-	* [#雑談](https://osdev-jp.slack.com/archives/CTC0F40TV)→`一般-気軽にフリートーク`
-	* [#event](https://osdev-jp.slack.com/archives/C626TTWMP)→`一般-もくもく会`
-	* [#初心者質問相談](https://osdev-jp.slack.com/archives/CGEGWHRGQ)→`一般-質問相談`
-	* [#進捗発表](https://osdev-jp.slack.com/archives/CA13F2LAH)→`一般-進捗発表`
+	* [`#random`](https://osdev-jp.slack.com/archives/C0XA87EM7)→`#一般-コンピュータ関連`
+	* （新設）→`#一般-コンピュータ以外`
+	* [`#雑談`](https://osdev-jp.slack.com/archives/CTC0F40TV)→`#一般-気軽にフリートーク`
+	* [`#event`](https://osdev-jp.slack.com/archives/C626TTWMP)→`#一般-もくもく会`
+	* [`#初心者質問相談`](https://osdev-jp.slack.com/archives/CGEGWHRGQ)→`#一般-質問相談`
+	* [`#進捗発表`](https://osdev-jp.slack.com/archives/CA13F2LAH)→`#一般-進捗発表`
 * 特別チャンネル（特殊な用途で使われるチャンネル）
-	* [#未読位置消え防止用待避所](https://osdev-jp.slack.com/archives/C07GFJP0SEQ)→`特別-避難所`
+	* [`#未読位置消え防止用待避所`](https://osdev-jp.slack.com/archives/C07GFJP0SEQ)→`#特別-避難所`
 * 専門チャンネル（専門的な話題を取り扱うチャンネル）
-	* [#自作vmm](https://osdev-jp.slack.com/archives/CA0N3LCTE)→`専門-自作vmm`
+	* [`#自作vmm`](https://osdev-jp.slack.com/archives/CA0N3LCTE)→`#専門-自作vmm`
 * 個人チャンネル（特定の参加者によって管理されるチャンネル、一人につき一つまで）
 * その他
 	* <https://osdev.jp> に表示するチャンネルは重要・一般・特別のチャンネルのみにする。
@@ -81,6 +81,21 @@
 	* 個人チャンネルの作成には運営による許可が必要（未許可で作成された場合は専門チャンネルと見做す）。
 	* チャンネルの説明の具体的な修正案はまだ作成していないが、この案に決まり次第作成する予定。
 		* [たかやま案１](#私たかやまの案１)の[プルリクエスト](https://github.com/osdev-jp/osdev-jp.github.io/pull/40)を参考にする。
+
+### 比較表
+|現行チャンネル名|[@nkatani](https://osdev-jp.slack.com/team/U156FK678)さんの[案](#nkataniさんの案)|[@カナやん](https://osdev-jp.slack.com/team/U020PRVQG20)さんの[案](#カナやんさんの案)|私[@たかやま](https://osdev-jp.slack.com/team/UCA4XAX7G)の[案２](#私たかやまの案２)|
+|:--|:--|:--|:--|
+|**[`#event`](https://osdev-jp.slack.com/archives/C626TTWMP)**|`#連絡-イベント`|（思案中）|`#一般-もくもく会`|
+|**[`#general`](https://osdev-jp.slack.com/archives/C0XA3GB7F)**|`#連絡-自己紹介`/`#連絡-全体`|（思案中）|`#重要-自己紹介`|
+|**[`#random`](https://osdev-jp.slack.com/archives/C0XA87EM7)**|`#雑談-コンピュータ関連`|`#雑談_CS関連`|`#一般-コンピュータ関連`|
+|**[`#運営に相談`](https://osdev-jp.slack.com/archives/C094HQGNTU2)**|`#相談-運営へ`|（思案中）|`#重要-コミュニティ管理と運営`|
+|**[`#雑談`](https://osdev-jp.slack.com/archives/CTC0F40TV)**|`#雑談-フリートーク`|`#雑談_CS以外`/`#雑談_フリートーク`|`#一般-気軽にフリートーク`|
+|**[`#自作vmm`](https://osdev-jp.slack.com/archives/CA0N3LCTE)**|（思案中）|（思案中）|`#専門-自作vmm`|
+|**[`#初心者質問相談`](https://osdev-jp.slack.com/archives/CGEGWHRGQ)**|`#相談-初心者質問`|（思案中）|`#一般-質問相談`|
+|**[`#進捗発表`](https://osdev-jp.slack.com/archives/CA13F2LAH)**|（思案中）|（思案中）|`#一般-進捗発表`|
+|**[`#未読位置消え防止用待避所`](https://osdev-jp.slack.com/archives/C07GFJP0SEQ)**|（廃止検討中）|（思案中）|`#特別-避難所`|
+|**（新設）**|~~`#雑談-コンピュータ関連以外`~~|`#雑談_CS以外`/`#雑談_フリートーク`|`#一般-コンピュータ以外`|
+|**（個人が持つチャンネルの接頭辞）**|（思案中）|`#独り言-`|`#個人-`|
 
 ## 空のチャンネルのアーカイブ化
 * 通称「**定期GC**」

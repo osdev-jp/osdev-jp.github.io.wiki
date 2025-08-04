@@ -49,7 +49,7 @@
 ### 比較表
 |Slack 現行|Discord 現行|
 |:--|:--|
-|[`#event`](https://osdev-jp.slack.com/archives/C626TTWMP)|[`#ラウンジ`](https://discord.com/channels/1393134038142812195/1393134038663037098)|
+|[`#event`](https://osdev-jp.slack.com/archives/C626TTWMP)|(N/A)|
 |[`#general`](https://osdev-jp.slack.com/archives/C0XA3GB7F)|[`#自己紹介`](https://discord.com/channels/1393134038142812195/1393134038663037090)|
 |[`#random`](https://osdev-jp.slack.com/archives/C0XA87EM7)|[`#コンピュータ`](https://discord.com/channels/1393134038142812195/1393134038663037094)|
 |[`#運営に相談`](https://osdev-jp.slack.com/archives/C094HQGNTU2)|[`#運営に相談`](https://discord.com/channels/1393134038142812195/1393150449519034452)|
@@ -60,6 +60,7 @@
 |[`#未読位置消え防止用待避所`](https://osdev-jp.slack.com/archives/C07GFJP0SEQ)|(N/A)|
 |(N/A)|[`#規則＆運営からのお知らせ`](https://discord.com/channels/1393134038142812195/1393134038663037091)|
 |(N/A)|[`#技術一般`](https://discord.com/channels/1393134038142812195/1393134038663037095)|
+|(N/A)|[`#ラウンジ`](https://discord.com/channels/1393134038142812195/1393134038663037098)|
 |(個人)|(個人)|
 * Slack 上の標準的な順序で並べています。
 

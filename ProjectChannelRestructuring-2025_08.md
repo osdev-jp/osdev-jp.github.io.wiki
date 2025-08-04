@@ -40,6 +40,7 @@
     * **[`#雑談なんでも`](https://discord.com/channels/1393134038142812195/1393134038663037096)**
     * **[`#初心者質問相談`](https://discord.com/channels/1393134038142812195/1393144772675244142)**
     * **[`#進捗発表`](https://discord.com/channels/1393134038142812195/1393145222128603206)**
+    * **[`#eventわいわい`](https://discord.com/channels/1393134038142812195/1401755055131983893)**
 * ボイスチャンネル
     * **[`#ラウンジ`](https://discord.com/channels/1393134038142812195/1393134038663037098)**
 * 運営系
@@ -49,7 +50,7 @@
 ### 比較表
 |Slack 現行|Discord 現行|
 |:--|:--|
-|[`#event`](https://osdev-jp.slack.com/archives/C626TTWMP)|(N/A)|
+|[`#event`](https://osdev-jp.slack.com/archives/C626TTWMP)|[`#eventわいわい`](https://discord.com/channels/1393134038142812195/1401755055131983893)|
 |[`#general`](https://osdev-jp.slack.com/archives/C0XA3GB7F)|[`#自己紹介`](https://discord.com/channels/1393134038142812195/1393134038663037090)|
 |[`#random`](https://osdev-jp.slack.com/archives/C0XA87EM7)|[`#コンピュータ`](https://discord.com/channels/1393134038142812195/1393134038663037094)|
 |[`#運営に相談`](https://osdev-jp.slack.com/archives/C094HQGNTU2)|[`#運営に相談`](https://discord.com/channels/1393134038142812195/1393150449519034452)|

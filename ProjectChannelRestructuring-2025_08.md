@@ -7,8 +7,7 @@
 * [先月の議論内容](ProjectChannelRestructuring-2025_07)
 * コミュニティ内において合意形成はまだ終わっていない。
 * [意見公募フォーム](https://forms.gle/wRXWKgwdqHLbXRCm8)
-	* 集計の公開は回答数が溜まるまで暫くお待ちください。
-	* 回答を行うと現在までの集計を確認する事ができます。
+	* [集計](https://docs.google.com/forms/d/e/1FAIpQLSdacuiSm_jw6tSA5D3JUqHnLHFodlyCoPKyW52_I4O1iAb3bg/viewanalytics)
 
 ## チャンネル整理の実施順序
 1. [チャンネル名の整理](#チャンネル名の整理)
@@ -77,7 +76,7 @@
 
 ## Discord への移行検討
 * Discord へ移行するとしても一定期間は併用する。最終的には一本化される。
-* Discord の試験運用は既に始まっている。
+* Discord の運用は既に始まっている。
 
 ## 執筆者情報
 * [@Takym](https://github.com/Takym)

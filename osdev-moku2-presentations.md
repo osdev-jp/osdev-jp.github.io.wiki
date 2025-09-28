@@ -1,5 +1,6 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2025/09/27 | @Egh2Deywos | [「作って学ぶOSのしくみⅠ」第3章の途中まで読んでみた](https://docs.google.com/presentation/d/1fFKwlB9lpPiORcUKXV8fRVIkp1XMIR05eRY4sgBIAFs/edit?usp=sharing) |
 | 2025/07/27 | @Egh2Deywos | [OS自作のためのGNU make](https://docs.google.com/presentation/d/1JbDDbcJX1P5HhWPv4qLvqVsdHDNdi0aGT6lE-wl6vo8/edit?usp=sharing) |
 | 2025/05/31 | @Egh2Deywos | [アプリケーションプロセッサの起動を改良した話](https://docs.google.com/presentation/d/1JbDDbcJX1P5HhWPv4qLvqVsdHDNdi0aGT6lE-wl6vo8/edit?usp=sharing) |
 | 2025/05/31 | @KFTamang | [RustでRISC-Vエミュレータを作成してxv6を動かす](https://drive.google.com/file/d/1iXLa4mGeTiXQb-AxL9rru1ElAlhvByli/view?usp=sharing) |

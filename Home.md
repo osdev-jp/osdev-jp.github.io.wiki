@@ -111,6 +111,9 @@ OS自作をやっている人々で集まって，進捗を共有したり，み
     - [自己紹介](./kagura1050)
     - [便利なライブラリ集](./kagura1050_useful_libs)
 
+- Tas0devのメモ
+    - [自己紹介](https://github.com/osdev-jp/osdev-jp.github.io/wiki/tas0dev)
+
 ## この Wiki のルール（重要！）
 
 - みんなが楽しく過ごせるように、マナーを守ってね。

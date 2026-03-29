@@ -1,5 +1,7 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2026/03/28 | @Egh2Deywos | [技術書典に向けて本を書いてる話](https://docs.google.com/presentation/d/1YHFjWpl46RAAUVM3trvM8rBI-QgyazVok570T7YreNc/edit?usp=sharing) |
+| 2026/01/25 | @Egh2Deywos | [PowerShellに入門してみた](https://docs.google.com/presentation/d/1yDBteZ9KtO2Djj-b61u-F6kWOXU7TMiVRzruAmzyQ7I/edit?usp=sharing) |
 | 2025/11/30 | @mugcup55929 | [Linuxカーネルを読んでみた〜LLMを使ったLinuxカーネルの新しい読解方法について〜](https://repilot.s3.us-west-1.amazonaws.com/linux/linux%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%82%92%E8%AA%AD%E3%82%80_20251129.pdf) |
 | 2025/11/30 | @Egh2Deywos | [メモリ管理アルゴリズムを改良した話](https://docs.google.com/presentation/d/1-cAD07ajEtEj9pwjk5BNgFPRsD7ID4tYqpVC7GxcIXA/edit?usp=sharing) |
 | 2025/09/27 | @Egh2Deywos | [「作って学ぶOSのしくみⅠ」第3章の途中まで読んでみた](https://docs.google.com/presentation/d/1fFKwlB9lpPiORcUKXV8fRVIkp1XMIR05eRY4sgBIAFs/edit?usp=sharing) |

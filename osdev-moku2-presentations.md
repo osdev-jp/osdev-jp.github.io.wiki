@@ -1,5 +1,9 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2026/05/09 | @Egh2Deywos | [ARMに入門してみた](https://docs.google.com/presentation/d/1FhHGz-JJg6Ihxzx1tqL8X-87vuvHWeU7MCUR46bAHcE/edit?slide=id.g3df0a6bd43f_0_0#slide=id.g3df0a6bd43f_0_0) |
+| 2026/05/09 | 志文 | [軽量仮想化でクロスプラットフォームなアセンブリプログラム](https://postfixnotation.org/slide/portable-assembly-1.pdf) |
+| 2026/05/09 | @hikalium | [（今度こそ）USB NIC経由で自作OSからインターネットに出たい！！！](https://docs.google.com/presentation/d/e/2PACX-1vT1YR5WfUOz31LAEk1PE5wUmdxrbVPhvRpRauo8RYlY4nL-Ea7nQXZNFU19w-kK1PI5fc9U0G7jPxBl/pub?start=false&loop=false&delayms=3000&slide=id.p) |
+| 2026/05/09 | @xTc0uupEdQd3bbU | [自作OSデモ](https://x.com/xTc0uupEdQd3bbU/status/1809426182573813904) |
 | 2026/03/28 | @Egh2Deywos | [技術書典に向けて本を書いてる話](https://docs.google.com/presentation/d/1YHFjWpl46RAAUVM3trvM8rBI-QgyazVok570T7YreNc/edit?usp=sharing) |
 | 2026/01/25 | @Egh2Deywos | [PowerShellに入門してみた](https://docs.google.com/presentation/d/1yDBteZ9KtO2Djj-b61u-F6kWOXU7TMiVRzruAmzyQ7I/edit?usp=sharing) |
 | 2025/11/30 | @mugcup55929 | [Linuxカーネルを読んでみた〜LLMを使ったLinuxカーネルの新しい読解方法について〜](https://repilot.s3.us-west-1.amazonaws.com/linux/linux%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%82%92%E8%AA%AD%E3%82%80_20251129.pdf) |

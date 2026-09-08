@@ -1,11 +1,12 @@
 # チャンネル再編 2025年08月
 
 ## 概要
+* このページは参考の為に残されています。
 * 目的
 	* OS や低レイヤなどに関係ある話題とそうでない話題をチャンネル毎に区別できる様にする。
 	* 乱雑になったチャンネルを整理する。
 * [先月の議論内容](ProjectChannelRestructuring-2025_07)
-* コミュニティ内において合意形成はまだ終わっていない。
+* ~~コミュニティ内において合意形成はまだ終わっていない。~~ →Discord へ移行した。
 * [意見公募フォーム](https://forms.gle/wRXWKgwdqHLbXRCm8)
 	* [集計](https://docs.google.com/forms/d/e/1FAIpQLSdacuiSm_jw6tSA5D3JUqHnLHFodlyCoPKyW52_I4O1iAb3bg/viewanalytics)
 

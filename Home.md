@@ -114,6 +114,9 @@ OS自作をやっている人々で集まって，進捗を共有したり，み
 - Tas0devのメモ
     - [自己紹介](https://github.com/osdev-jp/osdev-jp.github.io/wiki/tas0dev)
 
+- だいみょーじんのメモ
+    - [自己紹介](https://github.com/osdev-jp/osdev-jp.github.io/wiki/%E3%81%A0%E3%81%84%E3%81%BF%E3%82%87%E3%83%BC%E3%81%98%E3%82%93)
+
 ## この Wiki のルール（重要！）
 
 - みんなが楽しく過ごせるように、マナーを守ってね。

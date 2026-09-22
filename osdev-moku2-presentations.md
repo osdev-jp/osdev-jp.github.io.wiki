@@ -1,5 +1,8 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2026/08/02 | @noborutkhs | [40年前のRTOSはなぜ今も動くのか？](https://www.docswell.com/s/noborutkhs/KY8GX7-2026-08-02-155220) |
+| 2026/08/02 | @kzhirotakahasi | [Raspberry Piのベアメタル環境circleにプリエンプトスケジューラを実装した](https://www.docswell.com/s/alvstakahashi/KQ2EPN-2026-07-17-102513) |
+| 2026/08/02 | @Egh2Deywos | [マルチアーキのOSを作りたい！](https://docs.google.com/presentation/d/1HDAgm83-xQY_ZNxMTE5uPY3wdt3LfhFORKrM-zk1gNs/edit?usp=sharing) |
 | 2026/05/09 | @Egh2Deywos | [ARMに入門してみた](https://docs.google.com/presentation/d/1FhHGz-JJg6Ihxzx1tqL8X-87vuvHWeU7MCUR46bAHcE/edit?slide=id.g3df0a6bd43f_0_0#slide=id.g3df0a6bd43f_0_0) |
 | 2026/05/09 | 志文 | [軽量仮想化でクロスプラットフォームなアセンブリプログラム](https://postfixnotation.org/slide/portable-assembly-1.pdf) |
 | 2026/05/09 | @hikalium | [（今度こそ）USB NIC経由で自作OSからインターネットに出たい！！！](https://docs.google.com/presentation/d/e/2PACX-1vT1YR5WfUOz31LAEk1PE5wUmdxrbVPhvRpRauo8RYlY4nL-Ea7nQXZNFU19w-kK1PI5fc9U0G7jPxBl/pub?start=false&loop=false&delayms=3000&slide=id.p) |

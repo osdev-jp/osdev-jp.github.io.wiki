@@ -11,7 +11,7 @@
 - [イベントカレンダー](./event-calendar)
 - [自作 OS ニュース](./homemade-os-news)
 - [自作 OS リスト](./jisaku-os-list)
-- [チャンネル再編](./ProjectChannelRestructuring)
+- [プロジェクト系チャンネルと個人チャンネルの一覧](./channels)
 
 ### イベント
 #### 自作 OS もくもく会

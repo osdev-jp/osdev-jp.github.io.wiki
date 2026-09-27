@@ -34,7 +34,7 @@
 * **[`#buntanpc開発`](https://discord.com/channels/1393134038142812195/1496261574241947668)**
 	* BuntanPC の開発について話し合われるチャンネルです。CPU と OS とプログラミング言語を自作するプロジェクトです。
 	* BuntanPC に関する詳しい説明は、GitHub リポジトリ「[buntan-pc/buntan-pc](https://github.com/buntan-pc/buntan-pc)」をご覧ください。
-* **[`#chromebook`](https://discord.com/channels/1393134038142812195/1538546326260809728)**
+* **[`#chromebook-android`](https://discord.com/channels/1393134038142812195/1538546326260809728)**
 	* [Google Chromebook](https://www.google.com/chromebook/) や [ChromiumOS](https://opensource.google/projects/chromiumos) に関するチャンネルです。
 
 ## <span id="personal">個人チャンネルの一覧</span>

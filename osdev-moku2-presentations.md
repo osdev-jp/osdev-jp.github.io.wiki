@@ -1,5 +1,8 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2026/09/26 | @masterq_mogumog | [Takibi language/OS update](https://metasepi.org/en/posts/2026-09-19-koedolug.html) |
+| 2026/09/26 | @noborutkhs | [1980s-real-time-os update](https://www.docswell.com/s/noborutkhs/KX2N1N-2026-09-26-182533) |
+| 2026/09/26 | @Egh2Deywos | [Rustのマクロで実現する快適な低レイヤライフ](https://docs.google.com/presentation/d/1kqF7sfVOkOGC6bCJFUzuAqyE62NzYXWOPg_m20yCbWE/edit?usp=sharing) |
 | 2026/08/02 | @noborutkhs | [40年前のRTOSはなぜ今も動くのか？](https://www.docswell.com/s/noborutkhs/KY8GX7-2026-08-02-155220) |
 | 2026/08/02 | @kzhirotakahasi | [Raspberry Piのベアメタル環境circleにプリエンプトスケジューラを実装した](https://www.docswell.com/s/alvstakahashi/KQ2EPN-2026-07-17-102513) |
 | 2026/08/02 | @Egh2Deywos | [マルチアーキのOSを作りたい！](https://docs.google.com/presentation/d/1HDAgm83-xQY_ZNxMTE5uPY3wdt3LfhFORKrM-zk1gNs/edit?usp=sharing) |

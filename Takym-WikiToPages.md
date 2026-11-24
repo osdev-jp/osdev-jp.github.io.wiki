@@ -11,8 +11,10 @@
 
 1. 次の条件の何れかが満たされた時に GitHub Actions のワークフロー「[Update Wiki Submodule](https://github.com/osdev-jp/osdev-jp.github.io/actions/workflows/UpdateWikiSubmodule.yml)」が作動する：
     * [`master`](https://github.com/osdev-jp/osdev-jp.github.io/tree/master) ブランチが更新された時
-    * `master` ブランチに対してプルリクエストが開かれた時（再び開かれた場合も含む）
+    * `master` ブランチに対してプルリクエストが開かれた時（閉じられたプルリクエストが再び開かれた場合も含む）
     * 日本時間における毎日午前03時00分（UTC における18時00分）
+        * 2026年11月24日09時00分現在、日本時間で[05時23分](https://github.com/osdev-jp/osdev-jp.github.io/actions/runs/39066471470/job/117495092253)から[10時46分](https://github.com/osdev-jp/osdev-jp.github.io/actions/runs/43998048862/job/133754896101)までの間で何故か実行時間にバラツキがある。
+            * <small>（日時が確認できない場合は、右端の歯車アイコンを押下してメニューから「Show timestamps」を有効化してみてください。）</small>
     * 手動で呼び出された時
 2. 最新の `master` ブランチに移動する。
 3. サブモジュールを同期する。これによって、`wiki` ディレクトリの内容が読み込まれる。
@@ -37,7 +39,7 @@
 
 * サードパーティ製のワークフロー（[`KeisukeYamashita/auto-pull-request-merge@v1`](https://github.com/KeisukeYamashita/auto-pull-request-merge/releases/tag/v1)）を呼び出している。
 
-## 過去の仕組み #6
+## 以前の仕組み #6
 * [プルリクエスト #6](https://github.com/osdev-jp/osdev-jp.github.io/pull/6) / [設定ファイルの内容](https://github.com/osdev-jp/osdev-jp.github.io/pull/6/changes)
 
 1. GitHub Wiki を更新する。

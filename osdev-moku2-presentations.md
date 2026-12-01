@@ -1,5 +1,8 @@
 | 発表日 | 発表者 | 発表資料 |
 |-------|-------|---------|
+| 2026/11/28 | @noborutkhs | [40年前のRTOSを現代に再構築する ― Karqri on Pico](https://www.docswell.com/s/1701852/ZX2XRP-2026-11-28-230602) |
+| 2026/11/28 | @masterq_mogumog | [An HTTP request on a hobby OS](https://metasepi.org/en/posts/2026-11-28-osdev-jp-54.html) |
+| 2026/11/28 | @Egh2Deywos | [Rust製ブートローダをgdbでデバッグする](https://docs.google.com/presentation/d/1H2WV6eK9z3Y86fS4ZmyQq0yUggdTAoHkMVHe0NYvmQU/edit?usp=sharing) |
 | 2026/09/26 | @masterq_mogumog | [Takibi language/OS update](https://metasepi.org/en/posts/2026-09-19-koedolug.html) |
 | 2026/09/26 | @noborutkhs | [1980s-real-time-os update](https://www.docswell.com/s/noborutkhs/KX2N1N-2026-09-26-182533) |
 | 2026/09/26 | @Egh2Deywos | [Rustのマクロで実現する快適な低レイヤライフ](https://docs.google.com/presentation/d/1kqF7sfVOkOGC6bCJFUzuAqyE62NzYXWOPg_m20yCbWE/edit?usp=sharing) |
